@@ -61,7 +61,7 @@ body {
 
 /* Markdown 본문 */
 .research-prose h2 {
-  @apply mt-12 mb-4 flex scroll-mt-24 items-center gap-3 text-xl font-bold text-ink;
+  @apply mt-0 mb-4 flex scroll-mt-32 items-center gap-3 text-xl font-bold text-ink;
 }
 .research-prose h2::before {
   content: "";

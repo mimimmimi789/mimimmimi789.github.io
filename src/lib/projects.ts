@@ -1,8 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
-import type { Locale, Project, ProjectMeta } from "@/types/content";
-import { renderMarkdown } from "./markdown";
+import type { Locale, Project, ProjectMeta, ProjectSection } from "@/types/content";
+import { renderMarkdown, slugify } from "./markdown";
 
 const PROJECTS_DIR = path.join(process.cwd(), "src", "content", "projects");
 
@@ -10,17 +10,28 @@ function dirFor(locale: Locale) {
   return path.join(PROJECTS_DIR, locale);
 }
 
+/** 본문을 "## 제목" 단위로 나눠 각각 HTML로 변환 (탭 구성에 사용) */
+function splitSections(content: string): ProjectSection[] {
+  return content
+    .split(/^## /m)
+    .slice(1)
+    .map((chunk) => {
+      const nl = chunk.indexOf("\n");
+      const title = (nl === -1 ? chunk : chunk.slice(0, nl)).trim();
+      const body = nl === -1 ? "" : chunk.slice(nl + 1);
+      return { id: slugify(title), title, html: renderMarkdown(body).html };
+    });
+}
+
 function readProject(locale: Locale, file: string): Project {
   const raw = fs.readFileSync(path.join(dirFor(locale), file), "utf8");
   const { data, content } = matter(raw);
   const slug = file.replace(/\.mdx?$/, "");
-  const { html, headings } = renderMarkdown(content);
   return {
     ...(data as Omit<ProjectMeta, "slug">),
     period: data.period || undefined,
     slug,
-    html,
-    headings,
+    sections: splitSections(content),
   };
 }
 

@@ -5,6 +5,8 @@ import { getAllProjects, getProject } from "@/lib/projects";
 import { asset } from "@/lib/content";
 import StatusBadge from "@/components/StatusBadge";
 import Keywords from "@/components/Keywords";
+import Tabs from "@/components/Tabs";
+import { PROJECT_TABS } from "@/lib/tabs";
 
 export const dynamicParams = false;
 
@@ -32,7 +34,53 @@ export default async function ProjectPage({ params }: Props) {
   const next = all[idx + 1];
   const images = project.images ?? [];
   const materials = project.materials ?? [];
-  const toc = [...project.headings, { id: "research-materials", text: "Research Materials" }];
+
+  // Markdown "## 제목"들을 탭 단위로 묶기 (src/lib/tabs.ts)
+  const known = new Set<string>(PROJECT_TABS.flatMap((t) => [...t.sections]));
+  const tabs = PROJECT_TABS.map((t) => ({
+    key: t.key as string,
+    label: t.label as string,
+    sections: project.sections.filter((s) => (t.sections as readonly string[]).includes(s.title)),
+  })).filter((t) => t.sections.length > 0);
+  const extra = project.sections.filter((s) => !known.has(s.title));
+  if (extra.length) tabs.push({ key: "more", label: "More", sections: extra });
+
+  const panels = [
+    ...tabs.map((t) => (
+      <div key={t.key} className="research-prose">
+        {t.sections.map((s) => (
+          <section key={s.id} aria-labelledby={s.id} className="mb-10 last:mb-0">
+            <h2 id={s.id}>{s.title}</h2>
+            <div dangerouslySetInnerHTML={{ __html: s.html }} />
+          </section>
+        ))}
+      </div>
+    )),
+    <div key="materials" className="research-prose">
+      <h2 id="research-materials">Research Materials</h2>
+      {materials.length > 0 ? (
+        <ul>
+          {materials.map((m) => (
+            <li key={m.href}>
+              <a href={asset(m.href)} target="_blank" rel="noopener noreferrer">{m.label}</a>
+              {m.type && <span className="ml-2 text-xs text-slate-500 uppercase">{m.type}</span>}
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p className="text-sm text-slate-500">현재 공개된 연구자료가 없습니다.</p>
+      )}
+      {/* 이미지: 있을 때만 표시 */}
+      {images.map((img) => (
+        <figure key={img.src} className="mt-6 overflow-hidden rounded-xl border border-brand-100 bg-white">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={asset(img.src)} alt={img.alt} className="w-full" loading="lazy" />
+          {img.caption && <figcaption className="px-4 py-2 text-sm text-slate-600">{img.caption}</figcaption>}
+        </figure>
+      ))}
+    </div>,
+  ];
+  tabs.push({ key: "materials", label: "Materials", sections: [] });
 
   return (
     <article className="space-y-10">
@@ -80,53 +128,7 @@ export default async function ProjectPage({ params }: Props) {
         </ul>
       )}
 
-      <div className="grid gap-8 lg:grid-cols-[200px_1fr]">
-        <aside className="hidden lg:block">
-          <nav aria-label="목차" className="sticky top-24 space-y-1 text-sm">
-            <p className="mb-2 font-semibold text-ink">Contents</p>
-            {toc.map((h, i) => (
-              <a key={h.id} href={`#${h.id}`} className="block rounded px-2 py-1 text-slate-600 hover:bg-brand-50 hover:text-brand-700">
-                <span className="mr-1.5 text-brand-400">{i + 1}.</span>{h.text.replace(/&amp;/g, "&")}
-              </a>
-            ))}
-          </nav>
-        </aside>
-
-        <div className="glass min-w-0 p-5 sm:p-8">
-          <div className="research-prose" dangerouslySetInnerHTML={{ __html: project.html }} />
-
-          {/* 이미지: 있을 때만 표시 */}
-          {images.length > 0 && (
-            <section className="mt-12 space-y-6" aria-label="Figures">
-              {images.map((img) => (
-                <figure key={img.src} className="overflow-hidden rounded-xl border border-brand-100 bg-white">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={asset(img.src)} alt={img.alt} className="w-full" loading="lazy" />
-                  {img.caption && <figcaption className="px-4 py-2 text-sm text-slate-600">{img.caption}</figcaption>}
-                </figure>
-              ))}
-            </section>
-          )}
-
-          <section className="research-prose mt-12">
-            <h2 id="research-materials">Research Materials</h2>
-            {materials.length > 0 ? (
-              <ul className="space-y-2">
-                {materials.map((m) => (
-                  <li key={m.href}>
-                    <a href={asset(m.href)} className="text-brand-600 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
-                      {m.label}
-                    </a>
-                    {m.type && <span className="ml-2 text-xs text-slate-500 uppercase">{m.type}</span>}
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <p className="text-sm text-slate-500">현재 공개된 연구자료가 없습니다.</p>
-            )}
-          </section>
-        </div>
-      </div>
+      <Tabs tabs={tabs.map(({ key, label }) => ({ key, label }))} panels={panels} />
 
       <nav aria-label="다른 프로젝트" className="flex flex-col justify-between gap-3 text-sm sm:flex-row">
         {prev ? (

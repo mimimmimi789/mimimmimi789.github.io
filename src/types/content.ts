@@ -45,9 +45,14 @@ export interface ProjectMeta {
   featured?: boolean;
 }
 
+export interface ProjectSection {
+  id: string;
+  title: string; // "## " 제목 텍스트
+  html: string;
+}
+
 export interface Project extends ProjectMeta {
-  html: string; // Markdown 본문을 변환한 HTML
-  headings: { id: string; text: string }[];
+  sections: ProjectSection[]; // "## " 제목 단위로 나눈 본문
 }
 
 /** 기술 사용 수준: 실제 연구에 적용 / 검토만 함 / 아직 분류하지 않음(확인 필요) */
