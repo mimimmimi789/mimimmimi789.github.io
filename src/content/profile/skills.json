@@ -20,14 +20,6 @@
           ]
         },
         {
-          "name": "VS Code",
-          "usage": "unconfirmed"
-        },
-        {
-          "name": "Jupyter Notebook / Google Colab",
-          "usage": "unconfirmed"
-        },
-        {
           "name": "QGIS",
           "usage": "applied",
           "evidence": [
@@ -167,10 +159,6 @@
           ]
         },
         {
-          "name": "Uncertainty Quantification",
-          "usage": "unconfirmed"
-        },
-        {
           "name": "Feature Engineering",
           "usage": "applied",
           "evidence": [
@@ -224,10 +212,6 @@
           "evidence": [
             "han-river-water-quality-reconstruction"
           ]
-        },
-        {
-          "name": "Environmental Monitoring Systems",
-          "usage": "unconfirmed"
         }
       ]
     }

@@ -38,14 +38,17 @@ export default async function ProjectPage({ params }: Props) {
 
   // Markdown "## 제목"들을 탭 단위로 묶기 (src/lib/tabs.ts)
   const known = new Set<string>(PROJECT_TABS.flatMap((t) => [...t.sections]));
+  // 내용이 비어 있는 섹션(숨겨진 TODO만 있는 경우)은 표시하지 않음
+  const filled = project.sections.filter((s) => s.html.trim() !== "");
   const tabs = PROJECT_TABS.map((t) => ({
     key: t.key as string,
     label: t.label as string,
-    sections: project.sections.filter((s) => (t.sections as readonly string[]).includes(s.title)),
+    sections: filled.filter((s) => (t.sections as readonly string[]).includes(s.title)),
   })).filter((t) => t.sections.length > 0);
-  const extra = project.sections.filter((s) => !known.has(s.title));
+  const extra = filled.filter((s) => !known.has(s.title));
   if (extra.length) tabs.push({ key: "more", label: "More", sections: extra });
 
+  const hasMaterials = materials.length > 0 || images.length > 0;
   const panels = [
     ...tabs.map((t) => (
       <div key={t.key} className="research-prose">
@@ -58,7 +61,7 @@ export default async function ProjectPage({ params }: Props) {
         {(project.charts ?? []).filter((c) => c.tab === t.key).map((c) => <Chart key={c.id} chart={c} />)}
       </div>
     )),
-    <div key="materials" className="research-prose">
+    hasMaterials && <div key="materials" className="research-prose">
       <h2 id="research-materials">Research Materials</h2>
       {materials.length > 0 ? (
         <ul>
@@ -82,7 +85,7 @@ export default async function ProjectPage({ params }: Props) {
       ))}
     </div>,
   ];
-  tabs.push({ key: "materials", label: "Materials", sections: [] });
+  if (hasMaterials) tabs.push({ key: "materials", label: "Materials", sections: [] });
 
   return (
     <article className="space-y-10">
@@ -129,7 +132,7 @@ export default async function ProjectPage({ params }: Props) {
         </section>
       )}
 
-      <Tabs tabs={tabs.map(({ key, label }) => ({ key, label }))} panels={panels} />
+      <Tabs tabs={tabs.map(({ key, label }) => ({ key, label }))} panels={panels.filter(Boolean)} />
 
       <nav aria-label="다른 프로젝트" className="flex flex-col justify-between gap-3 text-sm sm:flex-row">
         {prev ? (

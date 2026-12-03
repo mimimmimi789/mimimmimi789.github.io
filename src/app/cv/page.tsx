@@ -114,8 +114,8 @@ export default function CVPage() {
         <Section id="publications" title="Publications"><EmptyList items={cv.publications as Entry[]} what="논문" /></Section>
         <Section id="presentations" title="Conference Presentations"><EmptyList items={cv.presentations} what="학회 발표" /></Section>
         <Section id="awards" title="Awards"><EmptyList items={cv.awards} what="수상" /></Section>
-        <Section id="certifications" title="Certifications"><EmptyList items={cv.certifications} what="자격증" /></Section>
-        <Section id="english" title="English Proficiency"><EmptyList items={cv.englishProficiency} what="공인 영어성적" /></Section>
+        {cv.certifications.length > 0 && <Section id="certifications" title="Certifications"><EmptyList items={cv.certifications} what="자격증" /></Section>}
+        {cv.englishProficiency.length > 0 && <Section id="english" title="English Proficiency"><EmptyList items={cv.englishProficiency} what="공인 영어성적" /></Section>}
 
         <Section id="contact" title="Contact">
           {hasContact ? (

@@ -17,37 +17,37 @@
   "researchExperience": [
     {
       "title": "Reconstruction of Total Phosphorus (TP) Time Series by Linking Water Quality Monitoring Networks in the Han River Basin",
-      "role": "Research planning & lead, data processing, model design & implementation, validation and interpretation",
+      "role": "Research lead · planning, data, modeling, validation",
       "period": "",
       "slug": "han-river-water-quality-reconstruction"
     },
     {
-      "title": "Short-Term Suspended Solids Forecasting Dashboard for the Naerincheon River Based on Hydrologic Pre-Forecasting and Transfer Learning (Capstone Design 2, advisor: Prof. 이창희)",
-      "role": "Team of 3 · led data collection, modeling, dashboard and report",
+      "title": "Short-Term Suspended Solids (SS) Forecasting Dashboard for the Naerincheon River Based on Hydrologic Pre-Forecasting and Transfer Learning",
+      "role": "Capstone Design 2 · Team of 3 · led data, modeling, dashboard, report",
       "period": "Fall 2026",
       "slug": "naerincheon-ss-forecasting"
     },
     {
       "title": "Water Region Segmentation for Vision-Based Water Level Measurement",
-      "role": "Research Planning and Technical Direction",
+      "role": "Research planning · technical direction",
       "period": "",
       "slug": "vision-water-region-segmentation"
     },
     {
-      "title": "Rainfall-Runoff Analysis and Heavy-Rain Hazard Route Dashboard for Yongin City (Hydrology course team project)",
-      "role": "Team of 4 · planning, analysis, development and deployment",
+      "title": "Rainfall-Runoff Analysis and Heavy-Rain Hazard Route Dashboard for Yongin City",
+      "role": "Hydrology course · Team of 4 · planning, analysis, development, deployment",
       "period": "Nov 2026",
       "slug": "yongin-heavy-rain-route-dashboard"
     },
     {
       "title": "Analysis of Algal Bloom Potential under Changing Hydrological and Water Quality Conditions at Tancheon 5 Station",
-      "role": "Team research (Myongji University Waternet, Team C)",
+      "role": "Myongji Waternet · Team C",
       "period": "",
       "slug": "tancheon-algal-bloom-potential"
     },
     {
-      "title": "Design of a PN/A Process for Nitrogen Removal from Livestock Manure and Economic Comparison with Nitrification–Denitrification (Capstone Design I, advisor: Prof. 장덕진)",
-      "role": "Team of 5 (Team C)",
+      "title": "Design of a Partial Nitritation/Anammox (PN/A) Process for Nitrogen Removal from Livestock Manure",
+      "role": "Capstone Design 1 · Team of 4",
       "period": "2026.06",
       "slug": "pna-livestock-wastewater-design"
     }
@@ -61,15 +61,15 @@
     }
   ],
   "presentations": [
-    "김민주, 강유민, 나영서, 김영도. \"하천의 유역특성별 영양염류 농도 산정 및 오염원 영향 분석 연구.\" 2026 한국수자원학회 학술발표회 (Korea Water Resources Association Annual Conference), 대학생논문경진대회 5 세션, May 2026. — Outstanding Presentation Paper Award (Excellence Prize)",
-    "강유민, 김민주, 김태영, 이종현. \"물리-가상 복합센서를 활용한 하천의 유역특성별 T-N, T-P 농도 산정 기법 연구.\" 2025년도 여대학원생 공학연구팀제 지원사업 심화과정 (2025 Women Graduate Student Engineering Research Team Support Program, Advanced Course), Korean Society of Civil Engineers & WISET, Dec 2025. — Excellence Award",
-    "강유민, 김민주, 김태영, 이종현. 2025년 여대학원생 공학연구팀제 지원사업 발표대회 (2025 Women Graduate Student Engineering Research Team Support Program Presentation Competition), Korean Society of Civil Engineers, Oct 16, 2025. — Grand Prize"
+    "김민주, 강유민, 나영서, 김영도. \"하천의 유역특성별 영양염류 농도 산정 및 오염원 영향 분석 연구.\" 2026 Korea Water Resources Association Annual Conference (2026 한국수자원학회 학술발표회), Undergraduate Paper Competition, May 2026.",
+    "강유민, 김민주, 김태영, 이종현. \"물리-가상 복합센서를 활용한 하천의 유역특성별 T-N, T-P 농도 산정 기법 연구.\" 2025 Women Graduate Student Engineering Research Team Support Program, Advanced Course (2025년도 여대학원생 공학연구팀제 지원사업 심화과정), KSCE & WISET, Dec 2025.",
+    "강유민, 김민주, 김태영, 이종현. 2025 Women Graduate Student Engineering Research Team Support Program Presentation Competition (2025년 여대학원생 공학연구팀제 지원사업 발표대회), KSCE, Oct 2025."
   ],
   "awards": [
-    "Outstanding Presentation Paper Award — Excellence Prize (우수발표 논문상 · 우수상), Undergraduate Paper Competition, 2026 Korea Water Resources Association Annual Conference (2026년 한국수자원학회 학술발표회 대학생논문경진대회) — Korea Water Resources Association (한국수자원학회), May 22, 2026. Paper: 하천의 유역특성별 영양염류 농도 산정 및 오염원 영향 분석 연구 (first author)",
-    "Excellence Award (우수상), Advanced Course, 2025 Women Graduate Student Engineering Research Team Support Program (2025년도 여대학원생 공학연구팀제 지원사업 심화과정) — Korean Society of Civil Engineers (대한토목학회) & WISET (한국여성과학기술인육성재단), Dec 1, 2025. Team of 4. Project: 물리-가상 복합센서를 활용한 하천의 유역특성별 T-N, T-P 농도 산정 기법 연구",
-    "Grand Prize (대상), 2025 Women Graduate Student Engineering Research Team Support Program Presentation Competition (2025년 여대학원생 공학연구팀제 지원사업 발표대회) — Korean Society of Civil Engineers (대한토목학회), Oct 16, 2025. Team of 4",
-    "Outstanding Presentation Paper Award (우수발표 논문상), 2025 Korea Water Resources Association Annual Conference (2025년 한국수자원학회 학술발표회) — Korea Water Resources Association (한국수자원학회), May 23, 2025. Paper: 가상 센서를 활용한 하천 내 총인(T-P) 및 총질소(T-N) 농도 산정 연구 (7 co-authors, Myongji University & Seoul National University)"
+    "Excellence Prize, Outstanding Presentation Paper Award (우수발표 논문상 우수상) — Korea Water Resources Association, May 22, 2026. Undergraduate Paper Competition, first author.",
+    "Excellence Award (우수상) — KSCE & WISET, Dec 1, 2025. 2025 Women Graduate Student Engineering Research Team Support Program, Advanced Course, team of 4.",
+    "Grand Prize (대상) — Korean Society of Civil Engineers (KSCE), Oct 16, 2025. 2025 Women Graduate Student Engineering Research Team Support Program Presentation Competition, team of 4.",
+    "Outstanding Presentation Paper Award (우수발표 논문상) — Korea Water Resources Association, May 23, 2025. Paper: \"가상 센서를 활용한 하천 내 총인(T-P) 및 총질소(T-N) 농도 산정 연구\" (7 co-authors)."
   ],
   "certifications": [],
   "englishProficiency": []
