@@ -49,7 +49,7 @@ export default function HomePage() {
 
       {/* Research keywords: stack-style cards */}
       <section aria-labelledby="kw" className="space-y-8">
-        <SectionTitle id="kw" description="제한적이고 이질적인 관측자료로 수질을 추정·예측하는 데이터 기반 모델링을 연구합니다.">
+        <SectionTitle id="kw" nowrap description="제한적이고 이질적인 관측자료로 수질을 추정·예측하는 데이터 기반 모델링을 연구합니다.">
           Research Interests
         </SectionTitle>
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
