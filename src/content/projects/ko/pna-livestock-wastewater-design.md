@@ -3,10 +3,10 @@ order: 6
 featured: false
 title: Design of a Partial Nitritation/Anammox (PN/A) Process for Nitrogen Removal from Livestock Manure and Economic Comparison with Nitrification–Denitrification
 shortTitle: PN/A Process Design for Livestock Wastewater
-period: "2026.06 (final presentation)"
+period: "2026.03–2026.06"
 status: completed
-statusNote: 캡스톤디자인 Ⅰ 팀 설계 프로젝트(지도 장덕진 교수, 2026.06.12 발표). 문헌값과 설계 가정에 기반한 계산이며 실험·실증 운전은 포함하지 않음.
-role: 4인 팀 (캡스톤디자인 Ⅰ C조)
+statusNote: ""
+role: 4인 팀 · 설계 계획 발표, 설계·공정 계산 정리
 keywords:
   - Wastewater Treatment
   - Partial Nitritation/Anammox
@@ -53,12 +53,15 @@ charts:
 
 ## Research Background
 
-가축분뇨는 생활하수보다 COD 약 150배, T-N 약 95배, T-P 약 140배 높은 고농도 오염물질을 포함합니다. 특히 혐기소화 후 탈리액은 NH₄⁺-N이 수천 mg/L에 달해 고효율 질소 제거 공정이 필요합니다.
+가축분뇨는 생활하수보다 COD 약 150배, T-N 약 95배, T-P 약 140배 높은 고농도 폐수입니다. 특히 혐기소화·탈수 후 발생하는 탈리액은 유기물은 적지만 NH₄⁺-N이 수천 mg/L에 달해, 기존 질산화–탈질 공정으로는 폭기 에너지와 외부탄소원 부담이 큽니다.
 
 | 공정 | 장점 | 단점 |
 | --- | --- | --- |
 | 질산화–탈질 | 검증된 공정, 안정적 운전 | 폭기비, 탄소원, 슬러지 부담 |
-| PN/A | 산소, 탄소원, 슬러지 절감 | 운전 제어가 어려움 |
+| PN/A | 산소, 탄소원, 슬러지 절감 | 운전 제어가 어렵고 Anammox 균 증식이 느림 |
+
+- 국내외에서 AMX, ANAMMOX, DEMON 등 PN/A 기술이 상용화되어 있으며, 국내에서는 홍천 친환경에너지타운이 가축분뇨·음식물 폐수에 적용함
+- 이에 PN조와 Anammox–탈질 MBBR을 분리한 2-stage 공정을 제안함
 
 ## Research Questions
 
@@ -68,13 +71,15 @@ charts:
 
 ## Research Objectives
 
-- 설계 유입수 특성과 부하 산정
-- PN조, PN 침전조, Anammox–탈질 MBBR 설계
-- 외부탄소원 선정과 경제성 비교
+- 가축분뇨 혐기소화 탈리액의 수질 특성 분석과 설계 기준 수질 선정
+- PN조(CSTR)와 Anammox–탈질 MBBR로 구성된 2-stage 공정의 설계 인자 도출과 반응조 설계
+- 기존 질산화–탈질 공정과의 경제성 비교
 
 ## Study Area & Dataset
 
-**설계 유입수** — 파주 음식물 및 축분혼합시설 자료를 기준으로 했습니다.
+**설계 유입수 선정**
+
+공공데이터포털과 지자체 자료 요청으로 7개 가축분뇨 처리시설(익산, 무주, 홍천, 군위, 고창, 진천, 당진)의 수질자료를 수집했습니다. 시설 간 편차가 커서(T-N은 수십 배 차이) 단순 평균을 설계값으로 쓰기 어려웠고, 성상 분석이 상세한 파주 음식물 및 축분혼합처리시설의 혐기소화 탈리액 평균값을 설계 기준으로 정했습니다.
 
 | 항목 | 설계값 | 항목 | 설계값 |
 | --- | --- | --- | --- |
@@ -85,18 +90,23 @@ charts:
 | sCOD | 3,400 mg/L | TSS | 700 mg/L |
 | T-N | 3,000 mg/L | VSS | 500 mg/L |
 
+**설계 기준 보정**
+
+- **COD fraction:** 문헌의 혐기소화 상등액 COD 분율을 적용해 생분해 가능 COD를 14.1%(약 493.5 mg/L)로 산정. 내부 COD만으로는 탈질이 부족해 외부탄소원이 필요함
+- **유효 암모니아성 질소:** Organic N(680 mg/L)의 30%가 암모니아화된다고 보고, 유효 NH₄⁺-N을 2,504 mg/L(250.4 kgN/d)로 설정
+
 ## Methodology
 
-**공정 구성:** 탈리액 → PN조 (CSTR) → PN 침전조 → Anammox–탈질 MBBR → 하수처리장 연계
+**공정 구성:** 탈리액 → 유량조정·pH 조절 → PN조 (반송류 CSTR) → PN 침전조 → Anammox–탈질 MBBR → 외부탄소원 탈질 → 하수처리장 연계
 
 | 단위 공정 | 주요 설계 내용 |
 | --- | --- |
-| PN조 (CSTR) | MLSS 5,000 mg/L, SRT 400.3d, 반송률 100%, DO 0.3–0.5 mg/L, pH 7.2–7.6, 목표 NO₂⁻-N/NH₄⁺-N 1.32 |
-| PN 침전조 | 고액분리, 슬러지 반송, 후단 MBBR 보호 |
-| Anammox–탈질 MBBR | 담체 충진율 30%. Anammox로 질소 제거 후 잔류 NO₃⁻-N은 외부탄소원으로 탈질 |
-| 외부탄소원 | Methanol, Acetic acid, Sodium acetate 비교 |
-
-유효 NH₄⁺-N 2,504 mg/L 중 56.9%를 NO₂⁻-N으로 전환하도록 설계했고, 최종 용적은 PN조 240 m³, MBBR 1,100 m³입니다.
+| PN조 (반송류 CSTR) | 대표 미생물 Nitrosomonas spp.(AOB). NLR 1.0 kgN/m³·d 기준 용적 240 m³, HRT 2.4 d, MLSS 5,000 mg/L, 반송률 100%. 목표 산화율 56.9%로 NO₂⁻-N/NH₄⁺-N 1.32 형성 |
+| NOB 억제 | 짧은 SRT로 NOB를 씻어내는 방식 대신 DO 0.3–0.5 mg/L, pH 7.2–7.6, FA/FNA 모니터링으로 억제 |
+| PN 침전조 | 원형, 면적 20 m², 직경 5.1 m, 용적 60 m³. AOB 슬러지 반송과 후단 MBBR 보호 |
+| 산소·알칼리도 | SOTR 57.6 kgO₂/h, 설계 송풍량 24–25 m³/min, 알칼리도 1,017.5 kg as CaCO₃/d |
+| Anammox–탈질 MBBR | 대표 미생물 Candidatus Brocadia. HDPE 담체(800 m²/m³) 충진율 30%. NRR 0.22 kgN/m³·d 기준 용적 1,100 m³, HRT 11 d |
+| 외부탄소원 탈질 | Anammox 부산물 NO₃⁻-N 약 300.6 mg/L 제거. 안전성과 취급성을 고려해 sodium acetate(무수 기준 약 90.6 kg/d) 선정, methanol은 대안으로 비교 |
 
 ## Research Findings
 
@@ -107,19 +117,25 @@ charts:
 | 외부탄소원 | 791.4 kgCOD/d | 66.7 kgCOD/d | 91.6% |
 
 - T-N 약 3,000 mg/L에서 496 mg/L로, 전체 질소 제거율 약 83.5%
-- NO₃⁻-N 처리에 sodium acetate 약 90.6 kg/d 필요
-- 단독 방류 공정으로는 한계가 있지만, 고농도 탈리액의 질소부하를 줄이는 전처리 공정으로 적합함
+- Anammox는 독립영양 반응이라 종속영양 탈질 중심 공정보다 잉여슬러지가 적을 것으로 판단함
+- 단독 방류 공정으로는 한계가 있지만, 고농도 탈리액의 질소부하를 줄이는 sidestream 전처리 공정으로 적합함
 
 ## My Contributions
 
-> **TODO:** 본인이 맡은 역할 추가
+- **설계 계획 발표:** 2026.04.03 설계 계획 발표를 맡음
+- **설계·공정 계산:** 교수님 피드백 반영 이후 설계 계산과 공정 계산 정리를 담당함
+- **공동 수행:** 주제 조사, 설계 인자 문헌 조사, 정기 회의와 지도교수 면담에 참여
 
 ## Limitations
 
 - 방류수질 기준(T-N 60 mg/L 이하)은 이 공정 단독으로 충족할 수 없음
-- 질소 제거 중심 설계로 T-P, SS는 산정하지 않음
-- 용존성 인은 본 공정만으로 제거가 어려움
+- 질소 제거 중심 설계로 T-P, SS는 산정하지 않았고, 용존성 인은 제거가 어려움
+- 탈리액의 알칼리도와 sulfate 실측값이 없어 알칼리제 주입량과 Anammox 저해 여부를 확정하지 못함
+- 경제성은 산소·송풍량·탄소원 요구량 비교이며, 단가 기반 LCC 분석은 수행하지 않음
+- Anammox 균은 증식이 느려 초기 운전 안정화 기간이 필요함
 
 ## Future Directions
 
-- 최종 방류를 위한 인 제거, 고도처리 또는 하수처리장 연계 검토
+- 알칼리도와 sulfate 실측을 포함한 실시설계 검토
+- 인 제거, 고도처리 또는 하수처리장 연계 공정 검토
+- 설비비·약품비·전력비를 반영한 LCC 기반 경제성 평가

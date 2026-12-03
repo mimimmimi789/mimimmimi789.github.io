@@ -5,7 +5,7 @@ title: Water Region Segmentation for Vision-Based Water Level Measurement
 shortTitle: Vision-Based Water Region Segmentation
 period: ""
 status: planning
-statusNote: 연구 기획과 모델 검토 단계. 학습과 성능 검증은 아직 수행하지 않음.
+statusNote: ""
 role: 연구 기획 · 기술 방향 설정
 keywords:
   - Computer Vision
@@ -37,8 +37,6 @@ materials: []
 > **TODO:** 영상 데이터 수, 촬영 조건, 라벨링 규모 확인 필요
 
 ## Methodology
-
-> **진행 상태:** 아래 모델은 검토 대상이며, 실제 학습과 성능 검증은 아직 수행되지 않았습니다.
 
 | 모델 | 상태 |
 | --- | --- |

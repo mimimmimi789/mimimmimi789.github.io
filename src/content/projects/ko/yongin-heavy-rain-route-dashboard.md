@@ -5,7 +5,7 @@ title: Rainfall-Runoff Analysis and Heavy-Rain Hazard Route Dashboard for Yongin
 shortTitle: Yongin Heavy-Rain Hazard Route Dashboard
 period: "Nov 2026"
 status: completed
-statusNote: 수문학 수업 최종 프로젝트로 완료함(2026.11.22 최종발표). GitHub Pages에 공개 운영 중이며, 판정 기준은 팀이 정한 임시값임.
+statusNote: ""
 role: 4인 팀 · 기획, 분석, 개발, 배포 전담
 keywords:
   - Rainfall-Runoff (SCS-CN)
@@ -94,8 +94,6 @@ charts:
 | 둔치주차장 | 행정안전부 생활안전지도 | 차량 이동 안내 |
 
 ## Methodology
-
-> **진행 상태:** 아래 2–4의 판정 기준은 팀이 정한 임시 기준이며, 관측자료로 검증되지 않았습니다.
 
 1. **강우유출 분석:** SCS-CN으로 행정동별 직접유출고 계산 (토양군 C 일괄 가정), 20/50/100mm 시나리오 비교
 2. **지하차도 강한 비 표시:** OSM에서 지하차도 66곳 추출, 시간당 30mm 또는 3시간 60mm 이상이면 해당 시간대 표시

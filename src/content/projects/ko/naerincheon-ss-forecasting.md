@@ -5,7 +5,7 @@ title: Short-Term Suspended Solids (SS) Forecasting Dashboard for the Naerincheo
 shortTitle: Naerincheon Suspended Solids Forecasting
 period: "Fall 2026"
 status: completed
-statusNote: 캡스톤디자인 2 팀 프로젝트(2026년 2학기, 지도 이창희 교수)로 완료함. 대시보드는 매일 07:30 자동 갱신 중이며, 평가는 주 1회 채수일 기준임.
+statusNote: ""
 role: 3인 팀 · 자료 수집, 모델, 대시보드, 보고서 주도
 keywords:
   - Suspended Solids (SS)

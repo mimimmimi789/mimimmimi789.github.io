@@ -5,7 +5,7 @@ title: Reconstruction of Total Phosphorus (TP) Time Series by Linking Water Qual
 shortTitle: Han River TP Time-Series Reconstruction
 period: ""
 status: results-obtained
-statusNote: 핵심 모델 비교와 후속 기간 검증까지 수행함. 지점별 성능 편차 원인 분석은 후속 과제로 남음.
+statusNote: ""
 role: 연구 기획 · 데이터 구축 · 모델 설계·구현 · 검증
 keywords:
   - Total Phosphorus (TP)

@@ -5,8 +5,8 @@ title: Analysis of Algal Bloom Potential under Changing Hydrological and Water Q
 shortTitle: Tancheon Algal Bloom Potential Analysis
 period: ""
 status: completed
-statusNote: 학술발표회 발표 팀 연구(발표 이채환). 클로로필-a 자료가 없어 녹조를 직접 판정하지 않고 환경 조건을 점수화한 간접 지표로 평가함.
-role: 팀 연구 (명지대학교 워터넷 C조)
+statusNote: ""
+role: 팀 연구 (명지대학교 워터넷 C조) · 연구 전반 주도
 keywords:
   - Algal Bloom Potential
   - Urban River (Tancheon)
@@ -117,7 +117,10 @@ charts:
 
 ## My Contributions
 
-> **TODO:** 본인이 맡은 역할 추가 (발표 자료에는 발표자와 조 이름만 기재됨)
+- **연구 설계:** 탄천5 지점 선정과 녹조 발생 가능성 점수(4개 조건, 0–4점) 설계
+- **자료 구축:** WEIS 수질·WAMIS 수문 자료 수집, 측정일 기준 매핑과 15일 필터링
+- **분석:** 피어슨 상관분석, 점수의 계절·시계열 분석, 랜덤포레스트 변수 기여도 분석
+- **해석·정리:** 결과 해석과 한계·후속 연구 방향 정리
 
 ## Limitations
 
