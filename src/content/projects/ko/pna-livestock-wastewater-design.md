@@ -6,7 +6,7 @@ shortTitle: PN/A Process Design for Livestock Wastewater
 period: "2026.03–2026.06"
 status: completed
 statusNote: ""
-role: 4인 팀 · 설계 계획 발표, 설계·공정 계산 정리
+role: 4인 팀 · 설계 계산, 설계 인자 조사, 발표 자료·보고서 공동 수행
 keywords:
   - Wastewater Treatment
   - Partial Nitritation/Anammox
@@ -122,9 +122,12 @@ charts:
 
 ## My Contributions
 
-- **설계 계획 발표:** 2026.04.03 설계 계획 발표를 맡음
-- **설계·공정 계산:** 교수님 피드백 반영 이후 설계 계산과 공정 계산 정리를 담당함
-- **공동 수행:** 주제 조사, 설계 인자 문헌 조사, 정기 회의와 지도교수 면담에 참여
+팀원 4명이 설계 계산, 설계 인자 조사, 발표 자료와 보고서 작성을 함께 나눠 수행했습니다.
+
+- **설계 계산:** PN조·침전조·MBBR 용적, 산소·송풍량, 외부탄소원 요구량 산정
+- **설계 인자 조사:** 문헌 기반 운전 인자와 동역학적 계수 조사
+- **발표 자료·보고서:** 발표 자료와 최종 보고서 작성
+- **발표:** 2026.04.03 설계 계획 발표
 
 ## Limitations
 
