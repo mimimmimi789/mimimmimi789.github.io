@@ -3,6 +3,7 @@ import profile from "@/content/profile/profile.json";
 import { getAllProjects } from "@/lib/projects";
 import SectionTitle from "@/components/SectionTitle";
 import StatusBadge from "@/components/StatusBadge";
+import { asset } from "@/lib/content";
 
 export default function HomePage() {
   const featured = getAllProjects().filter((p) => p.featured).slice(0, 3);
@@ -11,17 +12,7 @@ export default function HomePage() {
     <div className="space-y-16">
       {/* Hero */}
       <section className="relative overflow-hidden rounded-3xl glass px-6 py-12 sm:px-10 sm:py-16">
-        {/* 동심원 장식 */}
-        <div aria-hidden className="pointer-events-none absolute -top-24 -right-24 hidden sm:block">
-          {[420, 320, 220, 120].map((s) => (
-            <span
-              key={s}
-              className="absolute rounded-full border border-brand-200/70"
-              style={{ width: s, height: s, top: (420 - s) / 2, left: (420 - s) / 2 }}
-            />
-          ))}
-          <span className="absolute rounded-full bg-gradient-to-br from-brand-300/40 to-brand-500/30" style={{ width: 120, height: 120, top: 150, left: 150 }} />
-        </div>
+        <div className="flex flex-col-reverse gap-10 md:flex-row md:items-center md:justify-between">
         <div className="relative max-w-2xl">
           <p className="text-sm font-semibold tracking-wide text-brand-600">{profile.position}</p>
           <h1 className="mt-2 text-4xl font-extrabold tracking-tight text-ink sm:text-5xl">
@@ -41,6 +32,21 @@ export default function HomePage() {
               Academic CV
             </Link>
           </div>
+        </div>
+        {profile.photo && (
+          <div className="relative mx-auto flex h-64 w-64 shrink-0 items-center justify-center sm:h-72 sm:w-72 md:mx-0">
+            {/* 동심원 장식 */}
+            <span aria-hidden className="absolute inset-0 rounded-full border border-brand-200/70" />
+            <span aria-hidden className="absolute inset-4 rounded-full border border-brand-200/80" />
+            <span aria-hidden className="absolute inset-8 rounded-full bg-gradient-to-br from-brand-100 to-brand-300/60" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={asset(profile.photo)}
+              alt={`${profile.name} 프로필 사진`}
+              className="relative h-48 w-48 rounded-full object-cover object-top shadow-[0_12px_30px_-10px_rgb(43_107_230_/_0.55)] ring-4 ring-white sm:h-52 sm:w-52"
+            />
+          </div>
+        )}
         </div>
       </section>
 
