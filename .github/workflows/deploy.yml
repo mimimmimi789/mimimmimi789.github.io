@@ -16,10 +16,12 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci
-      - run: npm run build
-        env:
-          # <id>.github.io 저장소면 루트(/)에, 그 외 저장소면 /<repo>/ 경로에 배포됩니다.
-          NEXT_PUBLIC_BASE_PATH: ${{ endsWith(github.event.repository.name, '.github.io') && '' || format('/{0}', github.event.repository.name) }}
+      # <id>.github.io 저장소면 루트(/)에, 그 외 저장소면 /<repo>/ 경로에 배포됩니다.
+      - name: Build
+        run: |
+          REPO="${{ github.event.repository.name }}"
+          if [[ "$REPO" == *.github.io ]]; then export NEXT_PUBLIC_BASE_PATH=""; else export NEXT_PUBLIC_BASE_PATH="/$REPO"; fi
+          npm run build
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with: { path: out }
