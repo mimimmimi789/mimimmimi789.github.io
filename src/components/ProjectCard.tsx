@@ -1,6 +1,5 @@
 import Link from "next/link";
 import type { ProjectMeta } from "@/types/content";
-import StatusBadge from "./StatusBadge";
 import Keywords from "./Keywords";
 
 export default function ProjectCard({ project, index }: { project: ProjectMeta; index?: number }) {
@@ -12,7 +11,6 @@ export default function ProjectCard({ project, index }: { project: ProjectMeta; 
             {String(index + 1).padStart(2, "0")}
           </span>
         )}
-        <StatusBadge status={project.status} />
         {project.period && <span className="text-xs text-slate-500">{project.period}</span>}
       </div>
       <div>

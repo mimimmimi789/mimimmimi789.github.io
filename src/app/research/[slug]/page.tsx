@@ -3,7 +3,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllProjects, getProject } from "@/lib/projects";
 import { asset } from "@/lib/content";
-import StatusBadge from "@/components/StatusBadge";
 import Keywords from "@/components/Keywords";
 import Tabs from "@/components/Tabs";
 import Chart from "@/components/Chart";
@@ -99,7 +98,6 @@ export default async function ProjectPage({ params }: Props) {
       <header className="space-y-5">
         <div className="flex flex-wrap items-center gap-3">
           <span className="icon-tile text-xs font-medium">{String(project.order).padStart(2, "0")}</span>
-          <StatusBadge status={project.status} />
           {project.period && <span className="text-sm text-slate-500">{project.period}</span>}
         </div>
         <h1 className="max-w-4xl text-3xl leading-tight font-medium tracking-tight text-ink sm:text-4xl">{project.title}</h1>
@@ -108,8 +106,8 @@ export default async function ProjectPage({ params }: Props) {
         <Keywords items={project.keywords} />
       </header>
 
-      {/* 제공된 사실 기반 수치 + 진행 상태 */}
-      {(project.stats?.length || project.statusNote) && (
+      {/* 제공된 사실 기반 수치 */}
+      {project.stats && project.stats.length > 0 && (
         <section className="relative">
           <div aria-hidden className="pointer-events-none absolute inset-x-[-15%] top-1/2 -z-10 h-64 -translate-y-1/2 bg-[radial-gradient(closest-side,rgb(140_180_248_/_0.4),transparent)] blur-2xl" />
           <div className="panel p-5 sm:p-8">
@@ -122,11 +120,6 @@ export default async function ProjectPage({ params }: Props) {
                   </li>
                 ))}
               </ul>
-            )}
-            {project.statusNote && (
-              <div className="glass mt-5 px-5 py-4 text-center text-sm leading-6 text-slate-600">
-                <span className="font-medium text-ink">진행 상태 · </span>{project.statusNote}
-              </div>
             )}
           </div>
         </section>

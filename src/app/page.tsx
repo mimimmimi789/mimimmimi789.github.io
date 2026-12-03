@@ -1,7 +1,6 @@
 import Link from "next/link";
 import profile from "@/content/profile/profile.json";
 import { getAllProjects } from "@/lib/projects";
-import StatusBadge from "@/components/StatusBadge";
 import { asset } from "@/lib/content";
 
 const EYEBROW = "text-xs font-medium uppercase tracking-[0.3em] text-brand-600";
@@ -82,7 +81,7 @@ export default function HomePage() {
         </div>
         <ol className="mt-6 divide-y divide-brand-100 border-y border-brand-100">
           {featured.map((p, i) => (
-            <li key={p.slug} className="group relative grid gap-3 py-8 md:grid-cols-[110px_1fr_auto] md:items-baseline md:gap-8">
+            <li key={p.slug} className="group relative grid gap-3 py-8 md:grid-cols-[110px_1fr] md:items-baseline md:gap-8">
               <span className="text-5xl font-semibold tracking-tight text-brand-100 transition-colors group-hover:text-brand-300 md:text-6xl">{String(i + 1).padStart(2, "0")}</span>
               <div>
                 <h3 className="text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
@@ -90,7 +89,6 @@ export default function HomePage() {
                 </h3>
                 <p className="mt-2 line-clamp-2 max-w-2xl text-sm leading-6 text-slate-500">{p.summary}</p>
               </div>
-              <span className="justify-self-start"><StatusBadge status={p.status} /></span>
             </li>
           ))}
         </ol>

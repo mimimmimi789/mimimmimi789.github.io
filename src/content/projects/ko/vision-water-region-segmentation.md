@@ -12,7 +12,7 @@ keywords:
   - Semantic Segmentation
   - Water Level Measurement
   - Few-Label Learning
-summary: 투명한 원통형 수조 영상에서 물 영역을 분할해 영상 기반 수위 측정에 활용하는 컴퓨터 비전 연구.
+summary: 투명한 원통형 수조 영상에서 물 영역을 분할해 영상 기반 수위 측정에 활용하는 방법을 검토하는 컴퓨터 비전 연구 기획.
 stats:
   - value: "4"
     label: Models considered
