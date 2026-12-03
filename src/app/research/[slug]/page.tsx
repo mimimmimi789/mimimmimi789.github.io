@@ -93,41 +93,40 @@ export default async function ProjectPage({ params }: Props) {
       </nav>
 
       {/* 개요 */}
-      <header className="glass relative overflow-hidden p-6 sm:p-10">
-        <span aria-hidden className="pointer-events-none absolute top-4 right-6 hidden text-7xl leading-none font-black text-brand-100 select-none md:block">
-          {String(project.order).padStart(2, "0")}
-        </span>
-        <div className="relative space-y-4">
-          <div className="flex flex-wrap items-center gap-3">
-            <StatusBadge status={project.status} />
-            {project.period && <span className="text-sm text-slate-500">Period: {project.period}</span>}
-          </div>
-          <h1 className="max-w-3xl md:pr-28 text-2xl leading-tight font-extrabold tracking-tight text-ink sm:text-3xl">
-            {project.title}
-          </h1>
-          <p className="max-w-3xl leading-7 text-slate-700">{project.summary}</p>
-          <p className="text-sm"><span className="font-semibold text-brand-700">Role · </span>{project.role}</p>
-          <Keywords items={project.keywords} />
-          {project.statusNote && (
-            <p className="rounded-lg bg-brand-50 px-3 py-2 text-sm text-brand-800">
-              <strong className="font-semibold">진행 상태:</strong> {project.statusNote}
-            </p>
-          )}
+      <header className="space-y-5">
+        <div className="flex flex-wrap items-center gap-3">
+          <span className="icon-tile text-xs font-medium">{String(project.order).padStart(2, "0")}</span>
+          <StatusBadge status={project.status} />
+          {project.period && <span className="text-sm text-slate-500">{project.period}</span>}
         </div>
+        <h1 className="max-w-4xl text-3xl leading-tight font-medium tracking-tight text-ink sm:text-4xl">{project.title}</h1>
+        <p className="max-w-3xl leading-7 text-slate-600">{project.summary}</p>
+        <p className="text-sm text-slate-600"><span className="text-slate-400">Role · </span>{project.role}</p>
+        <Keywords items={project.keywords} />
       </header>
 
-      {/* 제공된 사실 기반 수치 */}
-      {project.stats && project.stats.length > 0 && (
-        <ul className="grid grid-cols-2 gap-5 sm:grid-cols-4" aria-label="Dataset overview">
-          {project.stats.map((s) => (
-            <li key={s.label} className="mx-auto w-full max-w-[160px]">
-              <div className="stat-bubble">
-                <span className="text-xl font-extrabold sm:text-2xl">{s.value}</span>
-                <span className="mt-1 text-[11px] leading-tight opacity-90">{s.label}</span>
+      {/* 제공된 사실 기반 수치 + 진행 상태 */}
+      {(project.stats?.length || project.statusNote) && (
+        <section className="relative">
+          <div aria-hidden className="pointer-events-none absolute inset-x-[-15%] top-1/2 -z-10 h-64 -translate-y-1/2 bg-[radial-gradient(closest-side,rgb(140_180_248_/_0.4),transparent)] blur-2xl" />
+          <div className="panel p-5 sm:p-8">
+            {project.stats && project.stats.length > 0 && (
+              <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4" aria-label="Key figures">
+                {project.stats.map((s) => (
+                  <li key={s.label} className="stat-card">
+                    <p className="text-2xl font-medium tracking-tight text-brand-600 sm:text-3xl">{s.value}</p>
+                    <p className="mt-1.5 text-xs leading-snug text-slate-500">{s.label}</p>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {project.statusNote && (
+              <div className="glass mt-5 px-5 py-4 text-center text-sm leading-6 text-slate-600">
+                <span className="font-medium text-ink">진행 상태 · </span>{project.statusNote}
               </div>
-            </li>
-          ))}
-        </ul>
+            )}
+          </div>
+        </section>
       )}
 
       <Tabs tabs={tabs.map(({ key, label }) => ({ key, label }))} panels={panels} />

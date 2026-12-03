@@ -3,12 +3,13 @@ import Link from "next/link";
 import skills from "@/content/profile/skills.json";
 import type { SkillCategory } from "@/types/content";
 import SectionTitle from "@/components/SectionTitle";
+import Icon from "@/components/Icon";
 import { getAllProjects } from "@/lib/projects";
 
 export const metadata: Metadata = { title: "Research Skills", description: "연구 역량 및 도구" };
 
 const BADGE = {
-  applied: { text: "연구 적용", cls: "bg-brand-500 text-white" },
+  applied: { text: "연구 적용", cls: "bg-brand-50 text-brand-700 border border-brand-100" },
   reviewed: { text: "검토", cls: "border border-slate-300 text-slate-600 bg-white" },
 } as const;
 
@@ -28,10 +29,10 @@ export default function SkillsPage() {
       </header>
 
       <div className="grid gap-6 md:grid-cols-2">
-        {categories.map((c) => (
+        {categories.map((c, i) => (
           <section key={c.category} className="glass p-6" aria-labelledby={c.category}>
-            <h2 id={c.category} className="mb-4 flex items-center gap-2.5 font-bold text-ink">
-              <span aria-hidden className="pill-marker scale-75" />{c.category}
+            <h2 id={c.category} className="mb-5 flex items-center gap-3 text-lg font-medium tracking-tight text-ink">
+              <span className="icon-tile"><Icon name={["code", "drop", "chart", "wave"][i % 4]} /></span>{c.category}
             </h2>
             <ul className="divide-y divide-brand-50">
               {c.items.map((s) => (

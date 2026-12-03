@@ -54,9 +54,9 @@ export default function Tabs({ tabs, panels }: { tabs: Tab[]; panels: React.Reac
             aria-controls={`panel-${t.key}`}
             tabIndex={active === i ? 0 : -1}
             onClick={() => select(i)}
-            className={`shrink-0 rounded-xl px-4 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
+            className={`shrink-0 rounded-lg px-4 py-2 text-sm whitespace-nowrap transition-colors ${
               active === i
-                ? "bg-brand-500 text-white shadow-[0_6px_14px_-6px_rgb(43_107_230_/_0.7)]"
+                ? "bg-brand-500 font-medium text-white shadow-[0_6px_14px_-6px_rgb(43_107_230_/_0.7)]"
                 : "text-slate-600 hover:bg-brand-50 hover:text-brand-700"
             }`}
           >

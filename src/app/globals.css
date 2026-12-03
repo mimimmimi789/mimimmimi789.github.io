@@ -18,13 +18,18 @@ html {
   scroll-behavior: smooth;
 }
 
+html, body {
+  overflow-x: clip;
+}
+
 body {
   color: var(--color-ink);
-  background-color: #f7faff;
+  background-color: #fbfcff;
   background-image:
-    radial-gradient(1200px 600px at 85% -10%, #dce8fe 0%, transparent 60%),
-    radial-gradient(900px 500px at -10% 30%, #eaf1ff 0%, transparent 55%),
-    linear-gradient(180deg, #ffffff 0%, #f3f7ff 100%);
+    radial-gradient(900px 420px at 50% 0%, rgb(220 232 254 / 0.55) 0%, transparent 70%),
+    radial-gradient(1100px 520px at 0% 55%, rgb(188 211 252 / 0.35) 0%, transparent 65%),
+    radial-gradient(1100px 520px at 100% 60%, rgb(188 211 252 / 0.35) 0%, transparent 65%),
+    linear-gradient(180deg, #ffffff 0%, #f6f9ff 100%);
   background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
 }
@@ -34,39 +39,59 @@ body {
 }
 
 @layer components {
-  /* 반투명 카드 */
+  /* 은은한 반투명 카드 */
   .glass {
-    @apply rounded-2xl border border-white/80 bg-white/70 backdrop-blur-sm;
-    box-shadow: 0 8px 30px -12px rgb(43 107 230 / 0.22), 0 1px 0 rgb(255 255 255 / 0.9) inset;
+    @apply rounded-2xl border border-white bg-white/65 backdrop-blur-md;
+    box-shadow: 0 1px 2px rgb(26 36 51 / 0.04), 0 12px 32px -18px rgb(43 107 230 / 0.25);
   }
-  /* 섹션 제목 앞 토글형 마커 */
-  .pill-marker {
-    @apply relative inline-block h-5 w-9 shrink-0 rounded-full bg-brand-500;
-    box-shadow: 0 2px 8px rgb(43 107 230 / 0.35);
+  /* 바깥 패널 (카드를 감싸는 큰 반투명 영역) */
+  .panel {
+    @apply rounded-3xl border border-white/90 bg-white/40 backdrop-blur-md;
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.9), 0 20px 60px -30px rgb(43 107 230 / 0.35);
   }
-  .pill-marker::after {
-    content: "";
-    @apply absolute top-1/2 left-[3px] h-3.5 w-3.5 -translate-y-1/2 rounded-full bg-white;
+  /* 파란 아이콘 타일 */
+  .icon-tile {
+    @apply inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-white;
+    background: linear-gradient(180deg, #4b86f0 0%, #2b6be6 100%);
+    box-shadow: 0 6px 14px -6px rgb(43 107 230 / 0.6), inset 0 1px 0 rgb(255 255 255 / 0.25);
   }
-  /* 파란 그라디언트 원형 수치 */
-  .stat-bubble {
-    @apply flex aspect-square flex-col items-center justify-center rounded-full p-3 text-center text-white;
-    background: radial-gradient(circle at 30% 25%, #6fa0f5 0%, #2b6be6 55%, #1b45a0 100%);
-    box-shadow: 0 10px 24px -8px rgb(43 107 230 / 0.55), 0 0 0 6px rgb(43 107 230 / 0.08);
+  .icon-tile-soft {
+    @apply inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-slate-200/80 bg-white text-slate-500;
+    box-shadow: 0 2px 6px -2px rgb(26 36 51 / 0.08);
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-brand-500 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-brand-600;
+    box-shadow: 0 8px 18px -8px rgb(43 107 230 / 0.7);
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-lg border border-slate-200 bg-white px-5 py-2.5 text-sm font-medium text-ink transition-colors hover:border-brand-200 hover:text-brand-700;
+  }
+  /* 수치 카드 */
+  .stat-card {
+    @apply rounded-2xl border border-white bg-white/75 px-4 py-5 text-center backdrop-blur-md;
+    box-shadow: 0 12px 30px -18px rgb(43 107 230 / 0.35);
   }
   .keyword {
-    @apply inline-block rounded-full border border-brand-100 bg-brand-50 px-2.5 py-0.5 text-xs font-medium text-brand-700;
+    @apply inline-block rounded-md border border-slate-200/80 bg-white/80 px-2 py-0.5 text-xs font-medium text-slate-600;
+  }
+  /* 장식용 구체 */
+  .orb {
+    @apply pointer-events-none absolute rounded-full;
+    background: radial-gradient(circle at 30% 28%, #cfe0ff 0%, #6f9ff2 35%, #2b6be6 62%, #3b3fbf 100%);
+    filter: saturate(1.05);
   }
 }
 
 /* Markdown 본문 */
 .research-prose h2 {
-  @apply mt-0 mb-4 flex scroll-mt-32 items-center gap-3 text-xl font-bold text-ink;
+  @apply mt-0 mb-4 flex scroll-mt-32 items-center gap-3 text-xl font-medium tracking-tight text-ink;
 }
 .research-prose h2::before {
   content: "";
-  @apply inline-block h-4 w-7 shrink-0 rounded-full bg-brand-500;
-  box-shadow: inset -12px 0 0 0 var(--color-brand-500), inset 0 0 0 3px var(--color-brand-500), inset 0 0 0 20px #fff;
+  @apply inline-block h-6 w-6 shrink-0 rounded-md;
+  background: linear-gradient(180deg, #4b86f0 0%, #2b6be6 100%) ;
+  box-shadow: 0 4px 10px -4px rgb(43 107 230 / 0.6);
+  -webkit-mask: none;
 }
 .research-prose h2:first-child { @apply mt-0; }
 .research-prose p { @apply my-3 leading-7 text-slate-700; }
@@ -74,10 +99,10 @@ body {
 .research-prose ol { @apply my-3 list-decimal space-y-1.5 pl-5 text-slate-700; }
 .research-prose li { @apply leading-7; }
 .research-prose strong { @apply font-semibold text-ink; }
-.research-prose .table-wrap { @apply my-4 overflow-x-auto rounded-xl border border-brand-100 bg-white/80; }
+.research-prose .table-wrap { @apply my-4 overflow-x-auto rounded-xl border border-slate-200/70 bg-white/80; }
 .research-prose table { @apply w-full border-collapse text-sm; }
-.research-prose th { @apply bg-brand-50 px-4 py-2.5 text-left font-semibold whitespace-nowrap text-brand-700; }
-.research-prose td { @apply border-t border-brand-50 px-4 py-2.5 align-top text-slate-700; }
+.research-prose th { @apply bg-slate-50/80 px-4 py-2.5 text-left font-medium whitespace-nowrap text-slate-700; }
+.research-prose td { @apply border-t border-slate-100 px-4 py-2.5 align-top text-slate-600; }
 .research-prose blockquote { @apply my-4 rounded-xl border-l-4 border-brand-300 bg-brand-50/70 px-4 py-1 text-sm; }
 .research-prose blockquote.note-todo { @apply border-amber-400 bg-amber-50; }
 .research-prose blockquote.note-todo strong { @apply text-amber-800; }

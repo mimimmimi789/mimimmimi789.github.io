@@ -18,10 +18,10 @@ export default function SiteHeader({ name }: { name: string }) {
     href === "/" ? pathname === "/" : pathname.startsWith(href.replace(/\/$/, ""));
 
   return (
-    <header className="sticky top-0 z-20 border-b border-white/70 bg-white/75 backdrop-blur-md">
+    <header className="sticky top-0 z-20 border-b border-slate-200/50 bg-white/70 backdrop-blur-md">
       <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-3 sm:px-6">
-        <Link href="/" className="flex items-center gap-2 font-bold tracking-tight text-ink">
-          <span aria-hidden className="h-2.5 w-2.5 rounded-full bg-brand-500" />
+        <Link href="/" className="flex items-center gap-2 font-medium tracking-tight text-ink">
+          <span aria-hidden className="h-5 w-5 rounded-md bg-gradient-to-b from-brand-400 to-brand-500 shadow-[0_4px_10px_-4px_rgb(43_107_230_/_0.7)]" />
           {name}
         </Link>
         <nav aria-label="주요 메뉴">
@@ -31,9 +31,9 @@ export default function SiteHeader({ name }: { name: string }) {
                 <Link
                   href={item.href}
                   aria-current={isActive(item.href) ? "page" : undefined}
-                  className={`rounded-full px-3 py-1.5 transition-colors ${
+                  className={`rounded-lg px-3 py-1.5 transition-colors ${
                     isActive(item.href)
-                      ? "bg-brand-500 text-white"
+                      ? "bg-brand-50 font-medium text-brand-700"
                       : "text-slate-600 hover:bg-brand-50 hover:text-brand-700"
                   }`}
                 >

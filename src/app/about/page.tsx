@@ -32,7 +32,7 @@ export default function AboutPage() {
         <dl className="glass grid gap-x-6 gap-y-3 p-6 sm:grid-cols-[180px_1fr]">
           {facts.map(([k, v]) => (
             <div key={k} className="contents">
-              <dt className="text-sm font-semibold text-brand-700">{k}</dt>
+              <dt className="text-sm font-medium text-slate-400">{k}</dt>
               <dd className="text-sm text-slate-700">{v}</dd>
             </div>
           ))}
@@ -44,7 +44,7 @@ export default function AboutPage() {
         <ol className="grid gap-3 sm:grid-cols-2">
           {profile.interests.map((k, i) => (
             <li key={k} className="glass flex items-center gap-4 px-5 py-4">
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-500 text-sm font-bold text-white">
+              <span className="icon-tile text-xs font-medium">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <span className="text-sm font-medium text-slate-700">{k}</span>

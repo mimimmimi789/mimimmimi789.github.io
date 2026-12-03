@@ -12,8 +12,8 @@ export const metadata: Metadata = { title: "Academic CV", description: `Academic
 function Section({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
   return (
     <section aria-labelledby={id} className="grid gap-3 border-t border-brand-100 py-6 first:border-t-0 sm:grid-cols-[200px_1fr]">
-      <h2 id={id} className="flex items-center gap-2 text-sm font-bold tracking-wide text-brand-700 uppercase">
-        <span aria-hidden className="h-2 w-2 rounded-full bg-brand-500" />{title}
+      <h2 id={id} className="flex items-center gap-2.5 text-sm font-medium text-ink">
+        <span aria-hidden className="h-4 w-4 rounded bg-gradient-to-b from-brand-400 to-brand-500" />{title}
       </h2>
       <div className="space-y-3 text-sm text-slate-700">{children}</div>
     </section>
@@ -64,13 +64,13 @@ export default function CVPage() {
           )}
         <div className="space-y-2">
           <SectionTitle as="h1">Academic CV</SectionTitle>
-          <p className="text-lg font-semibold text-ink">{profile.name} <span className="text-slate-400">({profile.koreanName})</span></p>
+          <p className="text-lg font-medium text-ink">{profile.name} <span className="text-slate-400">({profile.koreanName})</span></p>
           <p className="text-sm text-slate-600">{profile.position}</p>
         </div>
         </div>
         {/* CV PDF가 있을 때만 다운로드 버튼 표시 (cv.json 의 pdf) */}
         {cv.pdf && (
-          <a href={asset(cv.pdf)} className="rounded-full bg-brand-500 px-5 py-2.5 text-sm font-semibold text-white hover:bg-brand-600" download>
+          <a href={asset(cv.pdf)} className="btn-primary" download>
             Download CV (PDF)
           </a>
         )}

@@ -128,9 +128,9 @@ function Heatmap({ chart }: { chart: ProjectChart }) {
 
 export default function Chart({ chart }: { chart: ProjectChart }) {
   return (
-    <figure className="not-prose my-8 rounded-xl border border-brand-100 bg-white/80 p-4 sm:p-5">
+    <figure className="not-prose my-8 rounded-2xl border border-slate-200/60 bg-white/80 p-4 sm:p-6">
       <figcaption className="mb-4">
-        <p className="text-sm font-semibold text-ink">{chart.title}</p>
+        <p className="text-sm font-medium text-ink">{chart.title}</p>
         {chart.unit && chart.type !== "heatmap" && <p className="text-xs text-slate-500">단위: {chart.unit}</p>}
       </figcaption>
       <div className="overflow-x-auto">
