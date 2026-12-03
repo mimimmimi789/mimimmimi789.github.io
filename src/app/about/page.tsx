@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import profile from "@/content/profile/profile.json";
 import { getProfileMarkdown } from "@/lib/content";
 import SectionTitle from "@/components/SectionTitle";
-import Icon from "@/components/Icon";
 import identity from "@/content/profile/identity.json";
 
 export const metadata: Metadata = { title: "About", description: "연구자 소개 및 연구 관심 분야" };
@@ -30,60 +29,72 @@ export default function AboutPage() {
       </section>
 
 
-      <section aria-labelledby="identity" className="space-y-6">
+      <section aria-labelledby="identity" className="space-y-16">
         <SectionTitle id="identity" description={identity.subtitleKo}>Research Identity</SectionTitle>
 
-        <div className="panel relative overflow-hidden p-6 sm:p-10">
-          <p className="text-xs font-medium uppercase tracking-[0.18em] text-brand-600">{identity.eyebrow}</p>
-          <h3 className="mt-3 text-2xl font-medium tracking-tight text-ink sm:text-4xl">{identity.title}</h3>
-          <p className="mt-2 text-sm font-medium text-brand-700">{identity.subtitle}</p>
-          <p className="mt-4 max-w-3xl text-sm italic leading-6 text-slate-500">{identity.tagline}</p>
-          <div className="mt-6 grid max-w-4xl gap-3 text-[15px] leading-7 text-slate-700">
-            {identity.intro.map((t) => <p key={t}>{t}</p>)}
-          </div>
-        </div>
-
-        <div className="glass p-6 sm:p-8">
-          <p className="text-xs font-medium uppercase tracking-[0.18em] text-brand-600">Research DNA</p>
-          <p className="mt-2 text-xl font-medium tracking-tight text-ink sm:text-2xl">{identity.dna.title}</p>
-          <p className="text-sm text-slate-500">{identity.dna.caption}</p>
-          <ol className="mt-6 grid gap-3 sm:grid-cols-3">
-            {identity.dna.steps.map((d, i) => (
-              <li key={d.en} className="rounded-xl border border-brand-100 bg-white/70 p-4">
-                <p className="text-[11px] font-medium tracking-wider text-brand-600">{String(i + 1).padStart(2, "0")}</p>
-                <p className="mt-1 text-base font-medium text-ink">{d.en}</p>
-                <p className="mt-1 text-xs leading-5 text-slate-500">{d.ko}</p>
-              </li>
-            ))}
-          </ol>
-          <div className="mt-3 rounded-xl bg-gradient-to-r from-brand-500 to-brand-600 px-5 py-3 text-white">
-            <p className="text-sm font-medium">{identity.dna.base}</p>
-            <p className="text-xs text-white/80">{identity.dna.baseKo}</p>
-          </div>
-        </div>
-
+        {/* 타이틀 */}
         <div>
-          <p className="mb-4 text-sm font-medium text-ink">My Research Principles</p>
-          <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {identity.principles.map((t, i) => (
-              <li key={t.en} className="glass flex flex-col gap-3 p-6">
-                <div className="flex items-center gap-3">
-                  <span className="icon-tile"><Icon name={t.icon} /></span>
-                  <span className="text-xs font-medium text-slate-400">{String(i + 1).padStart(2, "0")}</span>
-                </div>
-                <p className="text-[15px] font-medium text-ink">{t.en}</p>
-                <p className="text-sm leading-6 text-slate-700">{t.ko}</p>
-                <p className="mt-auto border-t border-brand-100 pt-3 text-xs leading-5 text-slate-500">{t.example}</p>
+          <p className="text-xs font-medium uppercase tracking-[0.3em] text-brand-600">{identity.eyebrow}</p>
+          <h3 className="mt-5 text-5xl font-semibold leading-[0.95] tracking-tight text-ink sm:text-7xl lg:text-8xl">
+            Beyond Prediction,
+            <span className="block bg-gradient-to-r from-brand-500 to-brand-700 bg-clip-text text-transparent">Toward Understanding.</span>
+          </h3>
+          <div className="mt-8 grid gap-8 md:grid-cols-[1fr_1.2fr] md:items-start">
+            <p className="text-lg font-medium leading-7 text-ink sm:text-xl">
+              {identity.subtitle}
+              <span className="mt-3 block text-sm font-normal italic leading-6 text-slate-500">{identity.tagline}</span>
+            </p>
+            <div className="space-y-3 border-l-2 border-brand-500 pl-5 text-[15px] leading-7 text-slate-700">
+              {identity.intro.map((t) => <p key={t}>{t}</p>)}
+            </div>
+          </div>
+        </div>
+
+        {/* Research DNA */}
+        <div className="border-y border-brand-100 py-10">
+          <p className="text-xs font-medium uppercase tracking-[0.3em] text-brand-600">Research DNA · {identity.dna.caption}</p>
+          <ol className="mt-6 grid gap-6 md:grid-cols-3">
+            {identity.dna.steps.map((d, i) => (
+              <li key={d.en}>
+                <p className="text-5xl font-semibold tracking-tight text-ink md:text-4xl lg:text-5xl">
+                  {d.en}<span className="text-brand-500">.</span>
+                </p>
+                <p className="mt-2 text-sm text-slate-500"><span className="mr-2 font-medium text-brand-600">{String(i + 1).padStart(2, "0")}</span>{d.ko}</p>
               </li>
             ))}
-            <li className="glass flex flex-col justify-center gap-3 p-6">
-              <p className="text-xs font-medium uppercase tracking-[0.18em] text-brand-600">Research Philosophy</p>
-              <blockquote className="text-[15px] font-medium leading-7 text-ink">“{identity.philosophy}”</blockquote>
-              <p className="text-sm leading-6 text-slate-500">{identity.philosophyKo}</p>
-            </li>
+          </ol>
+          <p className="mt-8 text-2xl font-medium tracking-tight text-slate-300 sm:text-3xl">
+            + <span className="text-ink">{identity.dna.base}</span>
+            <span className="ml-3 align-middle text-sm font-normal text-slate-500">{identity.dna.baseKo}</span>
+          </p>
+        </div>
+
+        {/* Principles */}
+        <div>
+          <p className="text-xs font-medium uppercase tracking-[0.3em] text-brand-600">My Research Principles</p>
+          <ol className="mt-4 divide-y divide-brand-100">
+            {identity.principles.map((t, i) => (
+              <li key={t.en} className="grid gap-2 py-6 md:grid-cols-[110px_1fr_1fr] md:items-baseline md:gap-8">
+                <span className="text-5xl font-semibold tracking-tight text-brand-100 md:text-6xl">{String(i + 1).padStart(2, "0")}</span>
+                <div>
+                  <p className="text-2xl font-semibold tracking-tight text-ink sm:text-3xl">{t.en}</p>
+                  <p className="mt-1 text-[15px] text-slate-700">{t.ko}</p>
+                </div>
+                <p className="text-sm leading-6 text-slate-500">{t.example}</p>
+              </li>
+            ))}
           </ol>
         </div>
 
+        {/* Philosophy */}
+        <figure className="text-center">
+          <p className="text-xs font-medium uppercase tracking-[0.3em] text-brand-600">Research Philosophy</p>
+          <blockquote className="mx-auto mt-6 max-w-4xl text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">
+            “Not the most <span className="text-slate-300 line-through decoration-2">complex</span> model,
+            but the most <span className="bg-gradient-to-r from-brand-500 to-brand-700 bg-clip-text text-transparent">defensible</span> solution.”
+          </blockquote>
+          <figcaption className="mt-5 text-[15px] text-slate-500">{identity.philosophyKo}</figcaption>
+        </figure>
       </section>
 
       <section aria-labelledby="profile" className="space-y-5">
