@@ -51,6 +51,16 @@
 - [ ] 홈 대표 프로젝트(현재 01–03)에 04를 넣을지 결정 (`featured`)
 - [ ] 영문 제목 표현 검토 (현재: Rainfall-Runoff Analysis and Heavy-Rain Hazard Route Dashboard for Yongin City)
 
+## E-3. Project 05 — 탄천 녹조 발생 가능성 (2026-12-03 추가)
+- [ ] 본인 역할 (발표 자료에는 발표자 이채환, 워터넷 C조만 기재)
+- [ ] 연구·발표 시기, 발표한 학술발표회 이름
+- [ ] 연구 질문 표현 검토, 그래프 이미지(시계열·상관 히트맵) 추가 여부
+
+## E-4. Project 06 — PN/A 공정 설계 캡스톤 (2026-12-03 추가)
+- [ ] 본인 역할 (5인 팀: 고서진, 김민주, 김승훈, 손혜빈 외 1인)
+- [ ] 기간 표기 확인 (현재 발표일 2026.06.12 기준 "2026.06"으로만 표기)
+- [ ] 지도교수 영문 표기
+
 ## F. Research Skills (`skills.json`)
 현재 Project 01·04에서 근거가 확인되는 항목만 "연구 적용", Project 02에서 검토 항목으로 언급된 Feature Engineering만 "검토"로 표시했습니다. 아래는 배지 없이 이름만 표시 중이므로 `applied` / `reviewed` 분류가 필요합니다.
 - [ ] VS Code, Jupyter Notebook / Google Colab (Python·QGIS·GDAL·JavaScript 등은 Project 04 근거로 "연구 적용" 처리함)

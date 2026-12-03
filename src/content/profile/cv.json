@@ -38,6 +38,18 @@
       "role": "Team of 4 · planning, analysis, development and deployment",
       "period": "Nov 2026",
       "slug": "yongin-heavy-rain-route-dashboard"
+    },
+    {
+      "title": "Analysis of Algal Bloom Potential under Changing Hydrological and Water Quality Conditions at Tancheon 5 Station",
+      "role": "Team research (Myongji University Waternet, Team C)",
+      "period": "",
+      "slug": "tancheon-algal-bloom-potential"
+    },
+    {
+      "title": "Design of a PN/A Process for Nitrogen Removal from Livestock Manure and Economic Comparison with Nitrification–Denitrification (Capstone Design I, advisor: Prof. 장덕진)",
+      "role": "Team of 5 (Team C)",
+      "period": "2026.06",
+      "slug": "pna-livestock-wastewater-design"
     }
   ],
   "researchExperienceTodo": "각 연구의 수행 기간, 소속(연구실/과제/수업 등), 지도교수 표기 여부 확인 필요",
