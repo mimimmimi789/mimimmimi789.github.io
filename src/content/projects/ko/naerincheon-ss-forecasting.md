@@ -32,6 +32,40 @@ materials:
   - label: GitHub 저장소
     href: https://github.com/mimimmimi789/naerincheon-ss-dashboard
     type: code
+charts:
+  - id: p2-r2
+    tab: findings
+    type: grouped-bar
+    title: 내일 SS 예측 성능 — 최종 모델 vs 처음 모델 (동일 257일, 실제 기상청 예보 사용일)
+    max: 1
+    series: ["최종 (수문 선예측 + 전이 모델)", "처음 모델"]
+    groups:
+      - { label: "R²", values: [0.823, 0.355] }
+      - { label: "로그 R²", values: [0.794, 0.762] }
+    caption: 높을수록 좋음. 평가는 주 1회 채수일 기준.
+  - id: p2-r2-all
+    tab: findings
+    type: bar
+    title: 평가 구분별 R²
+    max: 1
+    items:
+      - { label: "1일 예측 · 최종 (257일)", value: 0.823, highlight: true }
+      - { label: "1일 예측 · 처음 모델 (257일)", value: 0.355 }
+      - { label: "일별 추정 · 전진검증 (295건)", value: 0.77, highlight: true }
+      - { label: "일별 추정 · 잠금평가 2024–2026 (106건)", value: 0.86, highlight: true }
+    caption: 수문·수질 모델 평가 지침(Moriasi 외 2015, Pandit 외 2025)의 일 단위 '매우 좋음' 기준은 R²·NSE 0.65 이상. 3일 예측은 아직 이 수준에 못 미침.
+  - id: p2-mae
+    tab: findings
+    type: bar
+    title: 평가 구분별 MAE
+    unit: mg/L
+    max: 3.2
+    items:
+      - { label: "1일 예측 · 최종 (257일)", value: 2.36, highlight: true }
+      - { label: "1일 예측 · 처음 모델 (257일)", value: 2.86 }
+      - { label: "일별 추정 · 전진검증 (295건)", value: 2.53, highlight: true }
+      - { label: "일별 추정 · 잠금평가 2024–2026 (106건)", value: 1.55, highlight: true }
+    caption: 낮을수록 좋음.
 ---
 
 ## Research Background

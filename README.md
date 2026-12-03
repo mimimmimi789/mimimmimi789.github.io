@@ -73,6 +73,10 @@ public/
 
 `_`로 시작하는 파일은 목록에서 제외됩니다.
 
+## 5-1. 성과 그래프 추가 방법
+
+프로젝트 frontmatter의 `charts`에 수치를 넣으면 지정한 탭(`tab`)에 그래프가 그려집니다. 지원 형식: `bar`(막대), `grouped-bar`(2개 계열 비교), `heatmap`(양·음 값). 예시는 `han-river-water-quality-reconstruction.md` 참고. 각 그래프에는 "표로 보기"가 자동으로 붙습니다. 제공·확인된 수치만 넣으세요.
+
 ## 6. 이미지 및 PDF 추가 방법
 
 1. 이미지: `public/images/projects/<slug>/figure1.png`에 넣고, 프로젝트 frontmatter에 추가

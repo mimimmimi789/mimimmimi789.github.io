@@ -35,6 +35,30 @@ materials:
   - label: GitHub 저장소
     href: https://github.com/mimimmimi789/yongin-rain-alert
     type: code
+charts:
+  - id: p4-demo
+    tab: findings
+    type: grouped-bar
+    title: 시연 결과 (2026.11.22, 용인시청 → 수지구청역) — 경로상 위험 구간 수
+    unit: 곳
+    max: 3
+    series: ["기상청 예보", "150mm 가상 강우"]
+    groups:
+      - { label: "지하 구간", values: [2, 2] }
+      - { label: "산사태 주의", values: [0, 1] }
+    caption: 150mm 시나리오의 산사태 주의 구간은 중부대로 0.6km. 지하차도 강한 비 표시는 기상청 예보에서 없음, 150mm 시나리오에서 시나리오 내내 표시. 판정 기준은 팀 설정 임시 기준.
+  - id: p4-inventory
+    tab: findings
+    type: bar
+    title: 대시보드에 정리한 주의 장소
+    unit: 곳
+    max: 75
+    items:
+      - { label: "지하차도·지하 구간 (전체)", value: 66, highlight: true }
+      - { label: "이름 있는 지하차도", value: 15 }
+      - { label: "이름 없는 지하 구간·굴다리", value: 51 }
+      - { label: "산사태 위험 도로", value: 20, highlight: true }
+      - { label: "과거 산사태 이력 (건)", value: 25 }
 ---
 
 ## Research Background

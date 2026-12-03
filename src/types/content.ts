@@ -28,6 +28,22 @@ export interface ProjectStat {
   label: string;
 }
 
+/** 프로젝트 그래프 (frontmatter의 charts). 제공된 수치만 사용합니다. */
+export interface ProjectChart {
+  id: string;
+  tab: "overview" | "data-methods" | "findings" | "contributions" | "outlook";
+  title: string;
+  caption?: string;
+  unit?: string;
+  type: "bar" | "grouped-bar" | "heatmap";
+  items?: { label: string; value: number; highlight?: boolean }[]; // bar
+  series?: string[]; // grouped-bar 범례 (최대 2개)
+  groups?: { label: string; values: number[] }[]; // grouped-bar
+  columns?: string[]; // heatmap 열
+  rows?: { label: string; values: number[] }[]; // heatmap 행
+  max?: number; // 축 최댓값 (선택)
+}
+
 export interface ProjectMeta {
   slug: string;
   order: number;
@@ -42,6 +58,7 @@ export interface ProjectMeta {
   stats?: ProjectStat[]; // 제공된 사실(관측소 수, 기간 등)만 기재
   images?: ProjectImage[];
   materials?: ProjectMaterial[];
+  charts?: ProjectChart[];
   featured?: boolean;
 }
 

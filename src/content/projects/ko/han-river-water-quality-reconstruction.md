@@ -26,6 +26,57 @@ stats:
     label: RMSE reduction (2024–2025)
 images: []
 materials: []
+charts:
+  - id: p1-rmse
+    tab: findings
+    type: bar
+    title: 모델별 총인(TP) 복원 오차 — 개발기간(2019–2023) 동일 평가 표본, 통합 RMSE
+    unit: mg/L
+    max: 0.032
+    items:
+      - { label: "M1 · WQ 자체 시간보간", value: 0.02648 }
+      - { label: "M2 · AUTO-TP 단일 연계", value: 0.02862 }
+      - { label: "M2-SVD · AUTO 다변량 연계", value: 0.01952, highlight: true }
+    caption: 낮을수록 좋음. M2-SVD는 M1 대비 26.3% 감소. M2-SVD의 지점별 RMSE 동일 가중 평균은 0.01891 mg/L이며, 17개 지점 중 8개(47.1%)에서 세 모델 중 최저 RMSE를 기록.
+  - id: p1-improvement
+    tab: findings
+    type: bar
+    title: 기간·비교 기준별 M2-SVD의 RMSE 감소율
+    unit: "%"
+    max: 35
+    items:
+      - { label: "M1 대비 · 2019–2023 · 17개 지점", value: 26.3, highlight: true }
+      - { label: "M1 대비 · 2024–2025 · 시간적 재검증", value: 19.6, highlight: true }
+      - { label: "M2 대비 · 2019–2023 · 17개 지점", value: 31.8 }
+      - { label: "M2 대비 · 2019–2023 · 영향 큰 2개 지점 제외", value: 1.1 }
+    caption: M2 대비 개선은 영향이 큰 2개 지점을 빼면 1.1%로 줄어 지점 구성에 민감함. 2024–2025년은 연구 과정에서 이미 검토한 자료를 사용한 재검증이며, 이 기간에 M2 대비 우위는 재현되지 않음.
+  - id: p1-availability
+    tab: data-methods
+    type: grouped-bar
+    title: 자동측정망(AUTO) 항목별 자료 가용률 — 분모 정의에 따른 차이
+    unit: "%"
+    max: 100
+    series: ["해당 항목 측정 지점 기준", "전체 AUTO 관측망 기준"]
+    groups:
+      - { label: "Chl-a", values: [76.8, 43.4] }
+      - { label: "TN", values: [70.7, 52.3] }
+      - { label: "TP", values: [65.7, 48.6] }
+    caption: 관측망 자료 구축 단계의 집계. 과거 관측 연결 시 AUTO 자료의 경과시간은 중앙값 30분, 95백분위 55분이며, 60분 초과 3.62%, 180분 초과 1.45%.
+  - id: p1-svd
+    tab: data-methods
+    type: heatmap
+    title: SVD 성분별 수질변수 로딩 (PC1–PC3)
+    columns: ["PC1", "PC2", "PC3"]
+    rows:
+      - { label: "WT", values: [0.49, 0.10, -0.03] }
+      - { label: "pH", values: [0.16, 0.53, 0.10] }
+      - { label: "DO", values: [-0.46, 0.07, 0.12] }
+      - { label: "EC", values: [-0.22, 0.39, 0.13] }
+      - { label: "TOC", values: [0.26, 0.17, 0.25] }
+      - { label: "TN", values: [-0.12, -0.01, 0.33] }
+      - { label: "TP", values: [0.15, -0.18, 0.21] }
+      - { label: "Chl-a", values: [0.15, 0.37, 0.13] }
+    caption: 수치는 기존 연구 그림을 해석한 기록의 근삿값. 로딩은 각 성분에서 변수의 상대적인 방향(파랑 음, 주황 양)과 크기를 나타냄.
 ---
 
 ## Research Background
@@ -84,9 +135,10 @@ materials: []
 
 | 검증 항목 | 결과 |
 | --- | --- |
-| 개발기간 통합 RMSE | M1 0.02648, M2 0.02862, M2-SVD 0.01952 mg/L |
+| 개발기간(2019–2023) 통합 RMSE | M1 0.02648, M2 0.02862, M2-SVD 0.01952 mg/L (M2-SVD 지점별 동일 가중 평균 0.01891 mg/L) |
 | 자체 시간보간 대비 개선 | 개발기간 26.3%, 2024–2025년 후속 기간 약 19.6% RMSE 감소 |
-| 지점별 성능 | 17개 지점 중 8개에서 M2-SVD가 가장 낮은 RMSE를 기록. AUTO-TP 단일 모델 대비 개선 폭은 지점과 시기에 따라 달랐음 |
+| 지점별 성능 | 17개 지점 중 8개(47.1%)에서 M2-SVD가 가장 낮은 RMSE를 기록. AUTO-TP 단일 모델 대비 개선 폭은 지점과 시기에 따라 달랐음 |
+| M2 대비 민감도 | 2019–2023 전체 17개 지점 31.8% 감소, 영향 큰 2개 지점 제외 시 1.1%. 2024–2025년에는 M2 대비 우위가 재현되지 않음 |
 | AUTO-TP 제거 실험 | 제거 후에도 자체 시간보간 대비 개선이 남아, 다른 수질변수들의 공동변동에도 복원에 활용할 정보가 있음을 시사 |
 
 현재 결과는 선정한 한강권역 대응 지점에서 AUTO 다변량 정보를 결합할 때 WQ 자체 시간보간의 오차를 줄일 수 있음을 보여줍니다. 지점별 편차도 확인되어, 적용 범위를 판단하려면 개별 지점의 하천 연결과 관측 조건을 함께 살펴봐야 합니다.

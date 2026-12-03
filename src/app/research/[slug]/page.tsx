@@ -6,6 +6,7 @@ import { asset } from "@/lib/content";
 import StatusBadge from "@/components/StatusBadge";
 import Keywords from "@/components/Keywords";
 import Tabs from "@/components/Tabs";
+import Chart from "@/components/Chart";
 import { PROJECT_TABS } from "@/lib/tabs";
 
 export const dynamicParams = false;
@@ -54,6 +55,7 @@ export default async function ProjectPage({ params }: Props) {
             <div dangerouslySetInnerHTML={{ __html: s.html }} />
           </section>
         ))}
+        {(project.charts ?? []).filter((c) => c.tab === t.key).map((c) => <Chart key={c.id} chart={c} />)}
       </div>
     )),
     <div key="materials" className="research-prose">
