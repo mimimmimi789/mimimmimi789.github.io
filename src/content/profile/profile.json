@@ -2,7 +2,7 @@
   "site": {
     "title": "Kim Minju | Research Portfolio",
     "description": "Academic research portfolio of Kim Minju — Water Quality Modeling & Environmental Data Science.",
-    "showTodoNotes": true,
+    "showTodoNotes": false,
     "version": "v0.1 draft"
   },
   "name": "Kim Minju",

@@ -13,9 +13,7 @@ export default function ProjectCard({ project, index }: { project: ProjectMeta; 
           </span>
         )}
         <StatusBadge status={project.status} />
-        <span className="text-xs text-slate-500">
-          {project.period ? project.period : "기간 미기재"}
-        </span>
+        {project.period && <span className="text-xs text-slate-500">{project.period}</span>}
       </div>
       <div>
         <h3 className="text-lg leading-snug font-bold text-ink">

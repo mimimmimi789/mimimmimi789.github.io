@@ -98,7 +98,7 @@ export default async function ProjectPage({ params }: Props) {
         <div className="relative space-y-4">
           <div className="flex flex-wrap items-center gap-3">
             <StatusBadge status={project.status} />
-            <span className="text-sm text-slate-500">Period: {project.period ?? "미기재"}</span>
+            {project.period && <span className="text-sm text-slate-500">Period: {project.period}</span>}
           </div>
           <h1 className="max-w-3xl md:pr-28 text-2xl leading-tight font-extrabold tracking-tight text-ink sm:text-3xl">
             {project.title}
