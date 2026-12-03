@@ -1,0 +1,31 @@
+{
+  "_comment": "About 페이지 'Research Identity' 섹션. 연구 경험을 바탕으로 정리한 정성적 연구 성향입니다 (점수화하지 않음).",
+  "title": "Problem-Driven, Data-Informed Researcher",
+  "titleKo": "문제 정의와 데이터 기반 검증을 중시하는 연구자",
+  "statement": "환경공학적 이해를 바탕으로 문제를 정의하고, 데이터와 모델링을 통해 검증하며, 실제 적용 가능한 해결 방법을 탐구합니다.",
+  "tags": ["Problem-Driven", "Analytical", "Systematic", "Evidence-Based"],
+  "traits": [
+    { "en": "Problem-Oriented", "ko": "문제 정의 중심", "icon": "spark", "desc": "연구 방법보다 해결해야 할 문제를 먼저 정의합니다.", "example": "한강: 관측 빈도·위치가 다른 두 관측망 사이의 TP 공백 · 내린천: 주 1회 채수로 비 오는 날의 SS를 알 수 없는 문제" },
+    { "en": "Mechanism-Oriented", "ko": "원리 탐구", "icon": "eye", "desc": "결과뿐 아니라 결과가 나타난 원인과 모델의 작동 원리를 탐구합니다.", "example": "한강: AUTO-TP 제거 진단 실험 · 내린천: 예보 강우와 유량·수위로 오차 원인 분해" },
+    { "en": "Evidence-Driven", "ko": "비교·검증 중심", "icon": "chart", "desc": "하나의 방법을 그대로 받아들이기보다 여러 대안을 비교하고 검증합니다.", "example": "한강: 동일 표본 모델 비교와 후속 기간 검증 · 내린천: 전진검증과 잠금평가 · ESP: 멀티사이클론 대안 비교" },
+    { "en": "Systems Thinking", "ko": "시스템 사고", "icon": "network", "desc": "개별 변수보다 변수 간 관계와 환경 시스템 전체의 구조를 고려합니다.", "example": "하천망 상·하류 연결과 하천경로거리, 유역 대표 강우, 수문·수질 인자의 결합" },
+    { "en": "Independent Research", "ko": "자기주도 실행", "icon": "layers", "desc": "연구 기획부터 자료 구축, 모델 구현, 결과 해석까지 전체 흐름을 주도합니다.", "example": "한강 TP 복원, 내린천 SS 예측, 탄천 녹조 분석에서 연구 전반 주도" },
+    { "en": "Application-Oriented", "ko": "실용적 적용", "icon": "map", "desc": "새로운 기술 자체보다 실제 환경 문제 해결에 쓰일 수 있는지를 고려합니다.", "example": "취수장 담당자용 SS 대시보드, 운전자용 호우 위험 경로 안내" }
+  ],
+  "approach": [
+    { "step": "Define", "ko": "문제 정의", "q": "무엇이 문제이며, 왜 해결해야 하는가?" },
+    { "step": "Understand", "ko": "시스템·데이터 이해", "q": "어떤 환경적·통계적 특성이 있는가?" },
+    { "step": "Design", "ko": "모델 설계·대안 비교", "q": "어떤 접근이 문제에 가장 적합한가?" },
+    { "step": "Validate", "ko": "검증·한계 분석", "q": "결과는 얼마나 신뢰할 수 있는가?" },
+    { "step": "Improve", "ko": "개선·적용 검토", "q": "어떻게 더 신뢰성 있고 유용하게 만들 것인가?" }
+  ],
+  "strengths": [
+    ["연구 문제를 구조적으로 정의", "연구 질문의 학술적 독창성 강화"],
+    ["다양한 모델링 방법 비교", "고급 통계·딥러닝 이론 심화"],
+    ["환경 시스템과 데이터 연결", "물리 기반·데이터 기반 모델 통합"],
+    ["연구 전 과정의 자기주도성", "논문 작성과 학술적 의사소통"],
+    ["연구 결과의 한계 검토", "유역 간 일반화와 불확실성 정량화"]
+  ],
+  "philosophy": "Not just predicting environmental changes, but understanding why models work and when their predictions can be trusted.",
+  "philosophyKo": "환경 변화를 단순히 예측하는 데 그치지 않고, 모델이 작동하는 이유와 예측 결과를 신뢰할 수 있는 조건을 탐구합니다."
+}
