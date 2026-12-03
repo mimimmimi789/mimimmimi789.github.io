@@ -31,14 +31,12 @@
 - [ ] 대표 그림(대응 지점 지도, 모델별 RMSE 비교, 지점별 성능) 추가
 - [ ] 최종 산출물(논문·학회 발표 등) 여부
 
-## D. Project 02 — Naerincheon SS Forecasting
-- [ ] 실제 구현한 모델 확인 (RF, XGBoost, Extra Trees, SVR, GAM) — 현재 모두 "후보(구현 여부 확인 필요)"
-- [ ] 추가 검토 항목(앙상블, 하이퍼파라미터 최적화, 로그 변환, 시계열 검증, 피크 예측)의 실제 수행 여부
-- [ ] 티센 가중치 실제 적용 여부 (현재 "적용을 검토"로 표기)
-- [ ] 연구 결과 (Research Findings 비어 있음)
-- [ ] 자료 출처 기관, 관측 빈도, 최종 입력 변수
-- [ ] 고사 취수시설과 연구 목적의 관계
-- [ ] 진행 상태 확정 (현재 "진행 중 · 결과 미확정")
+## D. Project 02 — Naerincheon SS Forecasting (2026-12-03 캡스톤 자료로 갱신, 완료)
+- [ ] 팀원(주재영, 윤채민) 역할 추가
+- [ ] 최종 보고서·발표 자료 PDF → `public/documents/naerincheon-ss-forecasting/` + `materials`
+- [ ] 지도교수 영문 표기 확인 (현재 CV: Prof. 이창희)
+- [ ] 세부 연구 질문 표현 검토
+- [ ] 대시보드 캡처 이미지 추가
 
 ## E. Project 03 — Vision-Based Water Region Segmentation
 - [ ] Research Questions (미제공)

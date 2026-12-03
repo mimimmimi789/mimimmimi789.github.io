@@ -8,7 +8,15 @@
           "name": "Python",
           "usage": "applied",
           "evidence": [
-            "yongin-heavy-rain-route-dashboard"
+            "yongin-heavy-rain-route-dashboard",
+            "naerincheon-ss-forecasting"
+          ]
+        },
+        {
+          "name": "pandas / NumPy / scikit-learn / XGBoost / SHAP",
+          "usage": "applied",
+          "evidence": [
+            "naerincheon-ss-forecasting"
           ]
         },
         {
@@ -37,21 +45,31 @@
           "name": "JavaScript / three.js",
           "usage": "applied",
           "evidence": [
-            "yongin-heavy-rain-route-dashboard"
+            "yongin-heavy-rain-route-dashboard",
+            "naerincheon-ss-forecasting"
           ]
         },
         {
           "name": "Git / GitHub / GitHub Pages",
           "usage": "applied",
           "evidence": [
-            "yongin-heavy-rain-route-dashboard"
+            "yongin-heavy-rain-route-dashboard",
+            "naerincheon-ss-forecasting"
           ]
         },
         {
           "name": "Public Data APIs (KMA API Hub, data.go.kr)",
           "usage": "applied",
           "evidence": [
-            "yongin-heavy-rain-route-dashboard"
+            "yongin-heavy-rain-route-dashboard",
+            "naerincheon-ss-forecasting"
+          ]
+        },
+        {
+          "name": "Plotly",
+          "usage": "applied",
+          "evidence": [
+            "naerincheon-ss-forecasting"
           ]
         }
       ]
@@ -63,14 +81,16 @@
           "name": "Water Quality Data Processing",
           "usage": "applied",
           "evidence": [
-            "han-river-water-quality-reconstruction"
+            "han-river-water-quality-reconstruction",
+            "naerincheon-ss-forecasting"
           ]
         },
         {
           "name": "Environmental Time-Series Analysis",
           "usage": "applied",
           "evidence": [
-            "han-river-water-quality-reconstruction"
+            "han-river-water-quality-reconstruction",
+            "naerincheon-ss-forecasting"
           ]
         },
         {
@@ -78,7 +98,8 @@
           "usage": "applied",
           "evidence": [
             "han-river-water-quality-reconstruction",
-            "yongin-heavy-rain-route-dashboard"
+            "yongin-heavy-rain-route-dashboard",
+            "naerincheon-ss-forecasting"
           ]
         },
         {
@@ -103,11 +124,24 @@
       "items": [
         {
           "name": "Regression Analysis",
-          "usage": "unconfirmed"
+          "usage": "applied",
+          "evidence": [
+            "naerincheon-ss-forecasting"
+          ]
         },
         {
           "name": "Machine Learning",
-          "usage": "unconfirmed"
+          "usage": "applied",
+          "evidence": [
+            "naerincheon-ss-forecasting"
+          ]
+        },
+        {
+          "name": "Transfer Learning",
+          "usage": "applied",
+          "evidence": [
+            "naerincheon-ss-forecasting"
+          ]
         },
         {
           "name": "Dimensionality Reduction (SVD)",
@@ -120,14 +154,16 @@
           "name": "Time-Series Validation",
           "usage": "applied",
           "evidence": [
-            "han-river-water-quality-reconstruction"
+            "han-river-water-quality-reconstruction",
+            "naerincheon-ss-forecasting"
           ]
         },
         {
           "name": "Model Comparison",
           "usage": "applied",
           "evidence": [
-            "han-river-water-quality-reconstruction"
+            "han-river-water-quality-reconstruction",
+            "naerincheon-ss-forecasting"
           ]
         },
         {
@@ -136,7 +172,14 @@
         },
         {
           "name": "Feature Engineering",
-          "usage": "reviewed",
+          "usage": "applied",
+          "evidence": [
+            "naerincheon-ss-forecasting"
+          ]
+        },
+        {
+          "name": "Walk-Forward Validation & Locked Test Evaluation",
+          "usage": "applied",
           "evidence": [
             "naerincheon-ss-forecasting"
           ]
@@ -157,7 +200,8 @@
           "name": "Hydrological Data Analysis",
           "usage": "applied",
           "evidence": [
-            "yongin-heavy-rain-route-dashboard"
+            "yongin-heavy-rain-route-dashboard",
+            "naerincheon-ss-forecasting"
           ]
         },
         {
@@ -169,7 +213,10 @@
         },
         {
           "name": "Water Quality Prediction",
-          "usage": "unconfirmed"
+          "usage": "applied",
+          "evidence": [
+            "naerincheon-ss-forecasting"
+          ]
         },
         {
           "name": "Spatiotemporal Reconstruction",
