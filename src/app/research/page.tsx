@@ -13,11 +13,11 @@ export default function ResearchPage() {
       <header className="space-y-3">
         <SectionTitle as="h1">Research Projects</SectionTitle>
         <p className="max-w-2xl text-slate-600">
-          수질 관측자료의 통합·재구성, 머신러닝 기반 수질 예측, 영상 기반 수위 측정 관련 연구 프로젝트입니다.
+          수질 관측자료의 통합·재구성, 머신러닝 기반 수질 예측, 영상 기반 수위 측정, 강우유출 분석 기반 호우 피해 안내 관련 프로젝트입니다.
           각 프로젝트의 진행 상태를 함께 표기했습니다.
         </p>
         <ul className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-500" aria-label="진행 상태 범례">
-          {(["results-obtained", "in-progress", "planning"] as const).map((s) => (
+          {(["completed", "results-obtained", "in-progress", "planning"] as const).map((s) => (
             <li key={s}>
               <strong className="font-semibold text-slate-600">{STATUS_LABEL[s].ko}</strong> ({STATUS_LABEL[s].en})
             </li>

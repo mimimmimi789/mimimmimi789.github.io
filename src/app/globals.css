@@ -83,3 +83,6 @@ body {
 .research-prose blockquote.note-todo strong { @apply text-amber-800; }
 .research-prose blockquote.note-status { @apply border-brand-500 bg-brand-50; }
 .research-prose a { @apply text-brand-600 underline underline-offset-2; }
+.research-prose pre { @apply my-4 overflow-x-auto rounded-xl border border-brand-100 bg-white/90 px-4 py-3 text-sm text-ink; }
+.research-prose code { @apply font-mono; }
+.research-prose :not(pre) > code { @apply rounded bg-brand-50 px-1 py-0.5 text-[0.9em]; }

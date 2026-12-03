@@ -15,9 +15,9 @@
 - [ ] 각 연구의 소속(연구실·과제·수업·공모전 등)과 지도교수 표기 여부
 
 ## B. 연구 프로젝트 공통
-- [ ] 세 프로젝트 모두 **연구 기간(period)** 미기재 → 확인 후 frontmatter `period`에 입력
+- [ ] Project 01–03 **연구 기간(period)** 미기재 → 확인 후 frontmatter `period`에 입력
 - [ ] 공개 가능한 그림·발표자료·코드 링크 (`images`, `materials`)
-- [ ] 수문학 관련 프로젝트 추가 요청 건: 별도(4번째) 프로젝트인지, 기존 프로젝트(01/02)의 수문 내용 보강인지 확인 필요. 별도 프로젝트라면 제목·개요·연구질문·자료·방법·기여·상태 정보를 받아 템플릿으로 추가
+- [ ] 01–03 연구 기간 미기재 (04는 2026년 11월로 기재)
 
 ## C. Project 01 — Han River Water Quality Reconstruction
 - [ ] 진행 상태 확정: 현재 "주요 결과 도출"로 표시. 논문/보고서 등 최종 산출물 여부
@@ -41,11 +41,18 @@
 - [ ] 실제 학습·성능 검증 여부 (현재 "기획 · 모델 검토 단계", 모델은 "검토 대상")
 - [ ] Research Background, Limitations, Future Directions (미제공)
 
+## E-2. Project 04 — Yongin Heavy-Rain Hazard Route Dashboard (수문학 수업 팀 프로젝트)
+- [ ] 웹사이트 첫 화면, 우회 지도 경로 비교 화면, 3D 지형 대시보드 캡처를 `public/images/projects/yongin-heavy-rain-route-dashboard/`에 넣고 frontmatter `images`에 추가 (자료에서 권장)
+- [ ] Research Questions는 배경·목표 서술을 바탕으로 정리한 것 → 표현 검토
+- [ ] AI 코딩 도구 활용 사실을 기여 항목에 밝힐지 결정 (사실일 경우에만)
+- [ ] 홈 대표 프로젝트(현재 01–03)에 04를 넣을지 결정 (`featured`)
+- [ ] 영문 제목 표현 검토 (현재: Rainfall-Runoff Analysis and Heavy-Rain Hazard Route Dashboard for Yongin City)
+
 ## F. Research Skills (`skills.json`)
-현재 Project 01에서 근거가 확인되는 항목만 "연구 적용", Project 02에서 검토 항목으로 언급된 Feature Engineering만 "검토"로 표시했습니다. 아래는 배지 없이 이름만 표시 중이므로 `applied` / `reviewed` 분류가 필요합니다.
-- [ ] Python, VS Code, Jupyter Notebook / Google Colab, QGIS
+현재 Project 01·04에서 근거가 확인되는 항목만 "연구 적용", Project 02에서 검토 항목으로 언급된 Feature Engineering만 "검토"로 표시했습니다. 아래는 배지 없이 이름만 표시 중이므로 `applied` / `reviewed` 분류가 필요합니다.
+- [ ] VS Code, Jupyter Notebook / Google Colab (Python·QGIS·GDAL·JavaScript 등은 Project 04 근거로 "연구 적용" 처리함)
 - [ ] Regression Analysis, Machine Learning, Uncertainty Quantification
-- [ ] Hydrological Data Analysis, Water Quality Prediction, Environmental Monitoring Systems
+- [ ] Water Quality Prediction, Environmental Monitoring Systems
 
 ## G. 공유 전 최종 점검
 - [ ] 위 항목 정리 후 `profile.json` → `site.showTodoNotes: false`

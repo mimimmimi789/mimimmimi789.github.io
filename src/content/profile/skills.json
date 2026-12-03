@@ -4,41 +4,177 @@
     {
       "category": "Programming & Tools",
       "items": [
-        { "name": "Python", "usage": "unconfirmed" },
-        { "name": "VS Code", "usage": "unconfirmed" },
-        { "name": "Jupyter Notebook / Google Colab", "usage": "unconfirmed" },
-        { "name": "QGIS", "usage": "unconfirmed" }
+        {
+          "name": "Python",
+          "usage": "applied",
+          "evidence": [
+            "yongin-heavy-rain-route-dashboard"
+          ]
+        },
+        {
+          "name": "VS Code",
+          "usage": "unconfirmed"
+        },
+        {
+          "name": "Jupyter Notebook / Google Colab",
+          "usage": "unconfirmed"
+        },
+        {
+          "name": "QGIS",
+          "usage": "applied",
+          "evidence": [
+            "yongin-heavy-rain-route-dashboard"
+          ]
+        },
+        {
+          "name": "GDAL",
+          "usage": "applied",
+          "evidence": [
+            "yongin-heavy-rain-route-dashboard"
+          ]
+        },
+        {
+          "name": "JavaScript / three.js",
+          "usage": "applied",
+          "evidence": [
+            "yongin-heavy-rain-route-dashboard"
+          ]
+        },
+        {
+          "name": "Git / GitHub / GitHub Pages",
+          "usage": "applied",
+          "evidence": [
+            "yongin-heavy-rain-route-dashboard"
+          ]
+        },
+        {
+          "name": "Public Data APIs (KMA API Hub, data.go.kr)",
+          "usage": "applied",
+          "evidence": [
+            "yongin-heavy-rain-route-dashboard"
+          ]
+        }
       ]
     },
     {
       "category": "Environmental Data Analysis",
       "items": [
-        { "name": "Water Quality Data Processing", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
-        { "name": "Environmental Time-Series Analysis", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
-        { "name": "Multi-Source Data Integration", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
-        { "name": "Monitoring Network Analysis", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
-        { "name": "Spatial Data Processing", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] }
+        {
+          "name": "Water Quality Data Processing",
+          "usage": "applied",
+          "evidence": [
+            "han-river-water-quality-reconstruction"
+          ]
+        },
+        {
+          "name": "Environmental Time-Series Analysis",
+          "usage": "applied",
+          "evidence": [
+            "han-river-water-quality-reconstruction"
+          ]
+        },
+        {
+          "name": "Multi-Source Data Integration",
+          "usage": "applied",
+          "evidence": [
+            "han-river-water-quality-reconstruction",
+            "yongin-heavy-rain-route-dashboard"
+          ]
+        },
+        {
+          "name": "Monitoring Network Analysis",
+          "usage": "applied",
+          "evidence": [
+            "han-river-water-quality-reconstruction"
+          ]
+        },
+        {
+          "name": "Spatial Data Processing",
+          "usage": "applied",
+          "evidence": [
+            "han-river-water-quality-reconstruction",
+            "yongin-heavy-rain-route-dashboard"
+          ]
+        }
       ]
     },
     {
       "category": "Statistical & Machine Learning Methods",
       "items": [
-        { "name": "Regression Analysis", "usage": "unconfirmed" },
-        { "name": "Machine Learning", "usage": "unconfirmed" },
-        { "name": "Time-Series Validation", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
-        { "name": "Model Comparison", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
-        { "name": "Uncertainty Quantification", "usage": "unconfirmed" },
-        { "name": "Feature Engineering", "usage": "reviewed", "evidence": ["naerincheon-ss-forecasting"] }
+        {
+          "name": "Regression Analysis",
+          "usage": "unconfirmed"
+        },
+        {
+          "name": "Machine Learning",
+          "usage": "unconfirmed"
+        },
+        {
+          "name": "Time-Series Validation",
+          "usage": "applied",
+          "evidence": [
+            "han-river-water-quality-reconstruction"
+          ]
+        },
+        {
+          "name": "Model Comparison",
+          "usage": "applied",
+          "evidence": [
+            "han-river-water-quality-reconstruction"
+          ]
+        },
+        {
+          "name": "Uncertainty Quantification",
+          "usage": "unconfirmed"
+        },
+        {
+          "name": "Feature Engineering",
+          "usage": "reviewed",
+          "evidence": [
+            "naerincheon-ss-forecasting"
+          ]
+        }
       ]
     },
     {
       "category": "Environmental Research",
       "items": [
-        { "name": "River Water Quality Monitoring", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
-        { "name": "Hydrological Data Analysis", "usage": "unconfirmed" },
-        { "name": "Water Quality Prediction", "usage": "unconfirmed" },
-        { "name": "Spatiotemporal Reconstruction", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
-        { "name": "Environmental Monitoring Systems", "usage": "unconfirmed" }
+        {
+          "name": "River Water Quality Monitoring",
+          "usage": "applied",
+          "evidence": [
+            "han-river-water-quality-reconstruction"
+          ]
+        },
+        {
+          "name": "Hydrological Data Analysis",
+          "usage": "applied",
+          "evidence": [
+            "yongin-heavy-rain-route-dashboard"
+          ]
+        },
+        {
+          "name": "Rainfall-Runoff Analysis (SCS-CN)",
+          "usage": "applied",
+          "evidence": [
+            "yongin-heavy-rain-route-dashboard"
+          ]
+        },
+        {
+          "name": "Water Quality Prediction",
+          "usage": "unconfirmed"
+        },
+        {
+          "name": "Spatiotemporal Reconstruction",
+          "usage": "applied",
+          "evidence": [
+            "han-river-water-quality-reconstruction"
+          ]
+        },
+        {
+          "name": "Environmental Monitoring Systems",
+          "usage": "unconfirmed"
+        }
       ]
     }
   ]
