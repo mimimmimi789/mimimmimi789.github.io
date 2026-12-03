@@ -13,6 +13,7 @@ export default function AboutPage() {
     ["Major", `${profile.major} (${profile.majorKo})`],
     ["Double Major", `${profile.doubleMajor} (${profile.doubleMajorKo})`],
     ["Intended Degree", profile.intendedDegree],
+    ...(profile.contact.email ? [["Email", profile.contact.email]] : []),
   ];
 
   return (
