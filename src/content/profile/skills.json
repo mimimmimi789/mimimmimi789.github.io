@@ -9,7 +9,8 @@
           "usage": "applied",
           "evidence": [
             "yongin-heavy-rain-route-dashboard",
-            "naerincheon-ss-forecasting"
+            "naerincheon-ss-forecasting",
+            "tancheon-algal-bloom-potential"
           ]
         },
         {
@@ -74,7 +75,8 @@
           "usage": "applied",
           "evidence": [
             "han-river-water-quality-reconstruction",
-            "naerincheon-ss-forecasting"
+            "naerincheon-ss-forecasting",
+            "tancheon-algal-bloom-potential"
           ]
         },
         {
@@ -82,7 +84,8 @@
           "usage": "applied",
           "evidence": [
             "han-river-water-quality-reconstruction",
-            "naerincheon-ss-forecasting"
+            "naerincheon-ss-forecasting",
+            "tancheon-algal-bloom-potential"
           ]
         },
         {
@@ -91,7 +94,8 @@
           "evidence": [
             "han-river-water-quality-reconstruction",
             "yongin-heavy-rain-route-dashboard",
-            "naerincheon-ss-forecasting"
+            "naerincheon-ss-forecasting",
+            "tancheon-algal-bloom-potential"
           ]
         },
         {
@@ -122,10 +126,25 @@
           ]
         },
         {
+          "name": "Correlation Analysis (Pearson)",
+          "usage": "applied",
+          "evidence": [
+            "tancheon-algal-bloom-potential"
+          ]
+        },
+        {
           "name": "Machine Learning",
           "usage": "applied",
           "evidence": [
-            "naerincheon-ss-forecasting"
+            "naerincheon-ss-forecasting",
+            "tancheon-algal-bloom-potential"
+          ]
+        },
+        {
+          "name": "Random Forest Feature Importance",
+          "usage": "applied",
+          "evidence": [
+            "tancheon-algal-bloom-potential"
           ]
         },
         {
@@ -181,7 +200,8 @@
           "name": "River Water Quality Monitoring",
           "usage": "applied",
           "evidence": [
-            "han-river-water-quality-reconstruction"
+            "han-river-water-quality-reconstruction",
+            "tancheon-algal-bloom-potential"
           ]
         },
         {
@@ -189,7 +209,8 @@
           "usage": "applied",
           "evidence": [
             "yongin-heavy-rain-route-dashboard",
-            "naerincheon-ss-forecasting"
+            "naerincheon-ss-forecasting",
+            "tancheon-algal-bloom-potential"
           ]
         },
         {
@@ -211,6 +232,27 @@
           "usage": "applied",
           "evidence": [
             "han-river-water-quality-reconstruction"
+          ]
+        },
+        {
+          "name": "Algal Bloom Risk Assessment",
+          "usage": "applied",
+          "evidence": [
+            "tancheon-algal-bloom-potential"
+          ]
+        },
+        {
+          "name": "Wastewater Treatment Process Design (PN/A, MBBR)",
+          "usage": "applied",
+          "evidence": [
+            "pna-livestock-wastewater-design"
+          ]
+        },
+        {
+          "name": "Mass Balance & Process Economics",
+          "usage": "applied",
+          "evidence": [
+            "pna-livestock-wastewater-design"
           ]
         }
       ]
