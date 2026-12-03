@@ -62,6 +62,10 @@
 - [ ] 보고서 내 경제성 수치 불일치 확인 (요약 1,097.7→483.6 kgO₂/d vs 결론 1,144.3→503.6 kgO₂/d, 외부 COD 66.7 vs 70.7 kgCOD/d)
 - [ ] 지도교수 영문 표기
 
+## E-5. Project 07 — 영흥화력 전기집진기 설계 (2026-12-03 추가)
+- [ ] 수업 학기 (현재 "2026"만 표기)
+- [ ] 발표 자료 내 ESP 제작비 불일치 확인 (계산 슬라이드 139.2억 원 vs 총정리표 134.4억 원; 사이트에는 TIC 364.7억 원만 표기)
+
 ## F. Research Skills (`skills.json`)
 현재 Project 01·04에서 근거가 확인되는 항목만 "연구 적용", Project 02에서 검토 항목으로 언급된 Feature Engineering만 "검토"로 표시했습니다. 아래는 배지 없이 이름만 표시 중이므로 `applied` / `reviewed` 분류가 필요합니다.
 - [ ] VS Code, Jupyter Notebook / Google Colab (Python·QGIS·GDAL·JavaScript 등은 Project 04 근거로 "연구 적용" 처리함)

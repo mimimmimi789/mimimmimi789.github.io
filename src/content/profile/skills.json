@@ -252,7 +252,15 @@
           "name": "Mass Balance & Process Economics",
           "usage": "applied",
           "evidence": [
-            "pna-livestock-wastewater-design"
+            "pna-livestock-wastewater-design",
+            "yeongheung-esp-design"
+          ]
+        },
+        {
+          "name": "Air Pollution Control Design (ESP)",
+          "usage": "applied",
+          "evidence": [
+            "yeongheung-esp-design"
           ]
         }
       ]

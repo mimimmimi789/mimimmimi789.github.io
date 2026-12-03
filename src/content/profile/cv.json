@@ -50,6 +50,12 @@
       "role": "Capstone Design 1 · Team of 4 · shared design calculations, parameter research, slides and report",
       "period": "Mar–Jun 2026",
       "slug": "pna-livestock-wastewater-design"
+    },
+    {
+      "title": "Design of an Electrostatic Precipitator for Fly Ash Control at Yeongheung Coal-Fired Power Plant Unit 6",
+      "role": "Air Pollution Control Engineering course · Team of 5 · ESP design",
+      "period": "2026",
+      "slug": "yeongheung-esp-design"
     }
   ],
   "researchExperienceTodo": "각 연구의 수행 기간, 소속(연구실/과제/수업 등), 지도교수 표기 여부 확인 필요",
