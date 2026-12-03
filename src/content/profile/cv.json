@@ -1,0 +1,29 @@
+{
+  "_comment": "확인되지 않은 정보는 빈 배열 또는 todo 문구로 둡니다. 논문·발표·수상·자격증·영어성적을 임의로 채우지 마세요. pdf가 null이면 다운로드 버튼이 표시되지 않습니다.",
+  "pdf": null,
+  "education": [
+    {
+      "institution": "Myongji University",
+      "degree": "B.S. in Environmental Engineering (undergraduate)",
+      "period": "",
+      "details": [],
+      "todo": "재학 기간, 졸업(예정) 시기, 학위명 정식 표기, GPA 기재 여부 확인 필요"
+    }
+  ],
+  "prospective": {
+    "degree": "M.S. in Environmental Engineering",
+    "target": "Fall 2027 (September 2027)",
+    "note": "석사과정 지원 예정"
+  },
+  "researchExperience": [
+    { "title": "Spatiotemporal Reconstruction of River Water Quality Using Heterogeneous Monitoring Networks", "role": "Research Lead / End-to-End Research Execution", "period": "", "slug": "han-river-water-quality-reconstruction" },
+    { "title": "Machine Learning-Based Short-Term Suspended Solids Forecasting in the Naerincheon River", "role": "Research Lead / End-to-End Research Execution", "period": "", "slug": "naerincheon-ss-forecasting" },
+    { "title": "Water Region Segmentation for Vision-Based Water Level Measurement", "role": "Research Planning and Technical Direction", "period": "", "slug": "vision-water-region-segmentation" }
+  ],
+  "researchExperienceTodo": "각 연구의 수행 기간, 소속(연구실/과제/수업 등), 지도교수 표기 여부 확인 필요",
+  "publications": [],
+  "presentations": [],
+  "awards": [],
+  "certifications": [],
+  "englishProficiency": []
+}

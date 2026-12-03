@@ -1,0 +1,45 @@
+{
+  "_comment": "usage: applied(실제 연구에 적용) | reviewed(검토만 함) | unconfirmed(아직 분류 안 됨 → TODO.md 참고). evidence에는 근거 프로젝트 slug를 넣습니다.",
+  "categories": [
+    {
+      "category": "Programming & Tools",
+      "items": [
+        { "name": "Python", "usage": "unconfirmed" },
+        { "name": "VS Code", "usage": "unconfirmed" },
+        { "name": "Jupyter Notebook / Google Colab", "usage": "unconfirmed" },
+        { "name": "QGIS", "usage": "unconfirmed" }
+      ]
+    },
+    {
+      "category": "Environmental Data Analysis",
+      "items": [
+        { "name": "Water Quality Data Processing", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
+        { "name": "Environmental Time-Series Analysis", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
+        { "name": "Multi-Source Data Integration", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
+        { "name": "Monitoring Network Analysis", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
+        { "name": "Spatial Data Processing", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] }
+      ]
+    },
+    {
+      "category": "Statistical & Machine Learning Methods",
+      "items": [
+        { "name": "Regression Analysis", "usage": "unconfirmed" },
+        { "name": "Machine Learning", "usage": "unconfirmed" },
+        { "name": "Time-Series Validation", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
+        { "name": "Model Comparison", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
+        { "name": "Uncertainty Quantification", "usage": "unconfirmed" },
+        { "name": "Feature Engineering", "usage": "reviewed", "evidence": ["naerincheon-ss-forecasting"] }
+      ]
+    },
+    {
+      "category": "Environmental Research",
+      "items": [
+        { "name": "River Water Quality Monitoring", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
+        { "name": "Hydrological Data Analysis", "usage": "unconfirmed" },
+        { "name": "Water Quality Prediction", "usage": "unconfirmed" },
+        { "name": "Spatiotemporal Reconstruction", "usage": "applied", "evidence": ["han-river-water-quality-reconstruction"] },
+        { "name": "Environmental Monitoring Systems", "usage": "unconfirmed" }
+      ]
+    }
+  ]
+}

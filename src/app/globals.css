@@ -1,0 +1,85 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-brand-50: #eef4ff;
+  --color-brand-100: #dce8fe;
+  --color-brand-200: #bcd3fc;
+  --color-brand-300: #8cb4f8;
+  --color-brand-400: #5a8ff1;
+  --color-brand-500: #2b6be6;
+  --color-brand-600: #1f55c7;
+  --color-brand-700: #1b45a0;
+  --color-ink: #1a2433;
+  --font-sans: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--color-ink);
+  background-color: #f7faff;
+  background-image:
+    radial-gradient(1200px 600px at 85% -10%, #dce8fe 0%, transparent 60%),
+    radial-gradient(900px 500px at -10% 30%, #eaf1ff 0%, transparent 55%),
+    linear-gradient(180deg, #ffffff 0%, #f3f7ff 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@layer components {
+  /* 반투명 카드 */
+  .glass {
+    @apply rounded-2xl border border-white/80 bg-white/70 backdrop-blur-sm;
+    box-shadow: 0 8px 30px -12px rgb(43 107 230 / 0.22), 0 1px 0 rgb(255 255 255 / 0.9) inset;
+  }
+  /* 섹션 제목 앞 토글형 마커 */
+  .pill-marker {
+    @apply relative inline-block h-5 w-9 shrink-0 rounded-full bg-brand-500;
+    box-shadow: 0 2px 8px rgb(43 107 230 / 0.35);
+  }
+  .pill-marker::after {
+    content: "";
+    @apply absolute top-1/2 left-[3px] h-3.5 w-3.5 -translate-y-1/2 rounded-full bg-white;
+  }
+  /* 파란 그라디언트 원형 수치 */
+  .stat-bubble {
+    @apply flex aspect-square flex-col items-center justify-center rounded-full p-3 text-center text-white;
+    background: radial-gradient(circle at 30% 25%, #6fa0f5 0%, #2b6be6 55%, #1b45a0 100%);
+    box-shadow: 0 10px 24px -8px rgb(43 107 230 / 0.55), 0 0 0 6px rgb(43 107 230 / 0.08);
+  }
+  .keyword {
+    @apply inline-block rounded-full border border-brand-100 bg-brand-50 px-2.5 py-0.5 text-xs font-medium text-brand-700;
+  }
+}
+
+/* Markdown 본문 */
+.research-prose h2 {
+  @apply mt-12 mb-4 flex scroll-mt-24 items-center gap-3 text-xl font-bold text-ink;
+}
+.research-prose h2::before {
+  content: "";
+  @apply inline-block h-4 w-7 shrink-0 rounded-full bg-brand-500;
+  box-shadow: inset -12px 0 0 0 var(--color-brand-500), inset 0 0 0 3px var(--color-brand-500), inset 0 0 0 20px #fff;
+}
+.research-prose h2:first-child { @apply mt-0; }
+.research-prose p { @apply my-3 leading-7 text-slate-700; }
+.research-prose ul { @apply my-3 list-disc space-y-1.5 pl-5 text-slate-700 marker:text-brand-400; }
+.research-prose ol { @apply my-3 list-decimal space-y-1.5 pl-5 text-slate-700; }
+.research-prose li { @apply leading-7; }
+.research-prose strong { @apply font-semibold text-ink; }
+.research-prose .table-wrap { @apply my-4 overflow-x-auto rounded-xl border border-brand-100 bg-white/80; }
+.research-prose table { @apply w-full border-collapse text-sm; }
+.research-prose th { @apply bg-brand-50 px-4 py-2.5 text-left font-semibold whitespace-nowrap text-brand-700; }
+.research-prose td { @apply border-t border-brand-50 px-4 py-2.5 align-top text-slate-700; }
+.research-prose blockquote { @apply my-4 rounded-xl border-l-4 border-brand-300 bg-brand-50/70 px-4 py-1 text-sm; }
+.research-prose blockquote.note-todo { @apply border-amber-400 bg-amber-50; }
+.research-prose blockquote.note-todo strong { @apply text-amber-800; }
+.research-prose blockquote.note-status { @apply border-brand-500 bg-brand-50; }
+.research-prose a { @apply text-brand-600 underline underline-offset-2; }

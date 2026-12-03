@@ -1,0 +1,31 @@
+{
+  "site": {
+    "title": "Kim Minju | Research Portfolio",
+    "description": "Academic research portfolio of Kim Minju — Water Quality Modeling & Environmental Data Science.",
+    "showTodoNotes": true,
+    "version": "v0.1 draft"
+  },
+  "name": "Kim Minju",
+  "koreanName": "김민주",
+  "position": "Environmental Engineering Undergraduate Researcher",
+  "affiliation": "Myongji University",
+  "major": "Environmental Engineering",
+  "intendedDegree": "M.S. in Environmental Engineering",
+  "targetAdmission": "Fall 2027 (September 2027)",
+  "researchIdentity": "Water Quality Modeling & Environmental Data Science",
+  "researchQuestion": "How can we improve water quality estimation and prediction under limited and heterogeneous monitoring data?",
+  "introduction": "I am an undergraduate researcher in environmental engineering with a focus on water quality modeling, environmental data analysis, and machine learning. My research explores how heterogeneous monitoring data can be integrated to reconstruct and predict water quality under limited observation conditions.",
+  "interests": [
+    "Water Quality Modeling and Prediction",
+    "Environmental Machine Learning",
+    "Spatiotemporal Environmental Data Analysis",
+    "Virtual Sensing and Data Reconstruction",
+    "Hydrological and Water Quality Time-Series Analysis",
+    "Environmental Monitoring Networks"
+  ],
+  "contact": {
+    "email": "",
+    "github": "",
+    "orcid": ""
+  }
+}

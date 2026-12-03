@@ -1,0 +1,107 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import cv from "@/content/profile/cv.json";
+import profile from "@/content/profile/profile.json";
+import skills from "@/content/profile/skills.json";
+import { asset } from "@/lib/content";
+import SectionTitle from "@/components/SectionTitle";
+import TodoNote from "@/components/TodoNote";
+
+export const metadata: Metadata = { title: "Academic CV", description: `Academic CV of ${profile.name}` };
+
+function Section({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
+  return (
+    <section aria-labelledby={id} className="grid gap-3 border-t border-brand-100 py-6 first:border-t-0 sm:grid-cols-[200px_1fr]">
+      <h2 id={id} className="flex items-center gap-2 text-sm font-bold tracking-wide text-brand-700 uppercase">
+        <span aria-hidden className="h-2 w-2 rounded-full bg-brand-500" />{title}
+      </h2>
+      <div className="space-y-3 text-sm text-slate-700">{children}</div>
+    </section>
+  );
+}
+
+/** 항목이 비어 있으면 TODO 표시 (임의로 채우지 않음) */
+function EmptyList({ items, what }: { items: unknown[]; what: string }) {
+  if (items.length > 0) {
+    return <ul className="list-disc space-y-1 pl-5">{items.map((x, i) => <li key={i}>{String(x)}</li>)}</ul>;
+  }
+  return <TodoNote>{what} — 확인된 항목이 있으면 cv.json 에 추가 (없으면 섹션 유지 또는 삭제 결정)</TodoNote>;
+}
+
+export default function CVPage() {
+  const c = profile.contact;
+  const hasContact = Boolean(c.email || c.github || c.orcid);
+
+  return (
+    <div className="space-y-8">
+      <header className="flex flex-wrap items-end justify-between gap-4">
+        <div className="space-y-2">
+          <SectionTitle as="h1">Academic CV</SectionTitle>
+          <p className="text-lg font-semibold text-ink">{profile.name} <span className="text-slate-400">({profile.koreanName})</span></p>
+          <p className="text-sm text-slate-600">{profile.position}</p>
+        </div>
+        {/* CV PDF가 있을 때만 다운로드 버튼 표시 (cv.json 의 pdf) */}
+        {cv.pdf && (
+          <a href={asset(cv.pdf)} className="rounded-full bg-brand-500 px-5 py-2.5 text-sm font-semibold text-white hover:bg-brand-600" download>
+            Download CV (PDF)
+          </a>
+        )}
+      </header>
+
+      <div className="glass px-6 sm:px-8">
+        <Section id="education" title="Education">
+          {cv.education.map((e) => (
+            <div key={e.institution} className="space-y-1">
+              <p className="font-semibold text-ink">{e.institution}</p>
+              <p>{e.degree}{e.period && ` · ${e.period}`}</p>
+              {e.todo && <TodoNote>{e.todo}</TodoNote>}
+            </div>
+          ))}
+          <div className="space-y-1">
+            <p className="font-semibold text-ink">Prospective: {cv.prospective.degree}</p>
+            <p>Target admission: {cv.prospective.target} ({cv.prospective.note})</p>
+          </div>
+        </Section>
+
+        <Section id="interests" title="Research Interests">
+          <ul className="list-disc space-y-1 pl-5">{profile.interests.map((i) => <li key={i}>{i}</li>)}</ul>
+        </Section>
+
+        <Section id="experience" title="Research Experience">
+          {cv.researchExperience.map((r) => (
+            <div key={r.slug} className="space-y-0.5">
+              <Link href={`/research/${r.slug}/`} className="font-semibold text-ink hover:text-brand-600">{r.title}</Link>
+              <p className="text-slate-600">{r.role}{r.period ? ` · ${r.period}` : ""}</p>
+            </div>
+          ))}
+          <TodoNote>{cv.researchExperienceTodo}</TodoNote>
+        </Section>
+
+        <Section id="skills" title="Technical Skills">
+          {skills.categories.map((s) => (
+            <p key={s.category}><span className="font-semibold text-ink">{s.category}: </span>{s.items.map((i) => i.name).join(", ")}</p>
+          ))}
+          <p className="text-xs text-slate-500">적용/검토 구분은 <Link href="/skills/" className="underline">Skills</Link> 페이지 참고</p>
+        </Section>
+
+        <Section id="publications" title="Publications"><EmptyList items={cv.publications} what="논문" /></Section>
+        <Section id="presentations" title="Conference Presentations"><EmptyList items={cv.presentations} what="학회 발표" /></Section>
+        <Section id="awards" title="Awards"><EmptyList items={cv.awards} what="수상" /></Section>
+        <Section id="certifications" title="Certifications"><EmptyList items={cv.certifications} what="자격증" /></Section>
+        <Section id="english" title="English Proficiency"><EmptyList items={cv.englishProficiency} what="공인 영어성적" /></Section>
+
+        <Section id="contact" title="Contact">
+          {hasContact ? (
+            <ul className="space-y-1">
+              {c.email && <li>Email: <a className="text-brand-600 underline" href={`mailto:${c.email}`}>{c.email}</a></li>}
+              {c.github && <li>GitHub: <a className="text-brand-600 underline" href={c.github}>{c.github}</a></li>}
+              {c.orcid && <li>ORCID: <a className="text-brand-600 underline" href={c.orcid}>{c.orcid}</a></li>}
+            </ul>
+          ) : (
+            <TodoNote>공개할 연락처(이메일 등)를 profile.json 의 contact 에 입력</TodoNote>
+          )}
+        </Section>
+      </div>
+    </div>
+  );
+}
