@@ -110,6 +110,13 @@
           "usage": "unconfirmed"
         },
         {
+          "name": "Dimensionality Reduction (SVD)",
+          "usage": "applied",
+          "evidence": [
+            "han-river-water-quality-reconstruction"
+          ]
+        },
+        {
           "name": "Time-Series Validation",
           "usage": "applied",
           "evidence": [

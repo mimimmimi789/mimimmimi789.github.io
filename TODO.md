@@ -19,12 +19,12 @@
 - [ ] 공개 가능한 그림·발표자료·코드 링크 (`images`, `materials`)
 - [ ] 01–03 연구 기간 미기재 (04는 2026년 11월로 기재)
 
-## C. Project 01 — Han River Water Quality Reconstruction
-- [ ] 진행 상태 확정: 현재 "주요 결과 도출"로 표시. 논문/보고서 등 최종 산출물 여부
-- [ ] 평가지표(RMSE, NSE 등)와 수치 — 현재 미기재
-- [ ] pH, EC 항목의 결과 요약
-- [ ] Research Background에 인용할 선행연구·정책 배경 (현재 개요 기반으로만 작성)
-- [ ] Research Objectives는 개요·연구질문을 바탕으로 정리한 것 → 표현 검토
+## C. Project 01 — Han River TP Time-Series Reconstruction (2026-12-03 TP 연구 자료로 갱신)
+- [ ] 연구 기간(period) 미기재
+- [ ] 세부 Research Questions는 방법·결과 서술을 바탕으로 정리한 것 → 표현 검토
+- [ ] 이전 지시서의 내용(관측소 AUTO 23·WQ 264곳, M3·M4 하천망 모델, 항목별 결과(WT·DO 등), 2016–2021/2022–2023/2024–2025 분할)은 새 자료와 범위가 달라 페이지에서 뺐습니다. 초기 탐색 결과로 다시 넣을지 결정
+- [ ] 대표 그림(대응 지점 지도, 모델별 RMSE 비교, 지점별 성능) 추가
+- [ ] 최종 산출물(논문·학회 발표 등) 여부
 
 ## D. Project 02 — Naerincheon SS Forecasting
 - [ ] 실제 구현한 모델 확인 (RF, XGBoost, Extra Trees, SVR, GAM) — 현재 모두 "후보(구현 여부 확인 필요)"
