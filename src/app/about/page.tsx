@@ -10,7 +10,8 @@ export default function AboutPage() {
   const facts = [
     ["Name", `${profile.name} (${profile.koreanName})`],
     ["Affiliation", profile.affiliation],
-    ["Major", profile.major],
+    ["Major", `${profile.major} (${profile.majorKo})`],
+    ["Double Major", `${profile.doubleMajor} (${profile.doubleMajorKo})`],
     ["Intended Degree", profile.intendedDegree],
     ["Target Admission", profile.targetAdmission],
   ];

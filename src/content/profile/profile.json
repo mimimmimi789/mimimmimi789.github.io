@@ -9,7 +9,7 @@
   "koreanName": "김민주",
   "position": "Environmental Engineering Undergraduate Researcher",
   "affiliation": "Myongji University",
-  "major": "Environmental Engineering",
+  "major": "Civil and Environmental Engineering",
   "intendedDegree": "M.S. in Environmental Engineering",
   "targetAdmission": "Fall 2027 (September 2027)",
   "researchIdentity": "Water Quality Modeling & Environmental Data Science",
@@ -27,5 +27,8 @@
     "email": "",
     "github": "",
     "orcid": ""
-  }
+  },
+  "majorKo": "건설환경공학",
+  "doubleMajor": "Environmental Systems Engineering",
+  "doubleMajorKo": "환경시스템공학"
 }

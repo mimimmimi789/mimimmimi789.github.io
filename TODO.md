@@ -4,6 +4,7 @@
 
 ## A. 기본 정보 / CV (`src/content/profile/`)
 - [ ] 학부 재학 기간, 졸업(예정) 시기, 학위명 정식 표기 (`cv.json` → education)
+- [ ] 전공 영문 표기 확인: 현재 주전공 Civil and Environmental Engineering(건설환경공학), 복수전공 Environmental Systems Engineering(환경시스템공학)으로 기재. 학교 공식 영문명과 같은지 확인
 - [ ] GPA 기재 여부
 - [ ] 공개할 연락처: 이메일, GitHub, ORCID 등 (`profile.json` → contact)
 - [ ] 논문 (Publications) — 있으면 추가, 없으면 섹션 유지/삭제 결정

@@ -4,10 +4,10 @@
   "education": [
     {
       "institution": "Myongji University",
-      "degree": "B.S. in Environmental Engineering (undergraduate)",
+      "degree": "B.S. in Civil and Environmental Engineering (major) · Environmental Systems Engineering (double major)",
       "period": "",
       "details": [],
-      "todo": "재학 기간, 졸업(예정) 시기, 학위명 정식 표기, GPA 기재 여부 확인 필요"
+      "todo": "재학 기간, 졸업(예정) 시기, 전공명 공식 영문 표기(학교 기준), GPA 기재 여부 확인 필요"
     }
   ],
   "prospective": {

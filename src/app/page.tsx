@@ -31,7 +31,7 @@ export default function HomePage() {
           <p className="mt-3 text-lg font-semibold text-brand-700">{profile.researchIdentity}</p>
           <p className="mt-6 leading-7 text-slate-700">{profile.introduction}</p>
           <p className="mt-4 text-sm text-slate-500">
-            {profile.affiliation} · {profile.major}
+            {profile.affiliation} · {profile.major} (Major) · {profile.doubleMajor} (Double Major)
           </p>
           <div className="mt-8 flex flex-wrap gap-3 text-sm">
             <Link href="/research/" className="rounded-full bg-brand-500 px-5 py-2.5 font-semibold text-white shadow-[0_6px_16px_-6px_rgb(43_107_230_/_0.7)] hover:bg-brand-600">
