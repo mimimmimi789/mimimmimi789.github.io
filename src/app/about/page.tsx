@@ -37,7 +37,7 @@ export default function AboutPage() {
           <p className="text-xs font-medium uppercase tracking-[0.3em] text-brand-600">{identity.eyebrow}</p>
           <h3 className="mt-5 text-5xl font-semibold leading-[0.95] tracking-tight text-ink sm:text-7xl lg:text-8xl">
             Beyond Prediction,
-            <span className="block bg-gradient-to-r from-brand-500 to-brand-700 bg-clip-text text-transparent">Toward Understanding.</span>
+            <span className="block bg-gradient-to-r from-brand-500 to-brand-700 bg-clip-text pb-[0.15em] text-transparent">Toward Understanding.</span>
           </h3>
           <div className="mt-8 grid gap-8 md:grid-cols-[1fr_1.2fr] md:items-start">
             <p className="text-lg font-medium leading-7 text-ink sm:text-xl">
@@ -90,7 +90,7 @@ export default function AboutPage() {
         <figure className="text-center">
           <p className="text-xs font-medium uppercase tracking-[0.3em] text-brand-600">Research Philosophy</p>
           <blockquote className="mx-auto mt-6 max-w-4xl text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">
-            “Not the most <span className="text-slate-300 line-through decoration-2">complex</span> model,
+            “Not the most complex model,
             but the most <span className="bg-gradient-to-r from-brand-500 to-brand-700 bg-clip-text text-transparent">defensible</span> solution.”
           </blockquote>
           <figcaption className="mt-5 text-[15px] text-slate-500">{identity.philosophyKo}</figcaption>
