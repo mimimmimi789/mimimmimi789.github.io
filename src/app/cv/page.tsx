@@ -59,7 +59,6 @@ export default function CVPage() {
           ))}
           <div className="space-y-1">
             <p className="font-semibold text-ink">Prospective: {cv.prospective.degree}</p>
-            <p>Target admission: {cv.prospective.target} ({cv.prospective.note})</p>
           </div>
         </Section>
 
