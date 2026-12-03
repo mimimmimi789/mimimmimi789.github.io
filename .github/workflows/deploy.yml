@@ -18,8 +18,8 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          # 사용자 페이지(<id>.github.io 저장소)라면 빈 값으로 두세요.
-          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
+          # <id>.github.io 저장소면 루트(/)에, 그 외 저장소면 /<repo>/ 경로에 배포됩니다.
+          NEXT_PUBLIC_BASE_PATH: ${{ endsWith(github.event.repository.name, '.github.io') && '' || format('/{0}', github.event.repository.name) }}
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with: { path: out }

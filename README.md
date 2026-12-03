@@ -22,7 +22,7 @@ npm run lint     # 타입 검사
 | `/` | Home — 이름, 연구 정체성, 소개, 대표 연구 질문, 키워드, 대표 프로젝트 3개 |
 | `/about/` | About — 한국어 소개, 기본 정보, 연구 관심 분야 |
 | `/research/` | 연구 프로젝트 목록 (자동 생성) |
-| `/research/<slug>/` | 프로젝트 상세 (10개 항목 구조) |
+| `/research/<slug>/` | 프로젝트 상세 — 탭: Overview · Data & Methods · Findings · My Contributions · Limitations & Future · Materials (`#findings`처럼 해시로 특정 탭 바로 열기) |
 | `/skills/` | Research Skills — "연구 적용 / 검토" 구분 |
 | `/interests/` | Future Research Interests |
 | `/cv/` | Academic CV (미확인 항목은 TODO 표시) |
@@ -58,7 +58,7 @@ public/
 - **TODO 표시 끄기**: 최종 공유 전 `profile.json` → `site.showTodoNotes`를 `false`로 바꾸면 사이트의 TODO 박스가 모두 숨겨집니다. (`TODO.md`의 항목을 먼저 정리하세요.)
 
 ### Markdown 작성 규칙
-- `## 제목`(h2)은 상세 페이지 목차에 자동으로 들어갑니다. 10개 항목 순서를 유지하세요:
+- `## 제목`(h2) 단위로 나뉘어 상세 페이지 탭에 배치됩니다(탭 구성: `src/lib/tabs.ts`). 10개 항목 순서를 유지하세요:
   Research Background → Research Questions → Research Objectives → Study Area & Dataset → Methodology → Research Findings → My Contributions → Limitations → Future Directions (Research Materials는 frontmatter의 `materials`로 자동 생성)
 - `> **TODO:** 내용` → 노란 TODO 박스
 - `> **진행 상태:** 내용` → 파란 상태 안내 박스
@@ -102,8 +102,9 @@ GitHub 저장소를 Vercel에 Import → 기본 설정 그대로 Deploy. (환경
 ### GitHub Pages
 1. 저장소를 GitHub에 push (기본 브랜치 `main`)
 2. 저장소 Settings → Pages → Source를 **GitHub Actions**로 설정
-3. `.github/workflows/deploy.yml`이 자동으로 빌드·배포합니다. 주소: `https://<id>.github.io/<repo>/`
-   - `<id>.github.io` 이름의 저장소라면 workflow의 `NEXT_PUBLIC_BASE_PATH`를 빈 값으로 바꾸세요.
+3. `.github/workflows/deploy.yml`이 자동으로 빌드·배포합니다.
+   - 저장소 이름이 `<id>.github.io`이면 주소는 `https://<id>.github.io/`
+   - 그 외 이름이면 `https://<id>.github.io/<repo>/` (경로는 workflow가 자동 설정)
 
 ## 8. 영어 콘텐츠 확장
 
