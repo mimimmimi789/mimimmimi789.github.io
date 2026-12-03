@@ -21,9 +21,31 @@ function Section({ id, title, children }: { id: string; title: string; children:
 }
 
 /** 항목이 비어 있으면 TODO 표시 (임의로 채우지 않음) */
-function EmptyList({ items, what }: { items: unknown[]; what: string }) {
+type Entry = string | { text: string; href?: string; linkLabel?: string };
+
+function EmptyList({ items, what }: { items: Entry[]; what: string }) {
   if (items.length > 0) {
-    return <ul className="list-disc space-y-1 pl-5">{items.map((x, i) => <li key={i}>{String(x)}</li>)}</ul>;
+    return (
+      <ul className="list-disc space-y-2 pl-5">
+        {items.map((x, i) =>
+          typeof x === "string" ? (
+            <li key={i}>{x}</li>
+          ) : (
+            <li key={i}>
+              {x.text}
+              {x.href && (
+                <>
+                  {" "}
+                  <a href={x.href} className="text-brand-600 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
+                    {x.linkLabel ?? x.href}
+                  </a>
+                </>
+              )}
+            </li>
+          ),
+        )}
+      </ul>
+    );
   }
   return <TodoNote>{what} — 확인된 항목이 있으면 cv.json 에 추가 (없으면 섹션 유지 또는 삭제 결정)</TodoNote>;
 }
@@ -83,7 +105,7 @@ export default function CVPage() {
           <p className="text-xs text-slate-500">적용/검토 구분은 <Link href="/skills/" className="underline">Skills</Link> 페이지 참고</p>
         </Section>
 
-        <Section id="publications" title="Publications"><EmptyList items={cv.publications} what="논문" /></Section>
+        <Section id="publications" title="Publications"><EmptyList items={cv.publications as Entry[]} what="논문" /></Section>
         <Section id="presentations" title="Conference Presentations"><EmptyList items={cv.presentations} what="학회 발표" /></Section>
         <Section id="awards" title="Awards"><EmptyList items={cv.awards} what="수상" /></Section>
         <Section id="certifications" title="Certifications"><EmptyList items={cv.certifications} what="자격증" /></Section>
