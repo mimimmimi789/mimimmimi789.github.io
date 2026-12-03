@@ -98,23 +98,6 @@ export default function AboutPage() {
         </dl>
       </section>
 
-      <section aria-labelledby="interests" className="space-y-5">
-        <SectionTitle id="interests">Research Interests</SectionTitle>
-        <ol className="grid gap-3 sm:grid-cols-2">
-          {profile.interests.map((k, i) => (
-            <li key={k} className="glass flex items-center gap-4 px-5 py-4">
-              <span className="icon-tile text-xs font-medium">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <span className="text-sm font-medium text-slate-700">{k}</span>
-            </li>
-          ))}
-        </ol>
-        <p className="glass px-6 py-4 text-sm leading-7 text-slate-700">
-          <span className="font-semibold text-brand-700">Core question · </span>
-          {profile.researchQuestion}
-        </p>
-      </section>
     </div>
   );
 }
