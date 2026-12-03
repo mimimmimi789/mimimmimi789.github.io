@@ -84,7 +84,6 @@ export default function AboutPage() {
           </ol>
         </div>
 
-        <p className="glass px-6 py-4 text-center text-[15px] font-medium leading-7 text-brand-700">“{identity.quote}”</p>
       </section>
 
       <section aria-labelledby="profile" className="space-y-5">

@@ -12,24 +12,57 @@
     "연구 질문의 설정부터 데이터 처리, 모델 개발, 결과 해석까지 전체 연구 과정을 주도하며, 개별 분석 결과를 하나의 일관된 연구적 결론으로 연결하는 것을 중요하게 생각합니다."
   ],
   "principles": [
-    { "en": "Question Assumptions", "ko": "당연하게 받아들여지는 전제부터 검토합니다.", "icon": "spark", "example": "내린천: 처음 정한 강우 관측소의 대표성을 다시 검토하고, 유역 중심성과 상류 대표성을 고려해 관측소 조합을 변경" },
-    { "en": "Understand the System", "ko": "데이터 뒤에 존재하는 환경 시스템을 이해합니다.", "icon": "network", "example": "한강: 관측소 간 직선거리 대신 하천경로거리와 상·하류 연결성으로 대응 관계를 검토" },
-    { "en": "Compare Alternatives", "ko": "하나의 방법에 의존하지 않고 대안을 비교합니다.", "icon": "chart", "example": "한강: 초기 8개 항목 탐색에서 단순 자체 보간이 더 나은 항목을 확인하고, 검증 결과를 근거로 TP 중심 설계로 조정" },
-    { "en": "Validate Before Concluding", "ko": "결과를 신뢰할 수 있는지 먼저 확인합니다.", "icon": "eye", "example": "한강: 개발기간과 2024–2025 후속 기간을 나눠 검증 · 내린천: 저농도 편중과 간헐적 피크를 고려해 로그 변환과 평가 지표의 적절성 검토" },
-    { "en": "Take Ownership", "ko": "연구의 전 과정을 이해하고 주도합니다.", "icon": "layers", "example": "한강 TP 복원, 내린천 SS 예측, 탄천 녹조 분석에서 연구 질문 설정부터 결과 해석까지 주도" }
+    {
+      "en": "Question Assumptions",
+      "ko": "당연하게 받아들여지는 전제부터 검토합니다.",
+      "icon": "spark",
+      "example": "내린천: 처음 정한 강우 관측소의 대표성을 다시 검토하고, 유역 중심성과 상류 대표성을 고려해 관측소 조합을 변경"
+    },
+    {
+      "en": "Understand the System",
+      "ko": "데이터 뒤에 존재하는 환경 시스템을 이해합니다.",
+      "icon": "network",
+      "example": "한강: 관측소 간 직선거리 대신 하천경로거리와 상·하류 연결성으로 대응 관계를 검토"
+    },
+    {
+      "en": "Compare Alternatives",
+      "ko": "하나의 방법에 의존하지 않고 대안을 비교합니다.",
+      "icon": "chart",
+      "example": "한강: 초기 8개 항목 탐색에서 단순 자체 보간이 더 나은 항목을 확인하고, 검증 결과를 근거로 TP 중심 설계로 조정"
+    },
+    {
+      "en": "Validate Before Concluding",
+      "ko": "결과를 신뢰할 수 있는지 먼저 확인합니다.",
+      "icon": "eye",
+      "example": "한강: 개발기간과 2024–2025 후속 기간을 나눠 검증 · 내린천: 저농도 편중과 간헐적 피크를 고려해 로그 변환과 평가 지표의 적절성 검토"
+    },
+    {
+      "en": "Take Ownership",
+      "ko": "연구의 전 과정을 이해하고 주도합니다.",
+      "icon": "layers",
+      "example": "한강 TP 복원, 내린천 SS 예측, 탄천 녹조 분석에서 연구 질문 설정부터 결과 해석까지 주도"
+    }
   ],
   "dna": {
     "title": "Question. Understand. Validate.",
     "caption": "My approach to environmental research",
     "steps": [
-      { "en": "Question", "ko": "전제와 입력자료의 타당성 검토" },
-      { "en": "Understand", "ko": "환경 시스템과 데이터 구조 이해" },
-      { "en": "Validate", "ko": "대안 비교와 결과 신뢰성 검증" }
+      {
+        "en": "Question",
+        "ko": "전제와 입력자료의 타당성 검토"
+      },
+      {
+        "en": "Understand",
+        "ko": "환경 시스템과 데이터 구조 이해"
+      },
+      {
+        "en": "Validate",
+        "ko": "대안 비교와 결과 신뢰성 검증"
+      }
     ],
     "base": "Independent Research Ownership",
     "baseKo": "연구 질문 설정부터 해석과 개선까지"
   },
-  "quote": "복잡한 모델보다 타당한 모델을, 높은 성능보다 신뢰할 수 있는 결과를 추구합니다.",
   "philosophy": "Not the most complex model, but the most defensible solution.",
   "philosophyKo": "가장 복잡한 모델이 아니라, 가장 타당하게 설명하고 검증할 수 있는 해결 방법을 추구합니다."
 }
