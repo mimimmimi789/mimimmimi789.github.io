@@ -114,6 +114,12 @@ Water quality data from 7 livestock manure treatment facilities (Iksan, Muju, Ho
 - Because Anammox is autotrophic, excess sludge is expected to be lower than in heterotrophic-denitrification-based processes
 - Suitable as a sidestream pretreatment that reduces the nitrogen load of high-strength reject liquor
 
+## Conclusion
+
+Applying a two-stage PN tank – clarifier – Anammox/denitrification MBBR process to high-strength livestock manure reject liquor removed about 83.5% of total nitrogen in the design calculations, while reducing oxygen demand by 55.9%, aeration air by 55.8% and external carbon by 91.6% compared with conventional nitrification–denitrification.
+
+However, the process alone cannot meet the discharge standard (T-N ≤ 60 mg/L), so it was judged best suited as a sidestream pretreatment that reduces the nitrogen load of high-strength reject liquor.
+
 ## My Contributions
 
 The four team members shared design calculations, design parameter research, and preparation of the presentation and report.

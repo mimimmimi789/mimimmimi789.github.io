@@ -114,6 +114,12 @@ For each water quality sampling date, water level was averaged and precipitation
 
 Rising water temperature and hydraulic stagnation from low water levels emerged as the most dominant factors in creating conditions for algal blooms.
 
+## Conclusion
+
+Even without chlorophyll-a data, algal bloom potential at Tancheon 5 could be scored from water level, precipitation, water temperature and nutrient conditions. Of 177 cases, 7.3% were graded "high", the share was highest in spring, and rising water temperature and hydraulic stagnation from low water levels emerged as the most dominant factors.
+
+Because the score is an indirect index, it must be validated against chlorophyll-a and algal cell count data before it can support algal bloom management.
+
 ## My Contributions
 
 - **Study design:** Selected the Tancheon 5 station and designed the algal bloom potential score (4 conditions, 0–4 points)

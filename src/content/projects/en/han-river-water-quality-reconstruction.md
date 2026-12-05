@@ -135,6 +135,12 @@ Observation times of the two networks were aligned, and the elapsed time of link
 
 Combining AUTO multivariate information reduced the error of WQ-only temporal interpolation. However, the improvement varied by station, so judging where the method applies requires looking at each station's river connectivity and observation conditions.
 
+## Conclusion
+
+Linking multivariate water quality information from matched AUTO stations, summarized with SVD, reduced TP reconstruction error compared with WQ-only temporal interpolation (RMSE reduced by 26.3% in the development period and by about 19.6% in 2024–2025). An improvement remained even without AUTO-TP, confirming that co-variation of other water quality variables also carries information useful for TP reconstruction.
+
+However, the improvement varied by station, so applying the method requires considering each station's river connectivity and observation conditions.
+
 ## My Contributions
 
 - **Research planning:** Planned a study linking two networks with different observation frequencies and refocused the scope on TP

@@ -33,6 +33,10 @@ materials: []              # 예: - { label: 발표자료, href: /documents/<slu
 
 > **TODO:** 확인된 결과만 기재
 
+## Conclusion
+
+(연구 결과를 바탕으로 한 결론. 확인된 결과만 요약)
+
 ## My Contributions
 
 ## Limitations

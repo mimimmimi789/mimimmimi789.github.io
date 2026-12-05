@@ -116,6 +116,12 @@ On the same 257 days (days with actual KMA forecasts), the R² of tomorrow's SS 
 
 Every day at 07:30 it retrieves KMA and WAMIS data, updates the forecasts and publishes them on GitHub Pages. It shows SS for today, tomorrow and the day after with an 80% range, a two-level caution indicator, sudden-rise alerts, a turbidity conversion and a chemical dosing reference table.
 
+## Conclusion
+
+SS measured only once a week could be estimated from rainfall and water level data available every day, and a two-stage structure that first forecasts tomorrow's discharge and water level raised the R² of tomorrow's SS forecast from 0.36 to 0.82. Error decomposition showed that the main bottleneck was tomorrow's discharge and water level rather than forecast rainfall.
+
+The results were delivered as a dashboard updated automatically every day, in a form intake plant operators can check. The 3-day forecast and high-concentration peaks remain open challenges.
+
 ## My Contributions
 
 - **Data:** Collected data from three agencies, integrated them into a daily table and handled outliers and missing values

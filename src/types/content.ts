@@ -31,7 +31,7 @@ export interface ProjectStat {
 /** 프로젝트 그래프 (frontmatter의 charts). 제공된 수치만 사용합니다. */
 export interface ProjectChart {
   id: string;
-  tab: "overview" | "data-methods" | "findings" | "contributions" | "outlook";
+  tab: "overview" | "data-methods" | "findings" | "conclusion" | "contributions" | "outlook";
   title: string;
   caption?: string;
   unit?: string;
