@@ -25,7 +25,7 @@ export default function HomeView({ locale }: { locale: Locale }) {
             <img src={asset(profile.photo)} alt={L.photoAlt(profile.name)} className="h-16 w-16 rounded-full object-cover object-top ring-2 ring-white sm:h-20 sm:w-20" />
           )}
           <div>
-            {ko ? <p className="text-sm font-medium text-brand-600">{profile.ko.position}</p> : <p className={EYEBROW}>{profile.position}</p>}
+            {ko ? (profile.ko.position && <p className="text-sm font-medium text-brand-600">{profile.ko.position}</p>) : (profile.position && <p className={EYEBROW}>{profile.position}</p>)}
             <p className="mt-1 text-lg font-medium text-ink sm:text-xl">
               {profile.name}<span className="ml-2 text-base font-normal text-slate-400">{profile.koreanName}</span>
             </p>
