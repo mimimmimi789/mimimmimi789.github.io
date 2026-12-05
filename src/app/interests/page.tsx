@@ -20,7 +20,7 @@ export default function InterestsPage() {
     <div className="space-y-20 pb-16">
       <header className="pt-6">
         <h1 className={EYEBROW}>Future Research Interests</h1>
-        <p className="mt-6 text-5xl font-semibold leading-[1.02] tracking-tight text-ink sm:text-7xl lg:text-8xl">
+        <p className="mt-6 text-[2.5rem] font-semibold leading-[1.04] min-[400px]:text-5xl tracking-tight text-ink sm:text-7xl lg:text-8xl">
           {head}
           {tail && <span className={`block pb-[0.15em] ${GRAD}`}>{tail}.</span>}
         </p>

@@ -109,7 +109,7 @@ export default async function ProjectPage({ params }: Props) {
       {/* 제공된 사실 기반 수치 */}
       {project.stats && project.stats.length > 0 && (
         <section className="relative">
-          <div aria-hidden className="pointer-events-none absolute inset-x-[-15%] top-1/2 -z-10 h-64 -translate-y-1/2 bg-[radial-gradient(closest-side,rgb(140_180_248_/_0.4),transparent)] blur-2xl" />
+          <div aria-hidden className="pointer-events-none absolute inset-x-0 md:inset-x-[-15%] top-1/2 -z-10 h-64 -translate-y-1/2 bg-[radial-gradient(closest-side,rgb(140_180_248_/_0.4),transparent)] blur-2xl" />
           <div className="panel p-5 sm:p-8">
             {project.stats && project.stats.length > 0 && (
               <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4" aria-label="Key figures">

@@ -8,6 +8,7 @@ type Tab = { key: string; label: string };
 export default function Tabs({ tabs, panels }: { tabs: Tab[]; panels: React.ReactNode[] }) {
   const [active, setActive] = useState(0);
   const btns = useRef<(HTMLButtonElement | null)[]>([]);
+  const wrap = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const fromHash = () => {
@@ -21,6 +22,9 @@ export default function Tabs({ tabs, panels }: { tabs: Tab[]; panels: React.Reac
 
   const select = (i: number, focus = false) => {
     setActive(i);
+    // 탭 영역이 화면 위로 지나가 있으면 탭 상단으로 이동
+    const top = wrap.current?.getBoundingClientRect().top ?? 0;
+    if (top < 0) wrap.current?.scrollIntoView({ block: "start" });
     history.replaceState(null, "", `#${tabs[i].key}`);
     if (focus) btns.current[i]?.focus();
     btns.current[i]?.scrollIntoView({ block: "nearest", inline: "nearest" });
@@ -37,12 +41,13 @@ export default function Tabs({ tabs, panels }: { tabs: Tab[]; panels: React.Reac
   };
 
   return (
-    <div>
+    <div ref={wrap} className="scroll-mt-20">
+      <div className="relative md:sticky md:top-[60px] z-10">
       <div
         role="tablist"
         aria-label="프로젝트 상세"
         onKeyDown={onKey}
-        className="glass z-10 -mx-1 md:sticky md:top-[60px] flex gap-1 overflow-x-auto p-1.5 [scrollbar-width:none]"
+        className="glass flex gap-1 overflow-x-auto p-1.5 pr-8 [scrollbar-width:none] md:pr-1.5"
       >
         {tabs.map((t, i) => (
           <button
@@ -66,6 +71,9 @@ export default function Tabs({ tabs, panels }: { tabs: Tab[]; panels: React.Reac
             {t.label}
           </button>
         ))}
+      </div>
+      {/* 모바일: 탭이 더 있음을 알리는 오른쪽 페이드 */}
+      <div aria-hidden className="pointer-events-none absolute inset-y-1 right-1 w-10 rounded-r-2xl bg-gradient-to-l from-white to-transparent md:hidden" />
       </div>
       {panels.map((p, i) => (
         <div

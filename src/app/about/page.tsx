@@ -35,7 +35,7 @@ export default function AboutPage() {
         {/* 타이틀 */}
         <div>
           <p className="text-xs font-medium uppercase tracking-[0.3em] text-brand-600">{identity.eyebrow}</p>
-          <h3 className="mt-5 text-5xl font-semibold leading-[0.95] tracking-tight text-ink sm:text-7xl lg:text-8xl">
+          <h3 className="mt-5 text-[2.5rem] font-semibold leading-[0.98] min-[400px]:text-5xl tracking-tight text-ink sm:text-7xl lg:text-8xl">
             Beyond Prediction,
             <span className="block bg-gradient-to-r from-brand-500 to-brand-700 bg-clip-text pb-[0.15em] text-transparent">Toward Understanding.</span>
           </h3>

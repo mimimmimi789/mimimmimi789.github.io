@@ -24,6 +24,7 @@ html, body {
 
 body {
   color: var(--color-ink);
+  text-rendering: optimizeLegibility;
   background-color: #fbfcff;
   background-image:
     radial-gradient(900px 420px at 50% 0%, rgb(220 232 254 / 0.55) 0%, transparent 70%),
@@ -34,8 +35,38 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* 한글은 어절 단위로 줄바꿈 (단어 중간에서 끊기지 않게) */
+:lang(ko) p, :lang(ko) li, :lang(ko) td, :lang(ko) th, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3, :lang(ko) blockquote {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+
+/* 키보드 포커스 표시 */
+:where(a, button, [role="tab"], [tabindex]):focus-visible {
+  outline: 2px solid var(--color-brand-500);
+  outline-offset: 2px;
+  border-radius: 0.5rem;
+}
+
+::selection { background: var(--color-brand-100); color: var(--color-ink); }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+
+/* 인쇄 (CV 페이지를 PDF로 저장할 때 등) */
+@media print {
+  @page { margin: 14mm 12mm; }
+  html, body { background: #fff !important; }
+  .site-header, .site-footer, .no-print, a[href="#main"] { display: none !important; }
+  main { max-width: none !important; padding: 0 !important; }
+  .glass, .panel, .stat-card { background: #fff !important; box-shadow: none !important; backdrop-filter: none !important; border-color: #e2e8f0 !important; }
+  li, figure, .stat-card { break-inside: avoid; }
+  h1, h2, h3 { break-after: avoid; }
+  a { color: inherit !important; text-decoration: none !important; }
 }
 
 @layer components {

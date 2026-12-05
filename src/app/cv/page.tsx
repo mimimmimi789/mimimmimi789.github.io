@@ -6,6 +6,7 @@ import skills from "@/content/profile/skills.json";
 import { asset } from "@/lib/content";
 import SectionTitle from "@/components/SectionTitle";
 import TodoNote from "@/components/TodoNote";
+import PrintButton from "@/components/PrintButton";
 
 export const metadata: Metadata = { title: "Academic CV", description: `Academic CV of ${profile.name}` };
 
@@ -69,11 +70,14 @@ export default function CVPage() {
         </div>
         </div>
         {/* CV PDF가 있을 때만 다운로드 버튼 표시 (cv.json 의 pdf) */}
-        {cv.pdf && (
-          <a href={asset(cv.pdf)} className="btn-primary" download>
-            Download CV (PDF)
-          </a>
-        )}
+        <div className="no-print flex flex-wrap gap-3">
+          {cv.pdf && (
+            <a href={asset(cv.pdf)} className="btn-primary" download>
+              Download CV (PDF)
+            </a>
+          )}
+          <PrintButton />
+        </div>
       </header>
 
       <div className="glass px-6 sm:px-8">
