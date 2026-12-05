@@ -46,19 +46,19 @@
     ],
     "tags": [
       "수질모델링",
-      "워터디지털트윈",
       "이기종측정망",
       "소프트센서",
       "수질예측",
-      "환경머신러닝"
+      "환경머신러닝",
+      "워터디지털트윈"
     ]
   },
   "tags": [
     "WaterQualityModeling",
-    "WaterDigitalTwin",
     "HeterogeneousMonitoringNetworks",
     "SoftSensor",
     "WaterQualityPrediction",
-    "EnvironmentalML"
+    "EnvironmentalML",
+    "WaterDigitalTwin"
   ]
 }
