@@ -64,12 +64,12 @@ export const UI = {
     langLabel: "언어",
     photoAlt: (n: string) => `${n} 프로필 사진`,
     home: {
-      interestsLead: "관측이 부족하고 측정 방식도 서로 다른 자료로 수질을 추정·예측하는 데이터 기반 모델링을 연구합니다.",
+      interestsLead: "제한적인 이기종 측정자료로 수질을 추정·예측하는 데이터 기반 모델링을 연구합니다.",
       featuredLead: "연구 질문, 자료, 방법, 결과, 본인 기여를 프로젝트별로 정리했습니다.",
       viewAll: (n: number) => `전체 프로젝트 ${n}개 보기 →`,
       reach: "연락은 이메일로 부탁드립니다:",
       visualEyebrow: "Research at a Glance",
-      visualLead: "측정 방식이 서로 다른 관측자료를 연결하고, 비어 있는 수질 정보를 재구성해, 사람이 활용할 수 있는 정보로 만드는 흐름으로 연구들이 이어집니다.",
+      visualLead: "이기종 측정자료를 연결하고, 비어 있는 수질 정보를 재구성해, 사람이 활용할 수 있는 정보로 만드는 흐름으로 연구들이 이어집니다.",
     },
     research: {
       title: "Research Projects",

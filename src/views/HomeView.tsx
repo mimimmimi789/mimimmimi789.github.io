@@ -54,7 +54,7 @@ export default function HomeView({ locale }: { locale: Locale }) {
         <p id="rq" className={EYEBROW}>Research Question</p>
         {ko ? (
           <p className="mx-auto mt-6 max-w-4xl text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">
-            <span className={GRAD}>관측이 부족하고 측정 방식도 서로 다른</span> 자료로 수질을 어떻게 더 잘 추정하고 예측할 수 있을까?
+            <span className={GRAD}>제한적인 이기종</span> 측정자료로 수질을 어떻게 더 잘 추정하고 예측할 수 있을까?
           </p>
         ) : (
           <p className="mx-auto mt-6 max-w-4xl text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">
