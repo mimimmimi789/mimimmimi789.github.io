@@ -1,5 +1,5 @@
 {
-  "_comment": "Skills 페이지 'Coursework Map'. 학생정보시스템 수강 내역(2026-12-05 업로드)의 전공1단계·복수전공 수업만. 성적·학점·어학점수는 넣지 않음. tier 1=핵심, 2=밀접, 3=관련, 4=기반. inProgress=수강 중.",
+  "_comment": "Skills 페이지 'Coursework Map'. 학생정보시스템 수강 내역(2026-12-05 업로드)의 전공1단계·복수전공 수업만. 성적·학점·어학점수는 넣지 않음. tier 1=핵심, 2=밀접, 3=관련, 4=기반.",
   "center": { "ko": "수질 모델링·모니터링", "en": "Water Quality Modeling & Monitoring" },
   "tiers": [
     { "ko": "핵심", "en": "Core" },
@@ -17,8 +17,8 @@
   "courses": [
     { "ko": "수질관리모델", "en": "Water Quality Management Modeling", "tier": 1, "theme": "wq" },
     { "ko": "상하수도공학", "en": "Water Supply & Sewerage Engineering", "tier": 1, "theme": "wq" },
-    { "ko": "수문학", "en": "Hydrology", "tier": 1, "theme": "hydro", "inProgress": true },
-    { "ko": "캡스톤디자인2", "en": "Capstone Design 2", "tier": 1, "theme": "wq", "inProgress": true },
+    { "ko": "수문학", "en": "Hydrology", "tier": 1, "theme": "hydro" },
+    { "ko": "캡스톤디자인2", "en": "Capstone Design 2", "tier": 1, "theme": "wq" },
     { "ko": "수리학", "en": "Hydraulics", "tier": 1, "theme": "hydro" },
 
     { "ko": "물리화학적폐수처리", "en": "Physicochemical Wastewater Treatment", "tier": 2, "theme": "wq" },
@@ -48,6 +48,6 @@
     { "ko": "구조역학2", "en": "Structural Mechanics 2", "tier": 4, "theme": "eng" },
     { "ko": "토질역학1및실험", "en": "Soil Mechanics 1 & Lab", "tier": 4, "theme": "eng" },
     { "ko": "콘크리트및실험", "en": "Concrete & Lab", "tier": 4, "theme": "eng" },
-    { "ko": "콘크리트구조설계", "en": "Concrete Structure Design", "tier": 4, "theme": "eng", "inProgress": true }
+    { "ko": "콘크리트구조설계", "en": "Concrete Structure Design", "tier": 4, "theme": "eng" }
   ]
 }

@@ -56,14 +56,14 @@ export default function AboutView({ locale }: { locale: Locale }) {
       </section>
 
       <section aria-labelledby="identity" className="space-y-16">
-        <SectionTitle id="identity" description={ko ? identity.subtitleKo : "A researcher who questions assumptions and looks for answers in the structure of systems"}>Research Identity</SectionTitle>
+        <SectionTitle id="identity" description={ko ? identity.subtitleKo : "A researcher who looks at problems from many angles, digs until the cause is found, and builds useful answers"}>Research Identity</SectionTitle>
 
         {/* 타이틀 */}
         <div>
           <p className="text-xs font-medium uppercase tracking-[0.3em] text-brand-600">{identity.eyebrow}</p>
           <h3 className="mt-5 text-[2.5rem] font-semibold leading-[0.98] min-[400px]:text-5xl tracking-tight text-ink sm:text-7xl lg:text-8xl">
-            Beyond Prediction,
-            <span className="block bg-gradient-to-r from-brand-500 to-brand-700 bg-clip-text pb-[0.15em] text-transparent">Toward Understanding.</span>
+            Many Angles,
+            <span className="block bg-gradient-to-r from-brand-500 to-brand-700 bg-clip-text pb-[0.15em] text-transparent">One Useful Answer.</span>
           </h3>
           <div className="mt-8 grid gap-8 md:grid-cols-[1fr_1.2fr] md:items-start">
             <p className="text-lg font-medium leading-7 text-ink sm:text-xl">
@@ -117,7 +117,7 @@ export default function AboutView({ locale }: { locale: Locale }) {
           <p className="text-xs font-medium uppercase tracking-[0.3em] text-brand-600">Research Philosophy</p>
           <blockquote className="mx-auto mt-6 max-w-4xl text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">
             “Not the most complex model,
-            but the most <span className="bg-gradient-to-r from-brand-500 to-brand-700 bg-clip-text text-transparent">defensible</span> solution.”
+            but the most <span className="bg-gradient-to-r from-brand-500 to-brand-700 bg-clip-text text-transparent">useful and defensible</span> solution.”
           </blockquote>
           <figcaption className="mt-5 text-[15px] text-slate-500">{ko ? identity.philosophyKo : identity.philosophyEn}</figcaption>
         </figure>
