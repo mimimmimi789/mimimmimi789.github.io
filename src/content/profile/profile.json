@@ -45,6 +45,7 @@
       "환경 모니터링 네트워크"
     ],
     "tags": [
+      "수질모델링",
       "워터디지털트윈",
       "이기종측정망",
       "소프트센서",
@@ -53,6 +54,7 @@
     ]
   },
   "tags": [
+    "WaterQualityModeling",
     "WaterDigitalTwin",
     "HeterogeneousMonitoringNetworks",
     "SoftSensor",
