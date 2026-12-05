@@ -25,7 +25,7 @@ export default function HomeView({ locale }: { locale: Locale }) {
             <img src={asset(profile.photo)} alt={L.photoAlt(profile.name)} className="h-16 w-16 rounded-full object-cover object-top ring-2 ring-white sm:h-20 sm:w-20" />
           )}
           <div>
-            {ko ? <p className="text-sm font-medium text-brand-600">{profile.ko.position}</p> : <p className={EYEBROW}>{profile.position}</p>}
+            {ko ? (profile.ko.position && <p className="text-sm font-medium text-brand-600">{profile.ko.position}</p>) : (profile.position && <p className={EYEBROW}>{profile.position}</p>)}
             <p className="mt-1 text-lg font-medium text-ink sm:text-xl">
               {profile.name}<span className="ml-2 text-base font-normal text-slate-400">{profile.koreanName}</span>
             </p>
@@ -54,7 +54,7 @@ export default function HomeView({ locale }: { locale: Locale }) {
         <p id="rq" className={EYEBROW}>Research Question</p>
         {ko ? (
           <p className="mx-auto mt-6 max-w-4xl text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">
-            <span className={GRAD}>제한적이고 이질적인</span> 관측자료로 수질을 어떻게 더 잘 추정하고 예측할 수 있을까?
+            <span className={GRAD}>관측이 부족하고 측정 방식도 서로 다른</span> 자료로 수질을 어떻게 더 잘 추정하고 예측할 수 있을까?
           </p>
         ) : (
           <p className="mx-auto mt-6 max-w-4xl text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">

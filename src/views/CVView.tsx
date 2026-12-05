@@ -66,7 +66,7 @@ export default function CVView({ locale }: { locale: Locale }) {
         <div className="space-y-2">
           <SectionTitle as="h1">Academic CV</SectionTitle>
           <p className="text-lg font-medium text-ink">{profile.name} <span className="text-slate-400">({profile.koreanName})</span></p>
-          <p className="text-sm text-slate-600">{profile.position}</p>
+          {profile.position && <p className="text-sm text-slate-600">{profile.position}</p>}
         </div>
         </div>
         {/* CV PDF가 있을 때만 다운로드 버튼 표시 (cv.json 의 pdf) */}

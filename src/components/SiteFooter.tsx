@@ -17,7 +17,7 @@ export default function SiteFooter() {
       <div className="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-10 text-sm sm:px-6 md:flex-row md:items-start md:justify-between">
         <div className="space-y-1.5">
           <p className="font-medium text-ink">{profile.name} <span className="font-normal text-slate-400">{profile.koreanName}</span></p>
-          <p className="text-slate-500">{ko ? profile.ko.position : profile.position}</p>
+          {(ko ? profile.ko.position : profile.position) && <p className="text-slate-500">{ko ? profile.ko.position : profile.position}</p>}
           <p className="text-slate-500">{ko ? `${profile.ko.affiliation} · ${profile.majorKo}` : `${profile.affiliation} · ${profile.major}`}</p>
           {email && (
             <p className="pt-1">
