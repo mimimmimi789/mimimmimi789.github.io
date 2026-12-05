@@ -122,3 +122,13 @@ GitHub 저장소를 Vercel에 Import → 기본 설정 그대로 Deploy. (환경
 - 영어 버전 페이지(`/en`) 추가
 - CV PDF 및 인쇄용 스타일
 - Open Graph 이미지, sitemap.xml
+
+## 언어 (English / 한국어)
+
+- 기본 주소(`/`, `/research/...`)는 **영어**, `/ko/` 아래는 **한국어**입니다. 상단의 `EN | 한국어` 버튼으로 같은 페이지의 다른 언어로 이동합니다.
+- 프로젝트 본문: 영어 `src/content/projects/en/<slug>.md`, 한국어 `src/content/projects/ko/<slug>.md` (두 파일의 slug가 같아야 합니다. 수치를 고치면 두 언어 모두 고치세요.)
+- 소개 글: `about.en.md` / `about.md`, `interests.en.md` / `interests.md`
+- 홈·About의 한국어 문장: `profile.json`의 `ko`, `identity.json`의 `*Ko` / `*En` 필드
+- 화면 문구(메뉴, 버튼 등): `src/lib/i18n.ts`
+- 페이지 화면은 `src/views/`에 있고, `src/app/`(영어)과 `src/app/ko/`(한국어)는 언어만 넘겨 줍니다.
+- 홈 개념도: `src/components/ResearchMap.tsx`

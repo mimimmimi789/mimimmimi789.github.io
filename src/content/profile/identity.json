@@ -14,31 +14,41 @@
       "en": "Question Assumptions",
       "ko": "당연하게 받아들여지는 전제부터 검토합니다.",
       "icon": "spark",
-      "example": "내린천: 처음 정한 강우 관측소의 대표성을 다시 검토하고, 유역 중심성과 상류 대표성을 고려해 관측소 조합을 변경"
+      "example": "내린천: 처음 정한 강우 관측소의 대표성을 다시 검토하고, 유역 중심성과 상류 대표성을 고려해 관측소 조합을 변경",
+      "enDesc": "I start by examining premises that are taken for granted.",
+      "exampleEn": "Naerincheon: re-examined the representativeness of the initially chosen rainfall stations and changed the station combination considering watershed centrality and upstream representativeness"
     },
     {
       "en": "Understand the System",
       "ko": "데이터 뒤에 존재하는 환경 시스템을 이해합니다.",
       "icon": "network",
-      "example": "한강: 관측소 간 직선거리 대신 하천경로거리와 상·하류 연결성으로 대응 관계를 검토"
+      "example": "한강: 관측소 간 직선거리 대신 하천경로거리와 상·하류 연결성으로 대응 관계를 검토",
+      "enDesc": "I seek to understand the environmental system behind the data.",
+      "exampleEn": "Han River: examined station matching by river path distance and upstream–downstream connectivity instead of straight-line distance"
     },
     {
       "en": "Compare Alternatives",
       "ko": "하나의 방법에 의존하지 않고 대안을 비교합니다.",
       "icon": "chart",
-      "example": "한강: 초기 8개 항목 탐색에서 단순 자체 보간이 더 나은 항목을 확인하고, 검증 결과를 근거로 TP 중심 설계로 조정"
+      "example": "한강: 초기 8개 항목 탐색에서 단순 자체 보간이 더 나은 항목을 확인하고, 검증 결과를 근거로 TP 중심 설계로 조정",
+      "enDesc": "I compare alternatives instead of relying on a single method.",
+      "exampleEn": "Han River: found in an initial 8-variable exploration that simple self-interpolation worked better for some variables, and refocused the design on TP based on validation results"
     },
     {
       "en": "Validate Before Concluding",
       "ko": "결과를 신뢰할 수 있는지 먼저 확인합니다.",
       "icon": "eye",
-      "example": "한강: 개발기간과 2024–2025 후속 기간을 나눠 검증 · 내린천: 저농도 편중과 간헐적 피크를 고려해 로그 변환과 평가 지표의 적절성 검토"
+      "example": "한강: 개발기간과 2024–2025 후속 기간을 나눠 검증 · 내린천: 저농도 편중과 간헐적 피크를 고려해 로그 변환과 평가 지표의 적절성 검토",
+      "enDesc": "I first check whether results can be trusted.",
+      "exampleEn": "Han River: validated separately on the development period and the later 2024–2025 period · Naerincheon: reviewed log transformation and the suitability of evaluation metrics given low-concentration skew and intermittent peaks"
     },
     {
       "en": "Take Ownership",
       "ko": "연구의 전 과정을 이해하고 주도합니다.",
       "icon": "layers",
-      "example": "한강 TP 복원, 내린천 SS 예측, 탄천 녹조 분석에서 연구 질문 설정부터 결과 해석까지 주도"
+      "example": "한강 TP 복원, 내린천 SS 예측, 탄천 녹조 분석에서 연구 질문 설정부터 결과 해석까지 주도",
+      "enDesc": "I understand and lead the whole research process.",
+      "exampleEn": "Led the work from setting research questions to interpreting results in the Han River TP reconstruction, Naerincheon SS forecasting and Tancheon algal bloom analysis"
     }
   ],
   "dna": {
@@ -47,20 +57,30 @@
     "steps": [
       {
         "en": "Question",
-        "ko": "전제와 입력자료의 타당성 검토"
+        "ko": "전제와 입력자료의 타당성 검토",
+        "enDesc": "Review premises and the validity of input data"
       },
       {
         "en": "Understand",
-        "ko": "환경 시스템과 데이터 구조 이해"
+        "ko": "환경 시스템과 데이터 구조 이해",
+        "enDesc": "Understand the environmental system and data structure"
       },
       {
         "en": "Validate",
-        "ko": "대안 비교와 결과 신뢰성 검증"
+        "ko": "대안 비교와 결과 신뢰성 검증",
+        "enDesc": "Compare alternatives and verify reliability of results"
       }
     ],
     "base": "Independent Research Ownership",
-    "baseKo": "연구 질문 설정부터 해석과 개선까지"
+    "baseKo": "연구 질문 설정부터 해석과 개선까지",
+    "baseEn": "From setting research questions to interpretation and improvement"
   },
   "philosophy": "Not the most complex model, but the most defensible solution.",
-  "philosophyKo": "가장 복잡한 모델이 아니라, 가장 타당하게 설명하고 검증할 수 있는 해결 방법을 추구합니다."
+  "philosophyKo": "가장 복잡한 모델이 아니라, 가장 타당하게 설명하고 검증할 수 있는 해결 방법을 추구합니다.",
+  "introEn": [
+    "Rather than starting from analyzing the data I am given, I am a researcher who asks what that data means and what limitations it has.",
+    "During research, I critically review existing assumptions and methods, and design approaches suited to the problem by considering both the structure of the environmental system and the characteristics of the observations."
+  ],
+  "philosophyEn": "I pursue the solution that can be explained and verified most soundly, not the most complex model.",
+  "subtitleEn": "A Critical Systems Thinker in Environmental Engineering"
 }

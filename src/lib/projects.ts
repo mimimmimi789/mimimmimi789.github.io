@@ -36,7 +36,7 @@ function readProject(locale: Locale, file: string): Project {
 }
 
 /** content/projects/<locale>/ 안의 .md 파일을 읽어 order 순으로 반환 (목록 자동 생성) */
-export function getAllProjects(locale: Locale = "ko"): Project[] {
+export function getAllProjects(locale: Locale = "en"): Project[] {
   const dir = dirFor(locale);
   if (!fs.existsSync(dir)) return [];
   return fs
@@ -46,6 +46,6 @@ export function getAllProjects(locale: Locale = "ko"): Project[] {
     .sort((a, b) => a.order - b.order);
 }
 
-export function getProject(slug: string, locale: Locale = "ko"): Project | undefined {
+export function getProject(slug: string, locale: Locale = "en"): Project | undefined {
   return getAllProjects(locale).find((p) => p.slug === slug);
 }

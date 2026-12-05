@@ -30,5 +30,19 @@
   "majorKo": "건설환경공학",
   "doubleMajor": "Environmental Systems Engineering",
   "doubleMajorKo": "환경시스템공학",
-  "photo": "/images/profile/profile.jpg"
+  "photo": "/images/profile/profile.jpg",
+  "ko": {
+    "position": "환경공학 학부 연구생",
+    "affiliation": "명지대학교",
+    "introduction": "수질 모델링, 환경 데이터 분석, 머신러닝을 중심으로 연구하는 환경공학 학부 연구생입니다. 이질적인 관측자료를 통합해 관측이 제한된 조건에서 수질을 재구성하고 예측하는 방법을 연구하고 있으며, 팀 프로젝트에서 수문 분석과 하폐수 처리 공정 설계도 수행했습니다.",
+    "researchQuestion": "제한적이고 이질적인 관측자료로 수질을 어떻게 더 잘 추정하고 예측할 수 있을까?",
+    "interests": [
+      "수질 모델링 및 예측",
+      "환경 머신러닝",
+      "시공간 환경자료 분석",
+      "가상 센싱 및 자료 재구성",
+      "수문·수질 시계열 분석",
+      "환경 모니터링 네트워크"
+    ]
+  }
 }

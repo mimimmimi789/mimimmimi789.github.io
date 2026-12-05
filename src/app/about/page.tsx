@@ -1,114 +1,12 @@
 import type { Metadata } from "next";
-import profile from "@/content/profile/profile.json";
-import { getProfileMarkdown } from "@/lib/content";
-import SectionTitle from "@/components/SectionTitle";
-import identity from "@/content/profile/identity.json";
+import AboutView from "@/views/AboutView";
 
-export const metadata: Metadata = { title: "About", description: "연구자 소개 및 연구 관심 분야" };
+export const metadata: Metadata = {
+  title: "About",
+  description: "About Kim Minju — research identity and profile",
+  alternates: { canonical: "/about/", languages: { en: "/about/", ko: "/ko/about/" } },
+};
 
-export default function AboutPage() {
-  const about = getProfileMarkdown("about");
-  const facts = [
-    ["Name", `${profile.name} (${profile.koreanName})`],
-    ["Affiliation", profile.affiliation],
-    ["Major", `${profile.major} (${profile.majorKo})`],
-    ["Double Major", `${profile.doubleMajor} (${profile.doubleMajorKo})`],
-    ["Intended Degree", profile.intendedDegree],
-    ...(profile.contact.email ? [["Email", profile.contact.email]] : []),
-  ];
-
-  return (
-    <div className="space-y-14">
-      <header className="space-y-3">
-        <SectionTitle as="h1">About</SectionTitle>
-        <p className="text-slate-600">{profile.researchIdentity}</p>
-      </header>
-
-      <section className="glass p-6 sm:p-8">
-        <div className="research-prose max-w-none text-[15px]" dangerouslySetInnerHTML={{ __html: about.html }} />
-      </section>
-
-
-      <section aria-labelledby="identity" className="space-y-16">
-        <SectionTitle id="identity" description={identity.subtitleKo}>Research Identity</SectionTitle>
-
-        {/* 타이틀 */}
-        <div>
-          <p className="text-xs font-medium uppercase tracking-[0.3em] text-brand-600">{identity.eyebrow}</p>
-          <h3 className="mt-5 text-[2.5rem] font-semibold leading-[0.98] min-[400px]:text-5xl tracking-tight text-ink sm:text-7xl lg:text-8xl">
-            Beyond Prediction,
-            <span className="block bg-gradient-to-r from-brand-500 to-brand-700 bg-clip-text pb-[0.15em] text-transparent">Toward Understanding.</span>
-          </h3>
-          <div className="mt-8 grid gap-8 md:grid-cols-[1fr_1.2fr] md:items-start">
-            <p className="text-lg font-medium leading-7 text-ink sm:text-xl">
-              {identity.subtitle}
-              <span className="mt-3 block text-sm font-normal italic leading-6 text-slate-500">{identity.tagline}</span>
-            </p>
-            <div className="space-y-3 border-l-2 border-brand-500 pl-5 text-[15px] leading-7 text-slate-700">
-              {identity.intro.map((t) => <p key={t}>{t}</p>)}
-            </div>
-          </div>
-        </div>
-
-        {/* Research DNA */}
-        <div className="border-y border-brand-100 py-10">
-          <p className="text-xs font-medium uppercase tracking-[0.3em] text-brand-600">Research DNA · {identity.dna.caption}</p>
-          <ol className="mt-6 grid gap-6 md:grid-cols-3">
-            {identity.dna.steps.map((d, i) => (
-              <li key={d.en}>
-                <p className="text-5xl font-semibold tracking-tight text-ink md:text-4xl lg:text-5xl">
-                  {d.en}<span className="text-brand-500">.</span>
-                </p>
-                <p className="mt-2 text-sm text-slate-500"><span className="mr-2 font-medium text-brand-600">{String(i + 1).padStart(2, "0")}</span>{d.ko}</p>
-              </li>
-            ))}
-          </ol>
-          <p className="mt-8 text-2xl font-medium tracking-tight text-slate-300 sm:text-3xl">
-            + <span className="text-ink">{identity.dna.base}</span>
-            <span className="ml-3 align-middle text-sm font-normal text-slate-500">{identity.dna.baseKo}</span>
-          </p>
-        </div>
-
-        {/* Principles */}
-        <div>
-          <p className="text-xs font-medium uppercase tracking-[0.3em] text-brand-600">My Research Principles</p>
-          <ol className="mt-4 divide-y divide-brand-100">
-            {identity.principles.map((t, i) => (
-              <li key={t.en} className="grid gap-2 py-6 md:grid-cols-[110px_1fr_1fr] md:items-baseline md:gap-8">
-                <span className="text-5xl font-semibold tracking-tight text-brand-100 md:text-6xl">{String(i + 1).padStart(2, "0")}</span>
-                <div>
-                  <p className="text-2xl font-semibold tracking-tight text-ink sm:text-3xl">{t.en}</p>
-                  <p className="mt-1 text-[15px] text-slate-700">{t.ko}</p>
-                </div>
-                <p className="text-sm leading-6 text-slate-500">{t.example}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-
-        {/* Philosophy */}
-        <figure className="text-center">
-          <p className="text-xs font-medium uppercase tracking-[0.3em] text-brand-600">Research Philosophy</p>
-          <blockquote className="mx-auto mt-6 max-w-4xl text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">
-            “Not the most complex model,
-            but the most <span className="bg-gradient-to-r from-brand-500 to-brand-700 bg-clip-text text-transparent">defensible</span> solution.”
-          </blockquote>
-          <figcaption className="mt-5 text-[15px] text-slate-500">{identity.philosophyKo}</figcaption>
-        </figure>
-      </section>
-
-      <section aria-labelledby="profile" className="space-y-5">
-        <SectionTitle id="profile">Profile</SectionTitle>
-        <dl className="glass grid gap-x-6 gap-y-3 p-6 sm:grid-cols-[180px_1fr]">
-          {facts.map(([k, v]) => (
-            <div key={k} className="contents">
-              <dt className="text-sm font-medium text-slate-400">{k}</dt>
-              <dd className="text-sm text-slate-700">{v}</dd>
-            </div>
-          ))}
-        </dl>
-      </section>
-
-    </div>
-  );
+export default function Page() {
+  return <AboutView locale="en" />;
 }
