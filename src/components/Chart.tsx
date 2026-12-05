@@ -1,4 +1,5 @@
-import type { ProjectChart } from "@/types/content";
+import type { Locale, ProjectChart } from "@/types/content";
+import { t } from "@/lib/i18n";
 
 // 색상: 범주형 2색(검증 완료: 파랑 #2b6be6, 주황 #d97a1f), 발산형은 파랑–회색–주황
 const C1 = "#2b6be6";
@@ -13,16 +14,17 @@ function divergingColor(v: number, max: number) {
   return `rgb(${mix(r, n[0])},${mix(g, n[1])},${mix(b, n[2])})`;
 }
 
-function DataTable({ chart }: { chart: ProjectChart }) {
+function DataTable({ chart, locale }: { chart: ProjectChart; locale: Locale }) {
+  const L = t(locale).chart;
   const head =
-    chart.type === "bar" ? ["항목", chart.unit ?? "값"] : ["항목", ...((chart.type === "heatmap" ? chart.columns : chart.series) ?? [])];
+    chart.type === "bar" ? [L.item, chart.unit ?? L.value] : [L.item, ...((chart.type === "heatmap" ? chart.columns : chart.series) ?? [])];
   const body =
     chart.type === "bar"
       ? (chart.items ?? []).map((i) => [i.label, fmt(i.value)])
       : ((chart.type === "heatmap" ? chart.rows : chart.groups) ?? []).map((r) => [r.label, ...r.values.map(fmt)]);
   return (
     <details className="mt-3 text-xs text-slate-500">
-      <summary className="cursor-pointer select-none hover:text-brand-600">표로 보기</summary>
+      <summary className="cursor-pointer select-none hover:text-brand-600">{L.table}</summary>
       <div className="table-wrap mt-2">
         <table>
           <thead><tr>{head.map((h) => <th key={h}>{h}</th>)}</tr></thead>
@@ -64,7 +66,7 @@ function GroupedBars({ chart }: { chart: ProjectChart }) {
   const colors = [C1, C2];
   return (
     <div>
-      <ul className="mb-4 flex flex-wrap gap-4 text-xs text-slate-600" aria-label="범례">
+      <ul className="mb-4 flex flex-wrap gap-4 text-xs text-slate-600" aria-label="Legend">
         {series.map((s, i) => (
           <li key={s} className="flex items-center gap-1.5">
             <span className="inline-block h-3 w-3 rounded-sm" style={{ background: colors[i] }} />{s}
@@ -126,12 +128,12 @@ function Heatmap({ chart }: { chart: ProjectChart }) {
   );
 }
 
-export default function Chart({ chart }: { chart: ProjectChart }) {
+export default function Chart({ chart, locale }: { chart: ProjectChart; locale: Locale }) {
   return (
     <figure className="not-prose my-8 rounded-2xl border border-slate-200/60 bg-white/80 p-4 sm:p-6">
       <figcaption className="mb-4">
         <p className="text-sm font-medium text-ink">{chart.title}</p>
-        {chart.unit && chart.type !== "heatmap" && <p className="text-xs text-slate-500">단위: {chart.unit}</p>}
+        {chart.unit && chart.type !== "heatmap" && <p className="text-xs text-slate-500">{t(locale).chart.unit}: {chart.unit}</p>}
       </figcaption>
       <div className="overflow-x-auto">
         {chart.type === "bar" && <Bars chart={chart} />}
@@ -139,7 +141,7 @@ export default function Chart({ chart }: { chart: ProjectChart }) {
         {chart.type === "heatmap" && <Heatmap chart={chart} />}
       </div>
       {chart.caption && <p className="mt-4 text-xs leading-5 text-slate-500">{chart.caption}</p>}
-      <DataTable chart={chart} />
+      <DataTable chart={chart} locale={locale} />
     </figure>
   );
 }

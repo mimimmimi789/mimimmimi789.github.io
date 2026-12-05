@@ -1,5 +1,5 @@
 // 콘텐츠 데이터 타입 정의
-// 언어 확장: 현재는 "ko"만 사용하며, 추후 "en" 콘텐츠를 추가할 수 있습니다.
+// 언어: "en"(기본, 루트 주소)과 "ko"(/ko/). 프로젝트 본문은 content/projects/<locale>/ 에 있습니다.
 export type Locale = "ko" | "en";
 
 /**

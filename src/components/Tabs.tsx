@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 type Tab = { key: string; label: string };
 
 /** 접근성(ARIA tabs)을 지키는 간단한 탭. URL 해시(#findings 등)로 특정 탭을 바로 열 수 있습니다. */
-export default function Tabs({ tabs, panels }: { tabs: Tab[]; panels: React.ReactNode[] }) {
+export default function Tabs({ tabs, panels, label = "Project details" }: { tabs: Tab[]; panels: React.ReactNode[]; label?: string }) {
   const [active, setActive] = useState(0);
   const btns = useRef<(HTMLButtonElement | null)[]>([]);
   const wrap = useRef<HTMLDivElement>(null);
@@ -45,7 +45,7 @@ export default function Tabs({ tabs, panels }: { tabs: Tab[]; panels: React.Reac
       <div className="relative md:sticky md:top-[60px] z-10">
       <div
         role="tablist"
-        aria-label="프로젝트 상세"
+        aria-label={label}
         onKeyDown={onKey}
         className="glass flex gap-1 overflow-x-auto p-1.5 pr-8 [scrollbar-width:none] md:pr-1.5"
       >
