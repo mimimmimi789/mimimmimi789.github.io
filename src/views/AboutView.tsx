@@ -2,6 +2,7 @@ import profile from "@/content/profile/profile.json";
 import { getProfileMarkdown } from "@/lib/content";
 import SectionTitle from "@/components/SectionTitle";
 import identity from "@/content/profile/identity.json";
+import story from "@/content/profile/story.json";
 import type { Locale } from "@/lib/i18n";
 
 
@@ -28,6 +29,31 @@ export default function AboutView({ locale }: { locale: Locale }) {
         <div className="research-prose max-w-none text-[15px]" dangerouslySetInnerHTML={{ __html: about.html }} />
       </section>
 
+
+      {/* In My Own Words: 본인 인터뷰 답변 기반 (story.json) */}
+      <section aria-labelledby="own-words" className="space-y-10">
+        <SectionTitle id="own-words" description={story.subtitle[locale]}>{story.title}</SectionTitle>
+        <figure className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-500 to-brand-700 px-6 py-10 text-white sm:px-10 sm:py-14">
+          <div aria-hidden className="pointer-events-none absolute -top-16 -right-10 h-56 w-56 rounded-full bg-white/10" />
+          <span aria-hidden className="block text-6xl leading-none font-semibold text-white/40">“</span>
+          <blockquote className="relative mt-2 max-w-3xl text-2xl leading-snug font-semibold tracking-tight sm:text-4xl">{story.quote[locale]}</blockquote>
+          <figcaption className="mt-5 text-sm text-brand-100">— {profile.name} {ko ? `(${profile.koreanName})` : ""}</figcaption>
+        </figure>
+        <ol className="grid gap-5 md:grid-cols-2">
+          {story.items.map((it, i) => (
+            <li key={it.en.title} className="glass p-6">
+              <p className="flex items-baseline gap-3">
+                <span className="text-sm font-medium text-brand-500">{String(i + 1).padStart(2, "0")}</span>
+                <span className="text-lg font-semibold tracking-tight text-ink">{it[locale].title}</span>
+              </p>
+              <div className="mt-3 space-y-3 text-[15px] leading-7 text-slate-700">
+                {it[locale].body.map((b) => <p key={b}>{b}</p>)}
+              </div>
+            </li>
+          ))}
+        </ol>
+        <p className="text-center text-lg font-medium text-ink sm:text-xl">{story.closing[locale]}</p>
+      </section>
 
       <section aria-labelledby="identity" className="space-y-16">
         <SectionTitle id="identity" description={ko ? identity.subtitleKo : "A researcher who questions assumptions and looks for answers in the structure of systems"}>Research Identity</SectionTitle>
