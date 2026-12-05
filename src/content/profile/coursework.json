@@ -1,0 +1,51 @@
+{
+  "_comment": "Skills 페이지 'Coursework Map'. 학생정보시스템 수강 내역(2026-12-05 업로드)의 전공1단계·복수전공 수업만. 성적·학점·어학점수는 넣지 않음. tier 1=핵심, 2=밀접, 3=관련, 4=기반. inProgress=수강 중.",
+  "center": { "ko": "수질 모델링·모니터링", "en": "Water Quality Modeling & Monitoring" },
+  "tiers": [
+    { "ko": "핵심", "en": "Core" },
+    { "ko": "밀접", "en": "Closely related" },
+    { "ko": "관련", "en": "Related" },
+    { "ko": "기반", "en": "Foundation" }
+  ],
+  "themes": {
+    "wq": { "ko": "수질·처리", "en": "Water quality & treatment" },
+    "hydro": { "ko": "수문·수리", "en": "Hydrology & hydraulics" },
+    "chem": { "ko": "환경화학·생물", "en": "Environmental chemistry & biology" },
+    "air": { "ko": "대기·보건", "en": "Air & health" },
+    "eng": { "ko": "공학 기초", "en": "Engineering fundamentals" }
+  },
+  "courses": [
+    { "ko": "수질관리모델", "en": "Water Quality Management Modeling", "tier": 1, "theme": "wq" },
+    { "ko": "상하수도공학", "en": "Water Supply & Sewerage Engineering", "tier": 1, "theme": "wq" },
+    { "ko": "수문학", "en": "Hydrology", "tier": 1, "theme": "hydro", "inProgress": true },
+    { "ko": "수리학", "en": "Hydraulics", "tier": 1, "theme": "hydro" },
+
+    { "ko": "물리화학적폐수처리", "en": "Physicochemical Wastewater Treatment", "tier": 2, "theme": "wq" },
+    { "ko": "생물학적폐수처리", "en": "Biological Wastewater Treatment", "tier": 2, "theme": "wq" },
+    { "ko": "수처리실험", "en": "Water Treatment Lab", "tier": 2, "theme": "wq" },
+    { "ko": "캡스톤디자인1", "en": "Capstone Design 1", "tier": 2, "theme": "wq" },
+    { "ko": "유체역학1", "en": "Fluid Mechanics 1", "tier": 2, "theme": "hydro" },
+    { "ko": "유체역학2", "en": "Fluid Mechanics 2", "tier": 2, "theme": "hydro" },
+    { "ko": "환경화학", "en": "Environmental Chemistry", "tier": 2, "theme": "chem" },
+    { "ko": "환경분석화학", "en": "Environmental Analytical Chemistry", "tier": 2, "theme": "chem" },
+    { "ko": "물질및에너지수지", "en": "Mass & Energy Balances", "tier": 2, "theme": "chem" },
+
+    { "ko": "환경분석실험", "en": "Environmental Analysis Lab", "tier": 3, "theme": "chem" },
+    { "ko": "환경미생물학", "en": "Environmental Microbiology", "tier": 3, "theme": "chem" },
+    { "ko": "환경미생물학실험", "en": "Environmental Microbiology Lab", "tier": 3, "theme": "chem" },
+    { "ko": "대기오염제어공학", "en": "Air Pollution Control Engineering", "tier": 3, "theme": "air" },
+    { "ko": "대기환경공학", "en": "Atmospheric Environmental Engineering", "tier": 3, "theme": "air" },
+    { "ko": "대기폐기물실험", "en": "Air & Solid Waste Lab", "tier": 3, "theme": "air" },
+    { "ko": "환경보건학", "en": "Environmental Health", "tier": 3, "theme": "air" },
+
+    { "ko": "산업안전공학", "en": "Industrial Safety Engineering", "tier": 4, "theme": "air" },
+    { "ko": "공학입문설계", "en": "Introduction to Engineering Design", "tier": 4, "theme": "eng" },
+    { "ko": "토목설계기초", "en": "Fundamentals of Civil Design", "tier": 4, "theme": "eng" },
+    { "ko": "정역학", "en": "Statics", "tier": 4, "theme": "eng" },
+    { "ko": "재료역학", "en": "Mechanics of Materials", "tier": 4, "theme": "eng" },
+    { "ko": "구조역학1", "en": "Structural Mechanics 1", "tier": 4, "theme": "eng" },
+    { "ko": "구조역학2", "en": "Structural Mechanics 2", "tier": 4, "theme": "eng" },
+    { "ko": "토질역학1및실험", "en": "Soil Mechanics 1 & Lab", "tier": 4, "theme": "eng" },
+    { "ko": "콘크리트및실험", "en": "Concrete & Lab", "tier": 4, "theme": "eng" }
+  ]
+}

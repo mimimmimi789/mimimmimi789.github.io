@@ -2,6 +2,7 @@ import skills from "@/content/profile/skills.json";
 import type { SkillCategory } from "@/types/content";
 import SectionTitle from "@/components/SectionTitle";
 import { t, type Locale } from "@/lib/i18n";
+import CourseworkMap from "@/components/CourseworkMap";
 
 
 // 데스크톱에서 가운데 노드 기준 각 분야의 위치 (좌상, 우상, 좌하, 우하)
@@ -43,6 +44,11 @@ export default function SkillsView({ locale }: { locale: Locale }) {
           ))}
         </div>
       </div>
+
+      <section aria-labelledby="coursework" className="space-y-5 pt-10">
+        <SectionTitle id="coursework" description={locale === "ko" ? "전공 수업을 연구 분야와 가까운 순서로 배치했습니다. 가운데에 가까울수록 관련이 깊습니다." : "Major courses arranged by relevance to my field. The closer to the center, the more closely related."}>Coursework Map</SectionTitle>
+        <CourseworkMap locale={locale} />
+      </section>
     </div>
   );
 }
