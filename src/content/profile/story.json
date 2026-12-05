@@ -1,0 +1,39 @@
+{
+  "_comment": "About 'In My Own Words' 섹션. 2026-12-05 본인 인터뷰 답변(연구자 인터뷰 질문지)만으로 정리. 답변이 없던 질문(생각이 뒤집힌 경험, 대학원에서 풀고 싶은 질문)은 넣지 않음.",
+  "title": "In My Own Words",
+  "subtitle": { "ko": "연구자로서의 나", "en": "Who I am as a researcher" },
+  "quote": {
+    "ko": "열정으로 모든 것을 해내는, 쉽게 포기하지 않는 사람입니다.",
+    "en": "I am someone who gets things done with passion and does not give up easily."
+  },
+  "items": [
+    {
+      "en": { "title": "Why water", "body": ["Humans cannot live without water, so I see it as a resource that someone must take care of. Water connects many fields, including water quality, hydrology and fluid mechanics.", "I have a habit of approaching one problem from several perspectives, and being able to think about water from so many angles is what I find most interesting and enjoyable. That is why I chose a double major in Civil and Environmental Engineering and Environmental Systems Engineering."] },
+      "ko": { "title": "물을 여러 관점에서 보는 즐거움", "body": ["물 없이는 사람이 살 수 없기에, 물은 누군가 반드시 관리해야 하는 자원이라고 생각합니다. 물은 수질, 수문, 유체역학 등 여러 학문과 연결되어 있습니다.", "한 주제를 여러 관점에서 풀어 보려는 사고 습관이 있는 저에게, 물 문제를 다채롭게 생각할 수 있다는 점이 가장 흥미롭고 즐겁습니다. 그래서 건설환경공학과 환경시스템공학을 복수전공하게 되었습니다."] }
+    },
+    {
+      "en": { "title": "From the lab bench to modeling", "body": ["As an undergraduate I took a range of laboratory courses, and I spent about a year doing water quality tests on semiconductor hydrofluoric acid wastewater in a water treatment lab. What drew me even more was modeling.", "I did not know much about computers, but I learned and practiced modeling in an air-quality course and realized that data analysis and modeling suit me. Applying what I had learned to my own analyses deepened that interest."] },
+      "ko": { "title": "실험실에서 모델링으로", "body": ["학부에서 여러 전공 실험을 들었고, 수처리 연구실에서 약 1년간 반도체 불산폐수 수질시험도 해 보았습니다. 그보다 더 매력적으로 다가온 것은 모델링이었습니다.", "컴퓨터를 잘 알지 못했지만 대기 관련 전공 수업에서 모델링을 배우고 실습하면서, 데이터 분석과 모델링이 제 적성에 맞는다는 것을 깨달았습니다. 배운 지식을 직접 분석과 모델링에 적용해 보며 흥미가 더 깊어졌습니다."] }
+    },
+    {
+      "en": { "title": "Finish small, then dig for the cause", "body": ["Early on, I tended to take on a wide scope by myself. While narrowing the Han River phosphorus study, I learned to set a scope I can actually finish, complete it even if it is not perfect, and expand to other variables afterwards.", "Results that differ from what I expected are always possible. When that happens I analyze the cause and review the pipeline again. I do not deny unexpected results; I treat them as part of the journey toward the result I am working for.", "If all metrics are consistently good I am satisfied, but if even one falls short, I dig into whether the problem lies in the data structure or the model structure until I find the cause and a fix."] },
+      "ko": { "title": "작게 완성하고, 끝까지 원인을 찾습니다", "body": ["연구 초반에는 넓은 범위를 혼자 다 해내려는 습관이 있었습니다. 한강 총인 연구에서 범위를 좁히면서, 해낼 수 있는 범위를 먼저 작게 정해 완벽하지 않더라도 완성하고, 다른 항목은 그다음에 넓혀 가자는 생각을 하게 되었습니다.", "결과가 기대와 다르게 나오는 일은 언제든 있을 수 있다고 생각합니다. 그럴 때는 원인을 분석하고 파이프라인을 다시 검토합니다. 기대와 다른 결과도 부정하지 않고, 원하는 결과에 이르는 여정의 일부로 받아들입니다.", "여러 지표가 고르게 좋으면 만족하지만, 한 지표라도 미흡하면 자료 구조의 문제인지 모델 구조의 문제인지 파고들어 원인과 해결책을 꼭 찾으려 합니다."] }
+    },
+    {
+      "en": { "title": "Research that is useful to someone", "body": ["I believe a good life is one that helps others, and I try to live that way. In research, too, I want to help someone in a field where I can contribute and that I am passionate about. Good research, to me, is research that many people can benefit from and actually use.", "So the one thing I will not compromise on is that the research must be useful somewhere and realistically implementable."] },
+      "ko": { "title": "누군가에게 쓸모 있는 연구", "body": ["저는 좋은 삶이란 타인에게 도움이 되는 삶이라고 생각하고, 그렇게 살려고 노력합니다. 연구에서도 제가 해낼 수 있고 열정을 가진 분야에서 누군가에게 도움이 되고 싶습니다. 많은 사람이 도움을 받을 수 있는, 쓸모 있는 연구가 좋은 연구라고 생각합니다.", "그래서 연구가 어딘가에 쓰일 수 있어야 하고 현실적으로 구현 가능해야 한다는 점만큼은 타협하고 싶지 않습니다."] }
+    },
+    {
+      "en": { "title": "Why I show my results", "body": ["Visualizing my research lets me organize it for myself and see where it falls short. Feedback from the user's point of view also reveals gaps in the research, which helps a great deal."] },
+      "ko": { "title": "결과를 보여 주는 이유", "body": ["연구를 시각화하면 연구자 스스로도 연구를 정리해 보며 부족한 부분을 돌아볼 수 있습니다. 또 사용자의 입장에서 나온 피드백은 연구의 빈틈을 알려 주기 때문에 연구에 큰 도움이 된다고 생각합니다."] }
+    },
+    {
+      "en": { "title": "Working with others", "body": ["In team projects I usually take the lead. When I led projects in several courses at once, there were times I could not give each enough attention, so I am working on becoming better at choosing where to focus.", "I grow the most from feedback like \"This is good; strengthening or revising this part would make it even better.\""] },
+      "ko": { "title": "함께 일할 때", "body": ["팀 프로젝트에서는 주로 리더 역할을 맡습니다. 여러 수업의 프로젝트를 동시에 이끌 때 모두에 충분히 신경 쓰지 못한 적이 있어, 선택과 집중을 잘하는 사람이 되려고 노력하고 있습니다.", "\"잘했는데, 이 부분을 강화하거나 고치면 더 좋아지겠다\"는 피드백을 받을 때 가장 크게 성장한다고 느낍니다."] }
+    }
+  ],
+  "closing": {
+    "ko": "꼼꼼하고 끈기 있는, 그리고 창의적인 연구자로 기억되고 싶습니다.",
+    "en": "I hope to be known as a meticulous, persistent and creative researcher."
+  }
+}
