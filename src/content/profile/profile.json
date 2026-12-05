@@ -43,6 +43,20 @@
       "가상 센싱 및 자료 재구성",
       "수문·수질 시계열 분석",
       "환경 모니터링 네트워크"
+    ],
+    "tags": [
+      "워터디지털트윈",
+      "이기종측정망",
+      "소프트센서",
+      "수질예측",
+      "환경머신러닝"
     ]
-  }
+  },
+  "tags": [
+    "WaterDigitalTwin",
+    "HeterogeneousMonitoringNetworks",
+    "SoftSensor",
+    "WaterQualityPrediction",
+    "EnvironmentalML"
+  ]
 }
