@@ -121,6 +121,12 @@ Collection equipment is needed to reduce fly ash from bituminous coal combustion
 - Most design parameters, including SCA, gas velocity, aspect ratio and number of mechanical fields, fall within recommended literature ranges
 - Only the corona power ratio exceeds the recommended range (see Limitations)
 
+## Conclusion
+
+The required overall collection efficiency of 99.95% was calculated for flue gas from Yeongheung Power Plant Unit 6, and a design meeting it was derived with three dry electrostatic precipitators in parallel (total collection area 81,600 m²). Total installed cost was roughly estimated at KRW 36.47 billion.
+
+Most design parameters fell within recommended literature ranges, but the corona power ratio exceeded its range, so adjusting the collection area or number of units, or optimizing electrode conditions, is still needed.
+
 ## My Contributions
 
 - **ESP design:** Took part in determining the effective migration velocity, calculating the required collection area and SCA, and designing the ESP casing, number of units and power

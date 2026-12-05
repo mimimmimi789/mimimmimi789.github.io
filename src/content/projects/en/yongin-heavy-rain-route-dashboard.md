@@ -115,6 +115,12 @@ The outputs evolved in three stages; the final version is two public map screens
 | Heavy-rain caution sites (3D) | 66 underpasses, riverside parking lots, 20 landslide-risk roads and heavy-rain hours by neighborhood |
 | Heavy-rain route check | Hazard sections on route, underpass-avoiding route and travel time comparison |
 
+## Conclusion
+
+Starting from a land-cover-based rainfall-runoff analysis, the demonstration showed that combining KMA forecasts with spatial data lets drivers check underpass and landslide hazard sections on their route in advance and compare detours. Where data were insufficient, the service does not judge flooding but limits itself to flagging heavy-rain hours and directing users to official closure information.
+
+The criteria are provisional values set by the team, so they need validation against observed discharge and water level and past heavy-rain events.
+
 ## My Contributions
 
 - **Problem redefinition:** Turned a land-cover runoff comparison into a public hazard-site guidance service

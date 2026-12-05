@@ -7,6 +7,7 @@ export const PROJECT_TABS = [
   { key: "overview", label: "Overview", sections: ["Research Background", "Research Questions", "Research Objectives"] },
   { key: "data-methods", label: "Data & Methods", sections: ["Study Area & Dataset", "Methodology"] },
   { key: "findings", label: "Findings", sections: ["Research Findings"] },
+  { key: "conclusion", label: "Conclusion", sections: ["Conclusion"] },
   { key: "contributions", label: "My Contributions", sections: ["My Contributions"] },
   { key: "outlook", label: "Limitations & Future", sections: ["Limitations", "Future Directions"] },
 ] as const;
