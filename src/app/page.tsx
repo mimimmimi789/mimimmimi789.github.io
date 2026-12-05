@@ -27,7 +27,7 @@ export default function HomePage() {
             </p>
           </div>
         </div>
-        <h1 className="mt-10 text-5xl font-semibold leading-[1.02] tracking-tight text-ink sm:text-7xl lg:text-8xl">
+        <h1 className="mt-10 text-[2.5rem] font-semibold leading-[1.04] min-[400px]:text-5xl tracking-tight text-ink sm:text-7xl lg:text-8xl">
           {lead}
           {tail && <span className={`block pb-[0.15em] ${GRAD}`}>&amp;&nbsp;{tail}.</span>}
         </h1>
@@ -97,8 +97,15 @@ export default function HomePage() {
       {/* CTA */}
       <section className="pb-24 text-center">
         <p className="text-3xl font-semibold tracking-tight text-ink sm:text-4xl">More about my research<span className="text-brand-500">.</span></p>
+        {profile.contact.email && (
+          <p className="mt-4 text-sm text-slate-500">
+            Feel free to reach me at{" "}
+            <a href={`mailto:${profile.contact.email}`} className="font-medium text-brand-600 underline-offset-2 hover:underline">{profile.contact.email}</a>
+          </p>
+        )}
         <div className="mt-6 flex flex-wrap justify-center gap-3">
-          <Link href="/cv/" className="btn-primary">Academic CV</Link>
+          {profile.contact.email && <a href={`mailto:${profile.contact.email}`} className="btn-primary">Contact</a>}
+          <Link href="/cv/" className={profile.contact.email ? "btn-secondary" : "btn-primary"}>Academic CV</Link>
           <Link href="/interests/" className="btn-secondary">Future Research</Link>
         </div>
       </section>
