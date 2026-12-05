@@ -46,6 +46,7 @@
     ],
     "tags": [
       "수질모델링",
+      "수질모니터링",
       "이기종측정망",
       "소프트센서",
       "수질예측",
@@ -55,6 +56,7 @@
   },
   "tags": [
     "WaterQualityModeling",
+    "WaterQualityMonitoring",
     "HeterogeneousMonitoringNetworks",
     "SoftSensor",
     "WaterQualityPrediction",
