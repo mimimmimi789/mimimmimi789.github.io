@@ -31,7 +31,15 @@ export default function HomeView({ locale }: { locale: Locale }) {
             </p>
           </div>
         </div>
-        <h1 className="mt-10 text-[2.5rem] font-semibold leading-[1.04] min-[400px]:text-5xl tracking-tight text-ink sm:text-7xl lg:text-8xl">
+        {/* 연구 지향 키워드 (profile.json 의 tags / ko.tags) */}
+        <ul aria-label={ko ? "연구 키워드" : "Research keywords"} className="mt-8 flex flex-wrap gap-2">
+          {(ko ? profile.ko.tags : profile.tags).map((tag) => (
+            <li key={tag} className="rounded-full border border-brand-200/80 bg-white/80 px-3.5 py-1.5 text-sm font-medium text-brand-700 shadow-[0_6px_16px_-10px_rgb(43_107_230_/_0.6)] backdrop-blur-sm">
+              <span className="text-brand-400">#</span>{tag}
+            </li>
+          ))}
+        </ul>
+        <h1 className="mt-8 text-[2.5rem] font-semibold leading-[1.04] min-[400px]:text-5xl tracking-tight text-ink sm:text-7xl lg:text-8xl">
           {lead}
           {tail && <span className={`block pb-[0.15em] ${GRAD}`}>&amp;&nbsp;{tail}.</span>}
         </h1>
